@@ -1,0 +1,38 @@
+name: Auditoría SEO y seguridad
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+  schedule:
+    - cron: "17 14 * * 1"   # lunes 8:17 a. m. hora de Guatemala: revisa el sitio en vivo
+
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: dtolnay/rust-toolchain@stable
+
+      - uses: actions/cache@v4
+        with:
+          path: |
+            ~/.cargo/registry
+            ~/.cargo/git
+            tools/nadrika-audit/target
+          key: audit-${{ runner.os }}-${{ hashFiles('tools/nadrika-audit/Cargo.lock') }}
+
+      - name: Compilar nadrika-audit
+        run: cargo build --release --manifest-path tools/nadrika-audit/Cargo.toml
+
+      - name: Auditar el código del sitio (estricto)
+        run: ./tools/nadrika-audit/target/release/nadrika-audit check index.html --site-dir . --strict
+
+      - name: Auditar nadrika.com en vivo (informativo)
+        if: github.event_name != 'pull_request'
+        continue-on-error: true
+        run: |
+          sleep 60
+          ./tools/nadrika-audit/target/release/nadrika-audit check https://nadrika.com/

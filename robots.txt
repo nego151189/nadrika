@@ -1,0 +1,6 @@
+# nadrika.com
+User-agent: *
+Allow: /
+Disallow: /tools/
+
+Sitemap: https://nadrika.com/sitemap.xml

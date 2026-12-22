@@ -1,0 +1,9 @@
+/* TEAM */
+Nadrika — boutique tecnológica
+Guatemala, Centroamérica
+Contacto: projects@nadrika.com
+
+/* SITE */
+Estándares: HTML5, CSS3, JavaScript sin dependencias
+Fuentes: Manrope, Inter, Space Mono (autoalojadas)
+Auditoría: nadrika-audit (Rust)

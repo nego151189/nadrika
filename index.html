@@ -1,1284 +1,917 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="es-GT">
 <head>
-<meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>NADRIKA — Arquitectura SaaS para LATAM</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Desarrollo de Software a Medida en Guatemala | Nadrika</title>
+<meta name="description" content="Nadrika diseña y desarrolla sistemas a medida y plataformas SaaS para empresas en Guatemala y LATAM: ventas, inventario, logística y fintech.">
+<link rel="canonical" href="https://nadrika.com/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="author" content="Nadrika">
+<meta name="theme-color" content="#0B0F19">
+<meta name="color-scheme" content="dark">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="format-detection" content="telephone=no">
+<meta name="geo.region" content="GT">
+<meta name="geo.placename" content="Guatemala">
+
+<!-- Open Graph / redes sociales -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Nadrika">
+<meta property="og:locale" content="es_GT">
+<meta property="og:url" content="https://nadrika.com/">
+<meta property="og:title" content="Nadrika | Software a medida y plataformas SaaS en Guatemala">
+<meta property="og:description" content="Arquitectura que escala. Tecnología que trasciende. Sistemas a medida para empresas que piensan en grande.">
+<meta property="og:image" content="https://nadrika.com/assets/brand/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Nadrika, arquitectura SaaS para empresas en LATAM">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Nadrika | Software a medida y plataformas SaaS en Guatemala">
+<meta name="twitter:description" content="Sistemas a medida para empresas que piensan en grande: ventas, inventario, logística y fintech.">
+<meta name="twitter:image" content="https://nadrika.com/assets/brand/og-image.png">
+
+<!-- Íconos y PWA -->
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/brand/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+
+<!-- Fuentes propias (sin terceros) -->
+<link rel="preload" href="/assets/fonts/manrope.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+
+<!-- Datos estructurados -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://nadrika.com/#organization",
+      "name": "Nadrika",
+      "url": "https://nadrika.com/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://nadrika.com/assets/brand/logo-512.png",
+        "width": 512,
+        "height": 512
+      },
+      "image": "https://nadrika.com/assets/brand/og-image.png",
+      "slogan": "Arquitectura que escala. Tecnología que trasciende.",
+      "description": "Boutique tecnológica en Guatemala especializada en arquitectura y desarrollo de software a medida y plataformas SaaS multiempresa para empresas en LATAM.",
+      "email": "projects@nadrika.com",
+      "telephone": "+50241741369",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Guatemala",
+        "addressCountry": "GT"
+      },
+      "areaServed": [
+        { "@type": "Country", "name": "Guatemala" },
+        { "@type": "Country", "name": "El Salvador" },
+        { "@type": "Place", "name": "Latinoamérica" }
+      ],
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "telephone": "+50241741369",
+        "email": "projects@nadrika.com",
+        "contactType": "sales",
+        "availableLanguage": ["es"],
+        "areaServed": "GT"
+      },
+      "knowsAbout": [
+        "Desarrollo de software a medida",
+        "Plataformas SaaS",
+        "Arquitectura multi-tenant",
+        "Progressive Web Apps",
+        "Firebase",
+        "React",
+        "Fintech",
+        "Sistemas de inventario y logística"
+      ],
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Servicios de desarrollo",
+        "itemListElement": [
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Desarrollo de software a medida", "serviceType": "Software development" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Plataformas SaaS multiempresa", "serviceType": "SaaS development" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Dashboards y reportes empresariales", "serviceType": "Business intelligence" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "MVP Fintech", "serviceType": "Fintech development" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Sistemas logísticos y de distribución", "serviceType": "Logistics software" } }
+        ]
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://nadrika.com/#website",
+      "url": "https://nadrika.com/",
+      "name": "Nadrika",
+      "inLanguage": "es-GT",
+      "publisher": { "@id": "https://nadrika.com/#organization" }
+    },
+    {
+      "@type": "ItemList",
+      "name": "Plataformas desarrolladas por Nadrika",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "item": { "@type": "SoftwareApplication", "name": "AquaControl", "applicationCategory": "BusinessApplication", "operatingSystem": "Web, Android, iOS", "description": "Sistema de gestión para purificadoras de agua: rutas, ventas al contado y crédito, producción, inventario y gastos.", "creator": { "@id": "https://nadrika.com/#organization" } } },
+        { "@type": "ListItem", "position": 2, "item": { "@type": "SoftwareApplication", "name": "Nadrika Salones", "applicationCategory": "BusinessApplication", "operatingSystem": "Web, Android, iOS", "description": "Sistema para salones de belleza: agenda de citas, comandas, inventario, gastos y comisiones por estilista.", "creator": { "@id": "https://nadrika.com/#organization" } } },
+        { "@type": "ListItem", "position": 3, "item": { "@type": "SoftwareApplication", "name": "Distribuidora SaaS", "applicationCategory": "BusinessApplication", "operatingSystem": "Web, Android, iOS", "description": "Software para distribuidoras y mayoristas: ventas, inventario, créditos, entregas, planillas y reportes.", "creator": { "@id": "https://nadrika.com/#organization" } } },
+        { "@type": "ListItem", "position": 4, "item": { "@type": "SoftwareApplication", "name": "WalletApp", "applicationCategory": "FinanceApplication", "operatingSystem": "Web, Android, iOS", "description": "Billetera digital en Quetzales con envíos P2P, verificación por PIN y panel de cumplimiento.", "creator": { "@id": "https://nadrika.com/#organization" } } }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        { "@type": "Question", "name": "¿Qué es un sistema a medida y cuándo lo necesita mi empresa?", "acceptedAnswer": { "@type": "Answer", "text": "Un sistema a medida es software diseñado para los procesos exactos de tu empresa. Conviene cuando las hojas de Excel, los cuadernos o un software genérico ya no alcanzan para controlar ventas, inventario, créditos o rutas, y el crecimiento exige datos confiables en tiempo real." } },
+        { "@type": "Question", "name": "¿Nadrika cobra mensualidades?", "acceptedAnswer": { "@type": "Answer", "text": "Nadrika prioriza un modelo de pago único en lugar de suscripciones. Los costos de infraestructura en la nube y el soporte se detallan por separado en cada propuesta, según el uso real de la plataforma." } },
+        { "@type": "Question", "name": "¿Los sistemas funcionan en el celular?", "acceptedAnswer": { "@type": "Answer", "text": "Sí. Todas las plataformas de Nadrika son Progressive Web Apps: se instalan en Android, iPhone y computadora desde el navegador, sin pasar por tiendas de aplicaciones." } },
+        { "@type": "Question", "name": "¿Qué tan seguros están los datos de mi empresa?", "acceptedAnswer": { "@type": "Answer", "text": "Cada empresa opera en un espacio aislado. El acceso se controla por roles (administrador, operador, vendedor) con reglas de seguridad a nivel de documento en Firebase, y toda la comunicación viaja cifrada por HTTPS." } },
+        { "@type": "Question", "name": "¿Trabajan con empresas fuera de Guatemala?", "acceptedAnswer": { "@type": "Answer", "text": "Sí. Nadrika tiene base en Guatemala y atiende empresas en El Salvador y el resto de Latinoamérica de forma remota." } },
+        { "@type": "Question", "name": "¿Cómo empiezo un proyecto con Nadrika?", "acceptedAnswer": { "@type": "Answer", "text": "Agenda una consultoría estratégica por WhatsApp al +502 4174-1369 o escribe a projects@nadrika.com. En la consultoría revisamos tus procesos, definimos el alcance y entregamos una propuesta por fases." } }
+      ]
+    }
+  ]
+}
+</script>
+
 <style>
-*, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+/* Layout: single dark editorial column, 1200px container, alternating bands */
+@font-face { font-family: "Manrope"; src: url("/assets/fonts/manrope.woff2") format("woff2"); font-weight: 200 800; font-display: swap; }
+@font-face { font-family: "Inter"; src: url("/assets/fonts/inter.woff2") format("woff2"); font-weight: 100 900; font-display: swap; }
+@font-face { font-family: "Space Mono"; src: url("/assets/fonts/space-mono-400.woff2") format("woff2"); font-weight: 400; font-display: swap; }
+@font-face { font-family: "Space Mono"; src: url("/assets/fonts/space-mono-700.woff2") format("woff2"); font-weight: 700; font-display: swap; }
 
 :root {
-  --bg-primary: #0B0F19;
-  --bg-secondary: #111827;
-  --bg-card: rgba(17, 24, 39, 0.6);
+  --bg: #0B0F19;
+  --bg-2: #111827;
+  --surface: rgba(17, 24, 39, 0.6);
+  --line: rgba(255, 255, 255, 0.07);
+  --line-strong: rgba(255, 255, 255, 0.14);
+  --fg: #F9FAFB;
+  --fg-2: #9CA3AF;
+  --fg-3: #6B7280;
   --accent: #3B82F6;
-  --accent-glow: #6366F1;
-  --text-primary: #F9FAFB;
-  --text-secondary: #9CA3AF;
-  --border: rgba(255,255,255,0.06);
-  --glass: rgba(255,255,255,0.03);
+  --accent-hover: #2563EB;
+  --glow: #6366F1;
+  --accent-soft: rgba(59, 130, 246, 0.09);
+  --accent-line: rgba(59, 130, 246, 0.22);
+  --ok: #22C55E;
+  --font-display: "Manrope", "Segoe UI", system-ui, sans-serif;
+  --font-body: "Inter", "Segoe UI", system-ui, sans-serif;
+  --font-mono: "Space Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
+  --radius: 16px;
+  --gutter: max(20px, env(safe-area-inset-left, 0px));
+  color-scheme: dark;
 }
 
-html { scroll-behavior: smooth; font-size: 16px; }
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; scroll-padding-top: 96px; -webkit-text-size-adjust: 100%; }
 body {
-  font-family: 'Manrope', sans-serif;
-  background: var(--bg-primary);
-  color: var(--text-primary);
+  font-family: var(--font-body);
+  font-size: 16px;
   line-height: 1.7;
-  overflow-x: hidden;
+  background: var(--bg);
+  color: var(--fg);
   -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+img { max-width: 100%; height: auto; display: block; }
+a { color: inherit; }
+h1, h2, h3, h4 { font-family: var(--font-display); line-height: 1.15; text-wrap: balance; letter-spacing: -0.02em; }
+p { text-wrap: pretty; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 6px; }
+
+.skip-link {
+  position: absolute; left: 16px; top: -60px; z-index: 200;
+  background: var(--accent); color: #fff; padding: 0.6rem 1rem; border-radius: 8px;
+  font-weight: 600; text-decoration: none; transition: top 0.2s;
+}
+.skip-link:focus { top: 16px; }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+.container {
+  max-width: 1200px; margin: 0 auto;
+  padding-left: max(20px, env(safe-area-inset-left, 0px));
+  padding-right: max(20px, env(safe-area-inset-right, 0px));
+}
+.band { padding-block: clamp(4.5rem, 9vw, 7.5rem); position: relative; }
+.band-alt { background: var(--bg-2); }
+.mono { font-family: var(--font-mono); }
+.grad {
+  background: linear-gradient(135deg, var(--accent), var(--glow));
+  -webkit-background-clip: text; background-clip: text; color: transparent;
 }
 
-/* ===== UTILITIES ===== */
-.container { max-width: 1200px; margin: 0 auto; padding: 0 2rem; }
-.section { padding: 8rem 0; position: relative; }
-.mono { font-family: 'Space Mono', monospace; }
-.accent { color: var(--accent); }
-.glow-text {
-  background: linear-gradient(135deg, var(--accent), var(--accent-glow));
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-  background-clip: text;
+.eyebrow {
+  display: block; font-family: var(--font-mono); font-size: 0.72rem; font-weight: 700;
+  letter-spacing: 0.16em; text-transform: uppercase; color: var(--accent); margin-bottom: 1rem;
 }
+.h2 { font-size: clamp(1.9rem, 3.6vw, 2.75rem); font-weight: 800; margin-bottom: 1rem; }
+.lead { font-size: 1.06rem; color: var(--fg-2); max-width: 62ch; }
+.section-head { margin-bottom: clamp(2.5rem, 5vw, 3.5rem); max-width: 760px; }
+.section-head.center { margin-inline: auto; text-align: center; }
+.section-head.center .lead { margin-inline: auto; }
 
-/* ===== ANIMATIONS ===== */
-@keyframes fadeInUp {
-  from { opacity: 0; transform: translateY(30px); }
-  to { opacity: 1; transform: translateY(0); }
+/* Buttons */
+.btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: 0.5rem;
+  min-height: 44px; padding: 0.7rem 1.4rem; border-radius: 10px;
+  font-family: var(--font-display); font-size: 0.88rem; font-weight: 700; letter-spacing: 0.01em;
+  text-decoration: none; cursor: pointer; border: 1px solid transparent;
+  transition: background 0.25s, box-shadow 0.25s, transform 0.25s, border-color 0.25s, color 0.25s;
 }
-@keyframes fadeIn {
-  from { opacity: 0; }
-  to { opacity: 1; }
-}
-@keyframes glowPulse {
-  0%, 100% { opacity: 0.4; }
-  50% { opacity: 0.7; }
-}
-@keyframes float {
-  0%, 100% { transform: translateY(0); }
-  50% { transform: translateY(-10px); }
-}
-@keyframes slideInLeft {
-  from { opacity: 0; transform: translateX(-40px); }
-  to { opacity: 1; transform: translateX(0); }
-}
-@keyframes lineGrow {
-  from { width: 0; }
-  to { width: 100%; }
-}
+.btn-primary { background: var(--accent); color: #fff; }
+.btn-primary:hover { background: var(--accent-hover); box-shadow: 0 0 32px rgba(59, 130, 246, 0.32); transform: translateY(-1px); }
+.btn-ghost { background: transparent; color: var(--fg); border-color: var(--line-strong); }
+.btn-ghost:hover { border-color: rgba(255, 255, 255, 0.28); background: rgba(255, 255, 255, 0.03); }
+.btn-lg { min-height: 54px; padding: 0.95rem 2rem; font-size: 0.98rem; border-radius: 12px; }
+.btn svg { width: 18px; height: 18px; flex: none; }
 
-.animate-in { animation: fadeInUp 0.8s ease-out forwards; }
-.animate-in-delay-1 { animation: fadeInUp 0.8s ease-out 0.15s forwards; opacity: 0; }
-.animate-in-delay-2 { animation: fadeInUp 0.8s ease-out 0.3s forwards; opacity: 0; }
-.animate-in-delay-3 { animation: fadeInUp 0.8s ease-out 0.45s forwards; opacity: 0; }
-.animate-in-delay-4 { animation: fadeInUp 0.8s ease-out 0.6s forwards; opacity: 0; }
-
-/* ===== NOISE OVERLAY ===== */
-body::before {
-  content: '';
-  position: fixed;
-  inset: 0;
-  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.03'/%3E%3C/svg%3E");
-  pointer-events: none;
-  z-index: 9999;
-}
-
-/* ===== NAVBAR ===== */
-.navbar {
-  position: fixed;
-  top: 1rem;
-  left: 50%;
-  transform: translateX(-50%);
-  width: calc(100% - 3rem);
+/* Header */
+.site-header {
+  position: fixed; z-index: 100;
+  top: calc(env(safe-area-inset-top, 0px) + 12px);
+  left: 50%; transform: translateX(-50%);
+  width: calc(100% - 2 * max(16px, env(safe-area-inset-left, 0px)));
   max-width: 1200px;
-  z-index: 100;
-  backdrop-filter: blur(20px) saturate(1.4);
-  -webkit-backdrop-filter: blur(20px) saturate(1.4);
-  background: rgba(11, 15, 25, 0.75);
-  border: 1px solid var(--border);
-  border-radius: 16px;
-  padding: 0.85rem 2rem;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  animation: fadeIn 1s ease-out;
+  background: rgba(11, 15, 25, 0.78);
+  -webkit-backdrop-filter: blur(18px) saturate(1.4); backdrop-filter: blur(18px) saturate(1.4);
+  border: 1px solid var(--line); border-radius: var(--radius);
 }
-.navbar-logo {
-  font-weight: 800;
-  font-size: 1.15rem;
-  letter-spacing: 0.25em;
-  color: var(--text-primary);
-  text-decoration: none;
+.nav { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: 0.7rem 0.8rem 0.7rem 1.25rem; }
+.brand { display: inline-flex; align-items: center; color: var(--fg); text-decoration: none; }
+.logo { height: 24px; width: auto; display: block; }
+.nav-links { display: flex; align-items: center; gap: 2rem; list-style: none; }
+.nav-links a { font-size: 0.86rem; font-weight: 500; color: var(--fg-2); text-decoration: none; transition: color 0.2s; }
+.nav-links a:hover { color: var(--fg); }
+.nav-cta { display: flex; align-items: center; gap: 0.5rem; }
+.nav-toggle {
+  display: none; width: 44px; height: 44px; border-radius: 10px; border: 1px solid var(--line);
+  background: transparent; color: var(--fg); cursor: pointer; align-items: center; justify-content: center;
 }
-.navbar-links { display: flex; gap: 2.5rem; align-items: center; }
-.navbar-links a {
-  color: var(--text-secondary);
-  text-decoration: none;
-  font-size: 0.82rem;
-  font-weight: 500;
-  letter-spacing: 0.03em;
-  transition: color 0.3s;
+.nav-toggle span, .nav-toggle span::before, .nav-toggle span::after {
+  display: block; width: 18px; height: 2px; background: currentColor; border-radius: 2px; position: relative; transition: transform 0.25s, background 0.25s;
 }
-.navbar-links a:hover { color: var(--text-primary); }
-.btn-primary {
-  background: var(--accent);
-  color: white;
-  padding: 0.6rem 1.5rem;
-  border-radius: 10px;
-  text-decoration: none;
-  font-size: 0.82rem;
-  font-weight: 600;
-  letter-spacing: 0.02em;
-  border: none;
-  cursor: pointer;
-  transition: all 0.3s;
-  display: inline-flex;
-  align-items: center;
-  gap: 0.5rem;
-}
-.btn-primary:hover {
-  background: #2563EB;
-  box-shadow: 0 0 30px rgba(59, 130, 246, 0.3);
-  transform: translateY(-1px);
-}
-.btn-secondary {
-  background: transparent;
-  color: var(--text-secondary);
-  padding: 0.6rem 1.5rem;
-  border-radius: 10px;
-  text-decoration: none;
-  font-size: 0.85rem;
-  font-weight: 500;
-  border: 1px solid var(--border);
-  cursor: pointer;
-  transition: all 0.3s;
-  display: inline-flex;
-  align-items: center;
-  gap: 0.5rem;
-}
-.btn-secondary:hover {
-  color: var(--text-primary);
-  border-color: rgba(255,255,255,0.15);
-  background: rgba(255,255,255,0.03);
-}
+.nav-toggle span::before, .nav-toggle span::after { content: ""; position: absolute; left: 0; }
+.nav-toggle span::before { top: -6px; }
+.nav-toggle span::after { top: 6px; }
+.nav-toggle[aria-expanded="true"] span { background: transparent; }
+.nav-toggle[aria-expanded="true"] span::before { transform: translateY(6px) rotate(45deg); }
+.nav-toggle[aria-expanded="true"] span::after { transform: translateY(-6px) rotate(-45deg); }
 
-/* ===== HERO ===== */
+/* Hero */
 .hero {
-  min-height: 100vh;
-  display: flex;
-  align-items: center;
-  position: relative;
-  padding-top: 6rem;
+  position: relative; overflow: hidden;
+  padding-top: calc(env(safe-area-inset-top, 0px) + clamp(8.5rem, 16vw, 11rem));
+  padding-bottom: clamp(4rem, 8vw, 6rem);
 }
-.hero-bg-orb {
-  position: absolute;
-  border-radius: 50%;
-  filter: blur(120px);
-  animation: glowPulse 6s ease-in-out infinite;
-  pointer-events: none;
+.hero::before {
+  content: ""; position: absolute; inset: 0; pointer-events: none;
+  background-image: linear-gradient(rgba(255, 255, 255, 0.025) 1px, transparent 1px), linear-gradient(90deg, rgba(255, 255, 255, 0.025) 1px, transparent 1px);
+  background-size: 64px 64px;
+  -webkit-mask-image: radial-gradient(ellipse 70% 60% at 30% 40%, #000, transparent);
+  mask-image: radial-gradient(ellipse 70% 60% at 30% 40%, #000, transparent);
 }
-.hero-bg-orb-1 {
-  top: 15%;
-  left: 10%;
-  width: 500px;
-  height: 500px;
-  background: rgba(59, 130, 246, 0.08);
+.hero::after {
+  content: ""; position: absolute; width: 720px; height: 720px; top: -220px; left: -160px; border-radius: 50%;
+  background: radial-gradient(circle, rgba(59, 130, 246, 0.13), transparent 65%); pointer-events: none;
 }
-.hero-bg-orb-2 {
-  bottom: 10%;
-  right: 5%;
-  width: 400px;
-  height: 400px;
-  background: rgba(99, 102, 241, 0.06);
-  animation-delay: 3s;
-}
-.hero-content { position: relative; z-index: 2; max-width: 800px; }
+.hero .container { position: relative; z-index: 1; }
 .hero-tag {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.5rem;
-  font-size: 0.75rem;
-  font-weight: 600;
-  letter-spacing: 0.15em;
-  text-transform: uppercase;
-  color: var(--accent);
-  margin-bottom: 2rem;
-  padding: 0.4rem 1rem;
-  border: 1px solid rgba(59, 130, 246, 0.2);
-  border-radius: 100px;
-  background: rgba(59, 130, 246, 0.05);
+  display: inline-flex; align-items: center; gap: 0.55rem; margin-bottom: 1.75rem;
+  padding: 0.4rem 0.95rem; border-radius: 999px; border: 1px solid var(--accent-line); background: var(--accent-soft);
+  font-family: var(--font-mono); font-size: 0.7rem; letter-spacing: 0.12em; text-transform: uppercase; color: #93C5FD;
 }
-.hero-tag::before {
-  content: '';
-  width: 6px;
-  height: 6px;
-  border-radius: 50%;
-  background: var(--accent);
-  box-shadow: 0 0 10px var(--accent);
+.hero-tag::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: var(--ok); box-shadow: 0 0 10px var(--ok); }
+.hero h1 { font-size: clamp(2.5rem, 6.2vw, 4.6rem); font-weight: 800; letter-spacing: -0.035em; line-height: 1.04; max-width: 15ch; margin-bottom: 1.5rem; }
+.hero .lead { font-size: clamp(1.05rem, 1.6vw, 1.2rem); max-width: 58ch; margin-bottom: 2.25rem; }
+.hero-actions { display: flex; flex-wrap: wrap; gap: 0.85rem; margin-bottom: clamp(3rem, 6vw, 4.5rem); }
+.proof {
+  display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1px;
+  background: var(--line); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden;
 }
-.hero h1 {
-  font-size: clamp(2.8rem, 5.5vw, 4.2rem);
-  font-weight: 800;
-  line-height: 1.1;
-  letter-spacing: -0.03em;
-  margin-bottom: 1.5rem;
-}
-.hero p {
-  font-size: 1.15rem;
-  color: var(--text-secondary);
-  max-width: 600px;
-  margin-bottom: 2.5rem;
-  line-height: 1.8;
-  font-weight: 400;
-}
-.hero-buttons { display: flex; gap: 1rem; flex-wrap: wrap; }
-
-/* ===== GRID PATTERN ===== */
-.grid-bg {
-  position: absolute;
-  inset: 0;
-  background-image:
-    linear-gradient(rgba(255,255,255,0.02) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(255,255,255,0.02) 1px, transparent 1px);
-  background-size: 60px 60px;
-  mask-image: radial-gradient(ellipse 60% 50% at 50% 50%, black, transparent);
-  -webkit-mask-image: radial-gradient(ellipse 60% 50% at 50% 50%, black, transparent);
-  pointer-events: none;
+.proof > div { background: var(--bg); padding: 1.25rem 1.4rem; }
+.proof dt { font-family: var(--font-display); font-weight: 800; font-size: 1.05rem; color: var(--fg); margin-bottom: 0.15rem; }
+.proof dd { font-size: 0.82rem; color: var(--fg-2); line-height: 1.5; }
+@media (prefers-reduced-motion: no-preference) {
+  .rise { animation: rise 0.8s cubic-bezier(.2,.7,.2,1) both; }
+  .rise-2 { animation-delay: 0.08s; } .rise-3 { animation-delay: 0.16s; } .rise-4 { animation-delay: 0.24s; } .rise-5 { animation-delay: 0.32s; }
+  @keyframes rise { from { transform: translateY(18px); opacity: 0.001; } to { transform: none; opacity: 1; } }
 }
 
-/* ===== DIVIDER ===== */
-.section-divider {
-  height: 1px;
-  background: linear-gradient(90deg, transparent, var(--border), transparent);
-  margin: 0 auto;
-  max-width: 600px;
-}
+/* Solutions */
+.solutions { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1px; background: var(--line); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; }
+.solution { background: var(--bg); padding: 2rem; transition: background 0.3s; min-width: 0; }
+.solution:hover { background: #0E1320; }
+.solution .tag { font-family: var(--font-mono); font-size: 0.68rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--accent); display: block; margin-bottom: 0.9rem; }
+.solution h3 { font-size: 1.08rem; font-weight: 700; margin-bottom: 0.5rem; }
+.solution p { font-size: 0.9rem; color: var(--fg-2); line-height: 1.65; }
 
-/* ===== PHILOSOPHY ===== */
-.philosophy-header {
-  max-width: 700px;
-  margin-bottom: 4rem;
-}
-.section-label {
-  font-size: 0.7rem;
-  font-weight: 700;
-  letter-spacing: 0.2em;
-  text-transform: uppercase;
-  color: var(--accent);
-  margin-bottom: 1.2rem;
-  display: block;
-}
-.section-title {
-  font-size: clamp(2rem, 3.5vw, 2.8rem);
-  font-weight: 700;
-  line-height: 1.15;
-  letter-spacing: -0.02em;
-  margin-bottom: 1.2rem;
-}
-.section-desc {
-  font-size: 1.05rem;
-  color: var(--text-secondary);
-  line-height: 1.8;
-  max-width: 600px;
-}
-.principles-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-  gap: 1px;
-  background: var(--border);
-  border: 1px solid var(--border);
-  border-radius: 16px;
-  overflow: hidden;
-}
-.principle-item {
-  padding: 2.5rem;
-  background: var(--bg-primary);
-  transition: background 0.4s;
-}
-.principle-item:hover { background: var(--bg-secondary); }
-.principle-icon {
-  width: 40px;
-  height: 40px;
-  border-radius: 10px;
-  background: rgba(59, 130, 246, 0.08);
-  border: 1px solid rgba(59, 130, 246, 0.15);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  margin-bottom: 1.2rem;
-  font-size: 1rem;
-}
-.principle-item h3 {
-  font-size: 1rem;
-  font-weight: 700;
-  margin-bottom: 0.6rem;
-  letter-spacing: -0.01em;
-}
-.principle-item p {
-  font-size: 0.88rem;
-  color: var(--text-secondary);
-  line-height: 1.7;
-}
+/* Principles */
+.principles { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 2.5rem 3rem; }
+.principle { border-top: 1px solid var(--line-strong); padding-top: 1.4rem; min-width: 0; }
+.principle h3 { font-size: 1.02rem; font-weight: 700; margin-bottom: 0.5rem; }
+.principle p { font-size: 0.9rem; color: var(--fg-2); }
 
-/* ===== PLATFORMS ===== */
-.platforms-grid {
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 1.5rem;
-  margin-top: 3rem;
+/* Platforms */
+.platforms { display: flex; flex-direction: column; gap: 1.5rem; }
+.platform {
+  display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr); gap: clamp(2rem, 5vw, 4rem); align-items: center;
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.025), rgba(255, 255, 255, 0.01));
+  border: 1px solid var(--line); border-radius: 20px; padding: clamp(1.75rem, 4vw, 3.25rem);
+  position: relative; overflow: hidden; transition: border-color 0.35s;
 }
-.platform-card {
-  background: var(--glass);
-  border: 1px solid var(--border);
-  border-radius: 16px;
-  padding: 2.5rem;
-  transition: all 0.4s ease;
-  position: relative;
-  overflow: hidden;
+.platform::before { content: ""; position: absolute; top: 0; left: 10%; right: 10%; height: 1px; background: linear-gradient(90deg, transparent, var(--accent), transparent); opacity: 0.35; }
+.platform:hover { border-color: var(--accent-line); }
+.platform:nth-child(even) .platform-media { order: -1; }
+.platform-badges { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 1.25rem; }
+.badge {
+  font-family: var(--font-mono); font-size: 0.66rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase;
+  padding: 0.28rem 0.7rem; border-radius: 6px; color: #93C5FD; background: var(--accent-soft); border: 1px solid var(--accent-line);
 }
-.platform-card::before {
-  content: '';
-  position: absolute;
-  top: 0;
-  left: 0;
-  right: 0;
-  height: 1px;
-  background: linear-gradient(90deg, transparent, var(--accent), transparent);
-  opacity: 0;
-  transition: opacity 0.4s;
+.badge-live { color: #86EFAC; background: rgba(34, 197, 94, 0.08); border-color: rgba(34, 197, 94, 0.25); }
+.badge-soon { color: #C4B5FD; background: rgba(99, 102, 241, 0.1); border-color: rgba(99, 102, 241, 0.3); }
+.platform h3 { font-size: clamp(1.5rem, 2.6vw, 2rem); font-weight: 800; margin-bottom: 0.35rem; }
+.platform .for { font-family: var(--font-display); font-weight: 600; color: var(--fg); opacity: 0.85; margin-bottom: 1rem; }
+.platform .desc { color: var(--fg-2); font-size: 0.96rem; margin-bottom: 1.5rem; max-width: 56ch; }
+.features { list-style: none; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.55rem 1.5rem; margin-bottom: 2rem; }
+.features li { font-size: 0.86rem; color: var(--fg-2); padding-left: 1.3rem; position: relative; line-height: 1.5; }
+.features li::before { content: ""; position: absolute; left: 0; top: 0.55em; width: 7px; height: 7px; border-radius: 2px; background: var(--accent); opacity: 0.85; }
+.link-arrow {
+  display: inline-flex; align-items: center; gap: 0.45rem; min-height: 44px;
+  font-family: var(--font-display); font-weight: 700; font-size: 0.9rem; color: #93C5FD; text-decoration: none; transition: gap 0.25s, color 0.25s;
 }
-.platform-card:hover {
-  border-color: rgba(59, 130, 246, 0.15);
-  transform: translateY(-4px);
-  box-shadow: 0 20px 60px rgba(0,0,0,0.3);
-}
-.platform-card:hover::before { opacity: 1; }
-.platform-badge {
-  display: inline-block;
-  font-size: 0.65rem;
-  font-weight: 700;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
-  padding: 0.3rem 0.8rem;
-  border-radius: 6px;
-  background: rgba(59, 130, 246, 0.08);
-  color: var(--accent);
-  border: 1px solid rgba(59, 130, 246, 0.15);
-  margin-bottom: 1.5rem;
-}
-.platform-card h3 {
-  font-size: 1.3rem;
-  font-weight: 700;
-  margin-bottom: 0.8rem;
-  letter-spacing: -0.02em;
-}
-.platform-card .desc {
-  font-size: 0.9rem;
-  color: var(--text-secondary);
-  line-height: 1.7;
-  margin-bottom: 1.5rem;
-}
-.platform-features {
-  list-style: none;
-  margin-bottom: 2rem;
-}
-.platform-features li {
-  font-size: 0.82rem;
-  color: var(--text-secondary);
-  padding: 0.4rem 0;
-  display: flex;
-  align-items: center;
-  gap: 0.6rem;
-}
-.platform-features li::before {
-  content: '→';
-  color: var(--accent);
-  font-weight: 700;
-  font-size: 0.75rem;
-}
-.btn-card {
-  font-size: 0.8rem;
-  font-weight: 600;
-  color: var(--accent);
-  text-decoration: none;
-  display: inline-flex;
-  align-items: center;
-  gap: 0.4rem;
-  transition: gap 0.3s;
-  cursor: pointer;
-  background: none;
-  border: none;
-}
-.btn-card:hover { gap: 0.8rem; }
+.link-arrow:hover { gap: 0.8rem; color: #BFDBFE; }
 
-/* ===== CUSTOM DEVELOPMENT ===== */
-.custom-dev { background: var(--bg-secondary); }
-.custom-dev-grid {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 4rem;
-  align-items: center;
-  margin-top: 3rem;
+/* Carousel (native scroll-snap) */
+.platform-media { display: flex; flex-direction: column; align-items: center; min-width: 0; }
+.carousel { position: relative; width: 100%; max-width: 300px; }
+.carousel-track {
+  display: flex; overflow-x: auto; scroll-snap-type: x mandatory; scroll-behavior: smooth;
+  scrollbar-width: none; -ms-overflow-style: none; border-radius: 34px;
+  filter: drop-shadow(0 30px 50px rgba(0, 0, 0, 0.55));
 }
-.custom-dev-content { max-width: 500px; }
-.custom-dev-list {
-  list-style: none;
-  margin-top: 2rem;
-}
-.custom-dev-list li {
-  padding: 1rem 0;
-  border-bottom: 1px solid var(--border);
-  display: flex;
-  align-items: center;
-  gap: 1rem;
-  font-size: 0.95rem;
-  font-weight: 500;
-  color: var(--text-secondary);
-  transition: color 0.3s;
-}
-.custom-dev-list li:hover { color: var(--text-primary); }
-.custom-dev-list li .num {
-  font-family: 'Space Mono', monospace;
-  font-size: 0.7rem;
-  color: var(--accent);
-  background: rgba(59, 130, 246, 0.08);
-  border: 1px solid rgba(59, 130, 246, 0.15);
-  border-radius: 6px;
-  padding: 0.25rem 0.5rem;
-  min-width: 2rem;
-  text-align: center;
-}
-.custom-dev-visual {
-  position: relative;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-}
-.code-block {
-  background: rgba(0,0,0,0.4);
-  border: 1px solid var(--border);
-  border-radius: 16px;
-  padding: 2rem;
-  font-family: 'Space Mono', monospace;
-  font-size: 0.75rem;
-  line-height: 2;
-  color: var(--text-secondary);
-  width: 100%;
-  max-width: 420px;
-  position: relative;
-  overflow: hidden;
-}
-.code-block::before {
-  content: '';
-  position: absolute;
-  top: 0;
-  left: 0;
-  right: 0;
-  height: 40px;
-  background: rgba(255,255,255,0.02);
-  border-bottom: 1px solid var(--border);
-}
-.code-dots {
-  display: flex;
-  gap: 6px;
-  margin-bottom: 1.5rem;
-  position: relative;
-  z-index: 1;
-}
-.code-dots span {
-  width: 10px;
-  height: 10px;
-  border-radius: 50%;
-}
-.code-dots span:nth-child(1) { background: #EF4444; }
-.code-dots span:nth-child(2) { background: #F59E0B; }
-.code-dots span:nth-child(3) { background: #10B981; }
-.code-line { display: block; }
-.code-keyword { color: var(--accent-glow); }
-.code-string { color: #34D399; }
-.code-comment { color: #4B5563; }
-
-/* ===== ARCHITECTURE ===== */
-.arch-grid {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 1px;
-  background: var(--border);
-  border: 1px solid var(--border);
-  border-radius: 16px;
-  overflow: hidden;
-  margin-top: 3rem;
-}
-.arch-item {
-  padding: 2.5rem;
-  background: var(--bg-primary);
-  transition: background 0.3s;
-}
-.arch-item:hover { background: rgba(17, 24, 39, 0.5); }
-.arch-item h4 {
-  font-size: 0.95rem;
-  font-weight: 700;
-  margin-bottom: 0.6rem;
-}
-.arch-item .tech-tag {
-  font-family: 'Space Mono', monospace;
-  font-size: 0.7rem;
-  color: var(--accent);
-  margin-bottom: 1rem;
-  display: block;
-}
-.arch-item p {
-  font-size: 0.85rem;
-  color: var(--text-secondary);
-  line-height: 1.7;
-}
-
-/* ===== PROCESS ===== */
-.process-section { background: var(--bg-secondary); }
-.process-track {
-  display: flex;
-  justify-content: space-between;
-  margin-top: 4rem;
-  position: relative;
-}
-.process-track::before {
-  content: '';
-  position: absolute;
-  top: 28px;
-  left: 5%;
-  right: 5%;
-  height: 1px;
-  background: linear-gradient(90deg, var(--accent), var(--accent-glow), var(--accent));
-  opacity: 0.3;
-}
-.process-step {
-  text-align: center;
-  flex: 1;
-  position: relative;
-  z-index: 1;
-}
-.process-number {
-  font-family: 'Space Mono', monospace;
-  font-size: 0.65rem;
-  font-weight: 700;
-  letter-spacing: 0.1em;
-  color: var(--accent);
-  width: 56px;
-  height: 56px;
-  border-radius: 50%;
-  background: var(--bg-secondary);
-  border: 1px solid rgba(59, 130, 246, 0.25);
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  margin-bottom: 1.5rem;
-  transition: all 0.3s;
-}
-.process-step:hover .process-number {
-  background: rgba(59, 130, 246, 0.1);
-  box-shadow: 0 0 30px rgba(59, 130, 246, 0.15);
-}
-.process-step h4 {
-  font-size: 0.9rem;
-  font-weight: 700;
-  margin-bottom: 0.4rem;
-}
-.process-step p {
-  font-size: 0.78rem;
-  color: var(--text-secondary);
-  max-width: 140px;
-  margin: 0 auto;
-  line-height: 1.5;
-}
-
-/* ===== CTA ===== */
-.cta-section {
-  text-align: center;
-  padding: 10rem 0;
-  position: relative;
-  overflow: hidden;
-}
-.cta-glow {
-  position: absolute;
-  top: 50%;
-  left: 50%;
-  transform: translate(-50%, -50%);
-  width: 600px;
-  height: 600px;
-  border-radius: 50%;
-  background: radial-gradient(circle, rgba(59, 130, 246, 0.08), transparent 70%);
-  pointer-events: none;
-}
-.cta-section h2 {
-  font-size: clamp(2rem, 4vw, 3rem);
-  font-weight: 800;
-  line-height: 1.15;
-  letter-spacing: -0.03em;
-  margin-bottom: 1.5rem;
-  max-width: 600px;
-  margin-left: auto;
-  margin-right: auto;
-  position: relative;
-}
-.cta-section p {
-  font-size: 1.05rem;
-  color: var(--text-secondary);
-  margin-bottom: 2.5rem;
-  position: relative;
-}
-.btn-large {
-  background: var(--accent);
-  color: white;
-  padding: 1rem 2.5rem;
-  border-radius: 12px;
-  text-decoration: none;
-  font-size: 0.95rem;
-  font-weight: 700;
-  letter-spacing: 0.02em;
-  border: none;
-  cursor: pointer;
-  transition: all 0.3s;
-  display: inline-flex;
-  align-items: center;
-  gap: 0.6rem;
-  position: relative;
-}
-.btn-large:hover {
-  background: #2563EB;
-  box-shadow: 0 0 50px rgba(59, 130, 246, 0.3);
-  transform: translateY(-2px);
-}
-
-/* ===== FOOTER ===== */
-.footer {
-  padding: 3rem 0;
-  border-top: 1px solid var(--border);
-}
-.footer-inner {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-}
-.footer-brand h3 {
-  font-size: 0.9rem;
-  font-weight: 800;
-  letter-spacing: 0.25em;
-  margin-bottom: 0.4rem;
-}
-.footer-brand p {
-  font-size: 0.78rem;
-  color: var(--text-secondary);
-  line-height: 1.6;
-}
-.footer-right {
-  text-align: right;
-  font-size: 0.75rem;
-  color: var(--text-secondary);
-}
-.footer-right a {
-  color: var(--accent);
-  text-decoration: none;
-}
-
-/* ===== CAROUSEL SHOWCASE ===== */
-.phone-carousel {
-  position: relative;
-  width: 100%;
-  max-width: 320px;
-  margin: 2rem auto 0;
-}
-.phone-carousel-track {
-  position: relative;
-  width: 100%;
-  height: 580px;
-  overflow: hidden;
-  border-radius: 28px;
-  border: 3px solid rgba(255,255,255,0.1);
-  background: #000;
-}
-.phone-carousel-track img {
-  position: absolute;
-  inset: 0;
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  object-position: top center;
-  opacity: 0;
-  transition: opacity 0.5s ease;
-}
-.phone-carousel-track img.active { opacity: 1; }
-
+.carousel-track::-webkit-scrollbar { display: none; }
+.carousel-track figure { flex: 0 0 100%; scroll-snap-align: center; min-width: 0; }
+.carousel-track img { width: 100%; height: auto; aspect-ratio: 479 / 960; }
 .carousel-btn {
-  position: absolute;
-  top: 50%;
-  transform: translateY(-50%);
-  width: 36px;
-  height: 36px;
-  border-radius: 50%;
-  background: rgba(59, 130, 246, 0.8);
-  border: none;
-  color: white;
-  font-size: 1rem;
-  cursor: pointer;
-  z-index: 5;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  transition: all 0.3s;
-  backdrop-filter: blur(10px);
+  position: absolute; top: 46%; transform: translateY(-50%); z-index: 2;
+  width: 44px; height: 44px; border-radius: 50%; border: 1px solid var(--line-strong);
+  background: rgba(11, 15, 25, 0.85); color: var(--fg); cursor: pointer;
+  display: flex; align-items: center; justify-content: center;
+  -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px); transition: background 0.2s, border-color 0.2s;
 }
-.carousel-btn:hover {
-  background: var(--accent);
-  box-shadow: 0 0 20px rgba(59, 130, 246, 0.4);
-  transform: translateY(-50%) scale(1.1);
+.carousel-btn:hover { background: var(--accent); border-color: var(--accent); }
+.carousel-btn svg { width: 18px; height: 18px; }
+.carousel-btn.prev { left: -22px; }
+.carousel-btn.next { right: -22px; }
+.carousel-foot { display: flex; align-items: center; justify-content: space-between; gap: 1rem; margin-top: 1.1rem; width: 100%; max-width: 300px; }
+.carousel-dots { display: flex; gap: 6px; }
+.carousel-dots button {
+  width: 8px; height: 8px; padding: 0; border: 0; border-radius: 4px; cursor: pointer;
+  background: rgba(255, 255, 255, 0.18); transition: width 0.3s, background 0.3s; position: relative;
 }
-.carousel-btn.prev { left: -18px; }
-.carousel-btn.next { right: -18px; }
+.carousel-dots button::after { content: ""; position: absolute; inset: -10px -4px; }
+.carousel-dots button[aria-current="true"] { width: 22px; background: var(--accent); }
+.carousel-caption { font-size: 0.74rem; color: var(--fg-3); font-family: var(--font-mono); text-align: right; }
 
-.carousel-dots {
-  display: flex;
-  justify-content: center;
-  gap: 8px;
-  margin-top: 1rem;
+/* AI Sales teaser */
+.teaser {
+  margin-top: 1.5rem; display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 2rem; align-items: center;
+  border: 1px dashed rgba(99, 102, 241, 0.4); border-radius: 20px; padding: clamp(1.5rem, 3.5vw, 2.5rem);
+  background: radial-gradient(120% 140% at 100% 0%, rgba(99, 102, 241, 0.12), transparent 60%);
 }
-.carousel-dot {
-  width: 8px;
-  height: 8px;
-  border-radius: 50%;
-  background: rgba(255,255,255,0.15);
-  border: none;
-  cursor: pointer;
-  transition: all 0.3s;
-  padding: 0;
-}
-.carousel-dot.active {
-  background: var(--accent);
-  box-shadow: 0 0 8px rgba(59, 130, 246, 0.4);
-  width: 24px;
-  border-radius: 4px;
-}
+.teaser h3 { font-size: clamp(1.3rem, 2.2vw, 1.6rem); font-weight: 800; margin-bottom: 0.5rem; }
+.teaser p { color: var(--fg-2); font-size: 0.95rem; max-width: 64ch; }
 
-.showcase-label {
-  font-size: 0.72rem;
-  color: var(--text-secondary);
-  margin-top: 1rem;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 0.4rem;
-}
-.showcase-label::before {
-  content: '';
-  width: 16px;
-  height: 1px;
-  background: var(--accent);
-}
+/* Comparison */
+.compare-wrap { overflow-x: auto; border: 1px solid var(--line); border-radius: var(--radius); -webkit-overflow-scrolling: touch; }
+.compare { width: 100%; min-width: 720px; border-collapse: collapse; font-size: 0.9rem; }
+.compare th, .compare td { padding: 1rem 1.2rem; text-align: left; border-bottom: 1px solid var(--line); vertical-align: top; }
+.compare thead th { font-family: var(--font-mono); font-size: 0.7rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--fg-3); font-weight: 700; background: rgba(255, 255, 255, 0.015); }
+.compare thead th.us { color: #93C5FD; }
+.compare tbody th { font-weight: 600; color: var(--fg); width: 30%; }
+.compare td { color: var(--fg-2); }
+.compare td.us { color: var(--fg); background: var(--accent-soft); font-weight: 600; }
+.compare tr:last-child th, .compare tr:last-child td { border-bottom: 0; }
 
-/* Platform card with showcase */
-.platform-card.has-showcase {
-  grid-column: 1 / -1;
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 3rem;
-  align-items: center;
-}
-.platform-card.has-showcase .card-content { /* text side */ }
-.platform-card.has-showcase .card-visual {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-}
+/* Stack */
+.stack { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1px; background: var(--line); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; }
+.stack-item { background: var(--bg); padding: 2rem; min-width: 0; }
+.band-alt .stack-item { background: var(--bg-2); }
+.stack-item .tag { font-family: var(--font-mono); font-size: 0.7rem; color: var(--accent); letter-spacing: 0.08em; display: block; margin-bottom: 0.85rem; }
+.stack-item h3 { font-size: 1rem; font-weight: 700; margin-bottom: 0.45rem; }
+.stack-item p { font-size: 0.88rem; color: var(--fg-2); line-height: 1.65; }
 
-/* Alternate layout: even cards flip the order */
-.platform-card.has-showcase:nth-child(even) .card-content { order: 2; }
-.platform-card.has-showcase:nth-child(even) .card-visual { order: 1; }
+/* Process */
+.process { list-style: none; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 1.25rem; counter-reset: step; position: relative; }
+.process::before { content: ""; position: absolute; top: 27px; left: 6%; right: 6%; height: 1px; background: linear-gradient(90deg, var(--accent), var(--glow)); opacity: 0.35; }
+.process li { position: relative; min-width: 0; }
+.process .num {
+  width: 56px; height: 56px; border-radius: 50%; display: flex; align-items: center; justify-content: center;
+  font-family: var(--font-mono); font-size: 0.72rem; font-weight: 700; color: var(--accent);
+  background: var(--bg); border: 1px solid var(--accent-line); margin-bottom: 1.2rem; position: relative;
+}
+.process h3 { font-size: 0.98rem; font-weight: 700; margin-bottom: 0.35rem; }
+.process p { font-size: 0.84rem; color: var(--fg-2); line-height: 1.55; }
 
+/* FAQ */
+.faq { max-width: 860px; margin-inline: auto; display: flex; flex-direction: column; gap: 0.75rem; }
+.faq details { border: 1px solid var(--line); border-radius: 14px; background: rgba(255, 255, 255, 0.015); transition: border-color 0.25s; }
+.faq details[open] { border-color: var(--accent-line); background: rgba(59, 130, 246, 0.04); }
+.faq summary {
+  list-style: none; cursor: pointer; padding: 1.2rem 1.4rem; display: flex; justify-content: space-between; gap: 1rem; align-items: center;
+  font-family: var(--font-display); font-weight: 700; font-size: 1rem;
+}
+.faq summary::-webkit-details-marker { display: none; }
+.faq summary::after { content: "+"; font-family: var(--font-mono); color: var(--accent); font-size: 1.2rem; flex: none; transition: transform 0.25s; }
+.faq details[open] summary::after { transform: rotate(45deg); }
+.faq details p { padding: 0 1.4rem 1.3rem; color: var(--fg-2); font-size: 0.94rem; max-width: 70ch; }
+
+/* CTA */
+.cta { text-align: center; position: relative; overflow: hidden; }
+.cta::before { content: ""; position: absolute; width: 760px; height: 760px; left: 50%; top: 50%; transform: translate(-50%, -50%); border-radius: 50%; background: radial-gradient(circle, rgba(59, 130, 246, 0.12), transparent 65%); pointer-events: none; }
+.cta .container { position: relative; }
+.cta h2 { font-size: clamp(2rem, 4.6vw, 3.3rem); font-weight: 800; letter-spacing: -0.03em; max-width: 18ch; margin: 0 auto 1.25rem; }
+.cta .lead { margin: 0 auto 2.25rem; }
+.cta-actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.85rem; }
+.contact-line { margin-top: 1.75rem; font-size: 0.88rem; color: var(--fg-2); }
+.contact-line a { color: #93C5FD; text-decoration: none; }
+.contact-line a:hover { text-decoration: underline; }
+
+/* Footer */
+.site-footer { border-top: 1px solid var(--line); padding-top: 3.5rem; padding-bottom: calc(env(safe-area-inset-bottom, 0px) + 2.5rem); }
+.footer-grid { display: grid; grid-template-columns: minmax(0, 1.4fr) repeat(2, minmax(0, 1fr)); gap: 2.5rem; margin-bottom: 3rem; }
+.footer-brand .logo { height: 22px; color: var(--fg); margin-bottom: 1rem; }
+.footer-brand .slogan { font-family: var(--font-display); font-weight: 700; font-size: 1rem; margin-bottom: 0.4rem; }
+.footer-brand p { font-size: 0.86rem; color: var(--fg-2); max-width: 40ch; }
+.footer-col h2 { font-family: var(--font-mono); font-size: 0.7rem; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: var(--fg-3); margin-bottom: 1rem; }
+.footer-col ul { list-style: none; display: flex; flex-direction: column; gap: 0.55rem; }
+.footer-col a { font-size: 0.88rem; color: var(--fg-2); text-decoration: none; }
+.footer-col a:hover { color: var(--fg); }
+.footer-bottom { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 1rem; border-top: 1px solid var(--line); padding-top: 1.5rem; font-size: 0.78rem; color: var(--fg-3); }
+
+/* Responsive */
+@media (max-width: 1000px) {
+  .solutions, .stack { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .principles { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .process { grid-template-columns: 1fr; gap: 1.5rem; }
+  .process::before { top: 28px; bottom: 28px; left: 27px; right: auto; width: 1px; height: auto; background: linear-gradient(180deg, var(--accent), var(--glow)); }
+  .process li { display: grid; grid-template-columns: 56px minmax(0, 1fr); gap: 1.25rem; align-items: center; }
+  .process .num { margin-bottom: 0; }
+}
 @media (max-width: 900px) {
-  .platform-card.has-showcase {
-    grid-template-columns: 1fr;
-    gap: 2rem;
+  .nav-toggle { display: inline-flex; }
+  .nav-links {
+    display: none; position: absolute; top: calc(100% + 8px); left: 0; right: 0; flex-direction: column; align-items: stretch; gap: 0;
+    background: #0B0F19; border: 1px solid var(--line-strong); border-radius: var(--radius); padding: 0.5rem; box-shadow: 0 24px 60px rgba(0, 0, 0, 0.6);
   }
-  .platform-card.has-showcase:nth-child(even) .card-content { order: 1; }
-  .platform-card.has-showcase:nth-child(even) .card-visual { order: 2; }
-  .phone-carousel { max-width: 280px; }
-  .phone-carousel-track { height: 500px; border-radius: 24px; }
+  .nav-links.open { display: flex; }
+  .nav-links a { display: block; padding: 0.85rem 1rem; font-size: 1rem; border-radius: 10px; }
+  .nav-links a:hover { background: rgba(255, 255, 255, 0.04); }
+  .nav-cta .btn-primary { padding-inline: 1rem; }
+  .proof { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .platform { grid-template-columns: 1fr; }
+  .platform:nth-child(even) .platform-media { order: 0; }
+  .teaser { grid-template-columns: 1fr; }
+  .footer-grid { grid-template-columns: 1fr 1fr; }
+  .footer-brand { grid-column: 1 / -1; }
 }
-
-/* ===== MOBILE NAV ===== */
-.nav-toggle { display: none; background: none; border: none; cursor: pointer; padding: 0.5rem; }
-.nav-toggle span { display: block; width: 20px; height: 2px; background: var(--text-primary); margin: 4px 0; transition: all 0.3s; }
-
-/* ===== RESPONSIVE ===== */
-@media (max-width: 900px) {
-  .navbar-links { display: none; }
-  .nav-toggle { display: block; }
-  .custom-dev-grid { grid-template-columns: 1fr; gap: 2rem; }
-  .arch-grid { grid-template-columns: 1fr; }
-  .process-track { flex-direction: column; gap: 2rem; align-items: flex-start; }
-  .process-track::before { display: none; }
-  .process-step { text-align: left; display: flex; align-items: center; gap: 1.5rem; }
-  .process-number { margin-bottom: 0; flex-shrink: 0; }
-  .process-step p { margin: 0; }
-  .footer-inner { flex-direction: column; text-align: center; gap: 1.5rem; }
-  .footer-right { text-align: center; }
-  .hero h1 { font-size: 2.4rem; }
-  .platforms-grid { grid-template-columns: 1fr; }
-  .principles-grid { grid-template-columns: 1fr; }
+@media (max-width: 600px) {
+  .solutions, .stack, .principles { grid-template-columns: 1fr; }
+  .features { grid-template-columns: 1fr; }
+  .nav-cta .btn-primary .long { display: none; }
+  .hero-actions .btn { flex: 1 1 100%; }
+  .hero-tag { font-size: 0.62rem; letter-spacing: 0.08em; }
+  .carousel-btn.prev { left: -6px; }
+  .carousel-btn.next { right: -6px; }
+}
+@media (max-width: 380px) {
+  .proof { grid-template-columns: 1fr; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .carousel-track { scroll-behavior: auto; }
+  *, *::before, *::after { transition-duration: 0.01ms !important; animation-duration: 0.01ms !important; }
 }
 </style>
 </head>
 <body>
 
-<!-- ===== NAVBAR ===== -->
-<nav class="navbar">
-  <a href="#" class="navbar-logo">NADRIKA</a>
-  <div class="navbar-links">
-    <a href="#filosofia">Filosofía</a>
-    <a href="#plataformas">Plataformas</a>
-    <a href="#desarrollo">Desarrollo</a>
-    <a href="#arquitectura">Stack</a>
-    <a href="#proceso">Proceso</a>
-    <a href="https://wa.me/50241741369?text=Hola%2C%20me%20interesa%20una%20consultor%C3%ADa%20con%20Nadrika" target="_blank" class="btn-primary">Agendar Consultoría</a>
-  </div>
-  <button class="nav-toggle" onclick="document.querySelector('.navbar-links').style.display = document.querySelector('.navbar-links').style.display === 'flex' ? 'none' : 'flex'">
-    <span></span><span></span><span></span>
-  </button>
-</nav>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <symbol id="nadrika-logo" viewBox="0 0 218 34"><rect x="0" y="0" width="15" height="15" rx="2.5" fill="#3B82F6"/><rect x="19" y="0" width="15" height="15" rx="2.5" fill="#3B82F6" fill-opacity=".7"/><rect x="0" y="19" width="15" height="15" rx="2.5" fill="#6366F1" fill-opacity=".7"/><rect x="19" y="19" width="15" height="15" rx="2.5" fill="#6366F1"/><rect x="9.5" y="9.5" width="15" height="15" rx="2.5" fill="#93C5FD" fill-opacity=".45"/><g transform="translate(48 27.80)"><path fill="currentColor" d="M2.1 0.0V-21.599999999999998H5.759941406249999L15.775017700195312 -6.374899291992187V-21.599999999999998H19.434959106445312V0.0H15.775017700195312L5.759941406249999 -15.230101318359374V0.0Z M28.740000000000002 0.0 35.550025634765625 -21.599999999999998H40.84992919921875L47.65995483398437 0.0H43.93501281738281L37.75997680664062 -19.380040283203126H38.55997924804687L32.46494201660156 0.0ZM32.53998046875 -4.685022583007813V-8.059969482421875H43.87997314453125V-4.685022583007813Z M56.955 0.0V-21.599999999999998H63.83498657226562Q64.11248931884765 -21.599999999999998 64.91749053955078 -21.585Q65.7224917602539 -21.57 66.46499267578125 -21.47499938964844Q69.03748809814452 -21.154998779296875 70.81123306274412 -19.657499084472654Q72.58497802734374 -18.159999389648437 73.49997436523437 -15.853749847412109Q74.414970703125 -13.547500305175781 74.414970703125 -10.799999999999999Q74.414970703125 -8.049999389648438 73.49997436523437 -5.74374984741211Q72.58497802734374 -3.437500305175781 70.81123306274412 -1.941250762939453Q69.03748809814452 -0.445001220703125 66.46499267578125 -0.12500061035156249Q65.72499206542969 -0.03250030517578125 64.9162403869629 -0.016250152587890625Q64.10748870849609 0.0 63.83498657226562 0.0ZM60.62994323730469 -3.4099475097656247H63.83498657226562Q64.29249298095702 -3.4099475097656247 64.98874374389648 -3.4361979675292966Q65.68499450683593 -3.4624484252929686 66.22999328613281 -3.5649481201171875Q67.76000793457031 -3.8624496459960938 68.72001617431641 -4.938704681396484Q69.6800244140625 -6.0149597167968745 70.13502777099609 -7.5587205505371085Q70.59003112792968 -9.102481384277343 70.59003112792968 -10.799999999999999Q70.59003112792968 -12.560017089843749 70.12252807617188 -14.103777923583984Q69.65502502441406 -15.647538757324218 68.68876693725585 -16.69879440307617Q67.72250885009765 -17.750050048828125 66.22999328613281 -18.03505187988281Q65.68499450683593 -18.15005126953125 64.9849932861328 -18.170051879882813Q64.28499206542969 -18.190052490234375 63.83498657226562 -18.190052490234375H60.62994323730469Z M84.57 0.0V-21.599999999999998H93.49497619628906Q93.80997619628906 -21.599999999999998 94.30872207641602 -21.5775Q94.80746795654296 -21.555 95.22496765136718 -21.48Q97.09746002197265 -21.190001220703124 98.31995819091796 -20.22875289916992Q99.54245635986328 -19.267504577636718 100.13370712280273 -17.81000701904297Q100.72495788574219 -16.35250946044922 100.72495788574219 -14.570013427734374Q100.72495788574219 -11.922521667480469 99.38995971679688 -10.026275482177734Q98.05496154785156 -8.130029296875 95.29497619628906 -7.675028686523437L93.75500793457032 -7.540026855468749H88.17994262695312V0.0ZM96.97502746582032 0.0 92.71502746582031 -8.79 96.3949639892578 -9.6 101.07496398925781 0.0ZM88.17994262695312 -10.924974975585936H93.34497985839843Q93.64997863769531 -10.924974975585936 94.02122817993164 -10.954974975585937Q94.39247772216797 -10.984974975585937 94.71497863769531 -11.069974365234375Q95.60998718261719 -11.297474670410155 96.12624526977538 -11.866229095458984Q96.64250335693359 -12.434983520507812 96.85875869750976 -13.157492065429686Q97.07501403808594 -13.880000610351562 97.07501403808594 -14.570013427734374Q97.07501403808594 -15.260026245117187 96.85875869750976 -15.982534790039061Q96.64250335693359 -16.705043334960937 96.12624526977538 -17.273797760009764Q95.60998718261719 -17.842552185058594 94.71497863769531 -18.070052490234374Q94.39247772216797 -18.15755218505859 94.02122817993164 -18.1863020324707Q93.64997863769531 -18.21505187988281 93.34497985839843 -18.21505187988281H88.17994262695312Z M111.27000000000001 0.0V-21.599999999999998H114.87994262695312V0.0Z M125.985 0.0V-21.599999999999998H129.59494262695313V-11.57999267578125L138.22499267578127 -21.599999999999998H142.6649267578125L133.37489501953127 -11.005006713867187L143.2999346923828 0.0H138.71000427246094L129.59494262695313 -10.080029296874999V0.0Z M150.495 0.0 157.30502563476563 -21.599999999999998H162.60492919921876L169.41495483398438 0.0H165.6900128173828L159.51497680664065 -19.380040283203126H160.31497924804688L154.21994201660158 0.0ZM154.29498046875 -4.685022583007813V-8.059969482421875H165.63497314453127V-4.685022583007813Z"/></g></symbol>
+  <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.4.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2l-.5-.3Z"/></symbol>
+  <symbol id="i-left" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="m15 18-6-6 6-6"/></symbol>
+  <symbol id="i-right" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="m9 18 6-6-6-6"/></symbol>
+</svg>
 
-<!-- ===== HERO ===== -->
-<section class="hero">
-  <div class="hero-bg-orb hero-bg-orb-1"></div>
-  <div class="hero-bg-orb hero-bg-orb-2"></div>
-  <div class="grid-bg"></div>
-  <div class="container">
-    <div class="hero-content">
-      <div class="hero-tag animate-in">Boutique Tecnológica — Guatemala</div>
-      <h1 class="animate-in-delay-1">
-        Arquitectura SaaS para empresas que piensan <span class="glow-text">en grande.</span>
-      </h1>
-      <p class="animate-in-delay-2">
-        Diseñamos y desarrollamos plataformas digitales escalables con infraestructura moderna y visión estratégica.
-      </p>
-      <div class="hero-buttons animate-in-delay-3">
-        <a href="https://wa.me/50241741369?text=Hola%2C%20me%20interesa%20una%20consultor%C3%ADa%20estrat%C3%A9gica%20con%20Nadrika" target="_blank" class="btn-primary">Agendar Consultoría Estratégica →</a>
-        <a href="#plataformas" class="btn-secondary">Explorar Plataformas</a>
+<a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+<header class="site-header">
+  <nav class="nav" aria-label="Principal">
+    <a class="brand" href="/" aria-label="Nadrika, inicio">
+      <svg class="logo" viewBox="0 0 218 34" aria-hidden="true" focusable="false"><use href="#nadrika-logo"/></svg>
+    </a>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="#soluciones">Soluciones</a></li>
+      <li><a href="#plataformas">Plataformas</a></li>
+      <li><a href="#por-que">Por qué Nadrika</a></li>
+      <li><a href="#proceso">Proceso</a></li>
+      <li><a href="#preguntas">Preguntas</a></li>
+    </ul>
+    <div class="nav-cta">
+      <a class="btn btn-primary" href="https://wa.me/50241741369?text=Hola%2C%20me%20interesa%20agendar%20una%20consultor%C3%ADa%20con%20Nadrika" target="_blank" rel="noopener" data-track="nav_consultoria">Agendar <span class="long">&nbsp;consultoría</span></a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Abrir menú"><span></span></button>
+    </div>
+  </nav>
+</header>
+
+<main id="contenido">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="container">
+      <p class="hero-tag rise">Software a medida · Guatemala y LATAM</p>
+      <h1 id="hero-title" class="rise rise-2">Arquitectura SaaS para empresas que piensan <span class="grad">en grande.</span></h1>
+      <p class="lead rise rise-3">Diseñamos y desarrollamos sistemas a medida y plataformas digitales escalables para empresas en crecimiento: ventas, inventario, logística, servicios y fintech, sobre infraestructura moderna y con visión estratégica.</p>
+      <div class="hero-actions rise rise-4">
+        <a class="btn btn-primary btn-lg" href="https://wa.me/50241741369?text=Hola%2C%20me%20interesa%20una%20consultor%C3%ADa%20estrat%C3%A9gica%20con%20Nadrika" target="_blank" rel="noopener" data-track="hero_consultoria">
+          <svg aria-hidden="true"><use href="#i-wa"/></svg>Agendar consultoría estratégica
+        </a>
+        <a class="btn btn-ghost btn-lg" href="#plataformas">Ver plataformas en producción</a>
+      </div>
+      <dl class="proof rise rise-5">
+        <div><dt>4 plataformas</dt><dd>en producción con clientes reales</dd></div>
+        <div><dt>Pago único</dt><dd>sin depender de suscripciones</dd></div>
+        <div><dt>Instalable</dt><dd>en Android, iPhone y computadora</dd></div>
+        <div><dt>Multiempresa</dt><dd>datos aislados y acceso por roles</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <!-- SOLUCIONES -->
+  <section class="band band-alt" id="soluciones" aria-labelledby="sol-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Soluciones</span>
+        <h2 class="h2" id="sol-title">Sistemas a la medida de cómo opera tu empresa.</h2>
+        <p class="lead">Si tu operación ya no cabe en Excel, cuadernos o un software genérico, construimos la plataforma que ordena tus datos y te deja crecer sin reescribir todo cada año.</p>
+      </div>
+      <div class="solutions">
+        <article class="solution">
+          <span class="tag">Comercial</span>
+          <h3>Ventas, cotizaciones e inventario</h3>
+          <p>Ventas al contado y crédito, cuentas por cobrar, precios por tipo de cliente, existencias por presentación y alertas de stock.</p>
+        </article>
+        <article class="solution">
+          <span class="tag">Operaciones</span>
+          <h3>Logística, rutas y distribución</h3>
+          <p>Rutas de reparto, entregas con seguimiento, producción y control de materia prima para distribuidoras, mayoristas y plantas.</p>
+        </article>
+        <article class="solution">
+          <span class="tag">Servicios</span>
+          <h3>Agenda, comandas y comisiones</h3>
+          <p>Citas por bloque, atención sin cita, comandas con propinas y liquidación de comisiones para negocios de servicios.</p>
+        </article>
+        <article class="solution">
+          <span class="tag">Fintech</span>
+          <h3>Billeteras, pagos y crédito</h3>
+          <p>MVP fintech en Quetzales con envíos P2P, límites regulatorios configurables, verificación por PIN y paneles de cumplimiento.</p>
+        </article>
+        <article class="solution">
+          <span class="tag">Dirección</span>
+          <h3>Dashboards y reportes ejecutivos</h3>
+          <p>Indicadores en tiempo real para gerencia, reportes exportables a Excel y PDF, planillas y control de gastos mensual.</p>
+        </article>
+        <article class="solution">
+          <span class="tag">Automatización</span>
+          <h3>WhatsApp e inteligencia artificial</h3>
+          <p>Atención y ventas automatizadas por WhatsApp, integradas con tu catálogo, tus clientes y tus pedidos.</p>
+        </article>
       </div>
     </div>
-  </div>
-</section>
+  </section>
 
-<!-- ===== PHILOSOPHY ===== -->
-<section class="section" id="filosofia">
-  <div class="container">
-    <div class="philosophy-header">
-      <span class="section-label">Filosofía</span>
-      <h2 class="section-title">No desarrollamos aplicaciones.<br><span class="glow-text">Diseñamos infraestructura.</span></h2>
-      <p class="section-desc">
-        En Nadrika creemos que una plataforma debe nacer con visión de escalabilidad, seguridad y monetización. Cada decisión técnica es una decisión de negocio.
-      </p>
-    </div>
-    <div class="principles-grid">
-      <div class="principle-item">
-        <div class="principle-icon">◇</div>
-        <h3>Arquitectura antes que interfaz</h3>
-        <p>Los cimientos son invisibles pero sostienen todo. Primero definimos la estructura, después la experiencia.</p>
+  <!-- FILOSOFÍA -->
+  <section class="band" id="filosofia" aria-labelledby="fil-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Filosofía</span>
+        <h2 class="h2" id="fil-title">No desarrollamos aplicaciones.<br><span class="grad">Diseñamos infraestructura.</span></h2>
+        <p class="lead">Una plataforma debe nacer con visión de escalabilidad, seguridad y monetización. Cada decisión técnica es una decisión de negocio.</p>
       </div>
-      <div class="principle-item">
-        <div class="principle-icon">↗</div>
-        <h3>Escalabilidad desde el día uno</h3>
-        <p>Cada componente está diseñado para crecer sin necesidad de reescribir. La arquitectura lo permite.</p>
-      </div>
-      <div class="principle-item">
-        <div class="principle-icon">⊞</div>
-        <h3>Multi-tenant nativo</h3>
-        <p>Plataformas que sirven a múltiples empresas desde una sola instancia. Aislamiento, seguridad y eficiencia.</p>
-      </div>
-      <div class="principle-item">
-        <div class="principle-icon">⚡</div>
-        <h3>Infraestructura serverless</h3>
-        <p>Sin servidores que mantener. Escalamiento automático, costos proporcionales al uso real.</p>
-      </div>
-      <div class="principle-item">
-        <div class="principle-icon">◫</div>
-        <h3>Diseño modular</h3>
-        <p>Módulos independientes que se activan según las necesidades de cada cliente. Flexibilidad total.</p>
-      </div>
-      <div class="principle-item">
-        <div class="principle-icon">⊘</div>
-        <h3>Cero dependencias innecesarias</h3>
-        <p>Stack limpio, sin bloat. Solo herramientas que agregan valor real al producto final.</p>
+      <div class="principles">
+        <div class="principle"><h3>Arquitectura antes que interfaz</h3><p>Primero definimos la estructura de datos y los permisos. Después diseñamos la experiencia sobre una base que no se rompe.</p></div>
+        <div class="principle"><h3>Escalabilidad desde el día uno</h3><p>Cada componente está pensado para crecer en usuarios, sucursales y volumen sin reescribir el sistema.</p></div>
+        <div class="principle"><h3>Multiempresa nativo</h3><p>Una sola instancia atiende a varias empresas, cada una en su propio espacio aislado y seguro.</p></div>
+        <div class="principle"><h3>Infraestructura serverless</h3><p>Sin servidores que mantener. El sistema escala solo y el costo de nube sigue al uso real.</p></div>
+        <div class="principle"><h3>Diseño modular</h3><p>Activamos solo los módulos que tu operación necesita y agregamos nuevos sin tocar el núcleo.</p></div>
+        <div class="principle"><h3>Pensado para el celular</h3><p>Tu equipo trabaja desde el teléfono en ruta, en piso de venta o en la oficina, con la misma información.</p></div>
       </div>
     </div>
-  </div>
-</section>
+  </section>
 
-<div class="section-divider"></div>
+  <!-- PLATAFORMAS -->
+  <section class="band band-alt" id="plataformas" aria-labelledby="plat-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Plataformas</span>
+        <h2 class="h2" id="plat-title">Plataformas desarrolladas y en producción.</h2>
+        <p class="lead">Cuatro soluciones verticales funcionando hoy con empresas reales. Las capturas son de los sistemas en uso.</p>
+      </div>
 
-<!-- ===== PLATFORMS ===== -->
-<section class="section" id="plataformas">
-  <div class="container">
-    <span class="section-label">Plataformas</span>
-    <h2 class="section-title">Plataformas desarrolladas</h2>
-    <p class="section-desc">Soluciones SaaS completas, listas para producción, con arquitectura multi-tenant y diseño modular.</p>
-    
-    <div class="platforms-grid">
-      <div class="platform-card has-showcase">
-        <div class="card-content">
-          <span class="platform-badge">Multi-tenant · Logística</span>
-          <h3>AquaControl</h3>
-          <p class="desc">Sistema de gestión integral para purificadoras de agua. Reemplaza los cuadernos con una plataforma que controla rutas, ventas, créditos, gastos y comisiones desde cualquier dispositivo.</p>
-          <ul class="platform-features">
-            <li>Dashboard ejecutivo con métricas en tiempo real</li>
-            <li>Ventas al contado y crédito con cobros pendientes</li>
-            <li>Producción, inventario y materias primas</li>
-            <li>Gastos, donaciones y rutas de reparto</li>
-            <li>Precios por tipo de cliente (A, B, C)</li>
-            <li>Multi-sucursal · PWA instalable</li>
-          </ul>
-          <a href="https://wa.me/50241741369?text=Hola%2C%20quiero%20acceso%20a%20las%20pruebas%20de%20AquaControl" target="_blank" class="btn-card">Solicitar Acceso →</a>
-        </div>
-        <div class="card-visual">
-          <div class="phone-carousel" data-carousel="aqua">
-            <div class="phone-carousel-track">
-              <img src="aqua-5.png" alt="AquaControl Dashboard" class="active">
-              <img src="aqua-2.png" alt="AquaControl Módulos">
-              <img src="aqua-1.png" alt="AquaControl Productos">
-              <img src="aqua-4.png" alt="AquaControl Donaciones">
-              <img src="aqua-6.png" alt="AquaControl Gastos">
-            </div>
-            <button class="carousel-btn prev" onclick="moveCarousel('aqua',-1)">‹</button>
-            <button class="carousel-btn next" onclick="moveCarousel('aqua',1)">›</button>
-            <div class="carousel-dots">
-              <button class="carousel-dot active" onclick="goToSlide('aqua',0)"></button>
-              <button class="carousel-dot" onclick="goToSlide('aqua',1)"></button>
-              <button class="carousel-dot" onclick="goToSlide('aqua',2)"></button>
-              <button class="carousel-dot" onclick="goToSlide('aqua',3)"></button>
-              <button class="carousel-dot" onclick="goToSlide('aqua',4)"></button>
-            </div>
+      <div class="platforms">
+        <!-- AquaControl -->
+        <article class="platform" aria-labelledby="p-aqua">
+          <div class="platform-body">
+            <div class="platform-badges"><span class="badge badge-live">En producción</span><span class="badge">Multiempresa</span><span class="badge">PWA</span></div>
+            <h3 id="p-aqua">AquaControl</h3>
+            <p class="for">Sistema de gestión para purificadoras de agua</p>
+            <p class="desc">Reemplaza los cuadernos con una plataforma que controla rutas, ventas, créditos, producción, gastos y comisiones desde cualquier dispositivo.</p>
+            <ul class="features">
+              <li>Dashboard ejecutivo en tiempo real</li>
+              <li>Ventas al contado y crédito con cobros</li>
+              <li>Producción, inventario y materia prima</li>
+              <li>Gastos, donaciones y rutas de reparto</li>
+              <li>Precios por tipo de cliente A, B y C</li>
+              <li>Multisucursal</li>
+            </ul>
+            <a class="link-arrow" href="https://wa.me/50241741369?text=Hola%2C%20quiero%20acceso%20a%20las%20pruebas%20de%20AquaControl" target="_blank" rel="noopener" data-track="acceso_aquacontrol">Solicitar acceso a la demo <svg width="16" height="16" aria-hidden="true"><use href="#i-right"/></svg></a>
           </div>
-          <p class="showcase-label">Capturas reales de la plataforma en producción</p>
-        </div>
+          <div class="platform-media">
+            <div class="carousel" data-carousel aria-roledescription="carrusel" aria-label="Capturas de AquaControl">
+              <div class="carousel-track" tabindex="0">
+                <figure><img src="/assets/img/aqua-5.webp" width="479" height="960" decoding="async" alt="AquaControl: dashboard ejecutivo con ventas, producción e inventario del día"></figure>
+                <figure><img src="/assets/img/aqua-2.webp" width="479" height="960" loading="lazy" decoding="async" alt="AquaControl: menú de módulos de la plataforma"></figure>
+                <figure><img src="/assets/img/aqua-1.webp" width="479" height="960" loading="lazy" decoding="async" alt="AquaControl: catálogo de productos y precios"></figure>
+                <figure><img src="/assets/img/aqua-4.webp" width="479" height="960" loading="lazy" decoding="async" alt="AquaControl: registro de donaciones"></figure>
+                <figure><img src="/assets/img/aqua-6.webp" width="479" height="960" loading="lazy" decoding="async" alt="AquaControl: control de gastos"></figure>
+              </div>
+              <button class="carousel-btn prev" type="button" aria-label="Captura anterior"><svg aria-hidden="true"><use href="#i-left"/></svg></button>
+              <button class="carousel-btn next" type="button" aria-label="Captura siguiente"><svg aria-hidden="true"><use href="#i-right"/></svg></button>
+            </div>
+            <div class="carousel-foot"><div class="carousel-dots"></div><span class="carousel-caption">Vitaleza · producción</span></div>
+          </div>
+        </article>
+
+        <!-- Salones -->
+        <article class="platform" aria-labelledby="p-salon">
+          <div class="platform-body">
+            <div class="platform-badges"><span class="badge badge-live">En producción</span><span class="badge">Servicios</span><span class="badge">PWA</span></div>
+            <h3 id="p-salon">Salones de Belleza</h3>
+            <p class="for">Sistema de administración para salones y spas</p>
+            <p class="desc">Agenda, comandas, cobros, comisiones y paquetes prepagados centralizados y disponibles en cualquier dispositivo.</p>
+            <ul class="features">
+              <li>Ingresos del día, semana y mes</li>
+              <li>Citas por bloques y atención sin cita</li>
+              <li>Comandas con subtotales y propinas</li>
+              <li>Inventario por categoría y stock</li>
+              <li>Gastos mensuales con promedios</li>
+              <li>Comisiones por estilista</li>
+            </ul>
+            <a class="link-arrow" href="https://wa.me/50241741369?text=Hola%2C%20quiero%20acceso%20a%20las%20pruebas%20de%20Salones%20de%20Belleza" target="_blank" rel="noopener" data-track="acceso_salones">Solicitar acceso a la demo <svg width="16" height="16" aria-hidden="true"><use href="#i-right"/></svg></a>
+          </div>
+          <div class="platform-media">
+            <div class="carousel" data-carousel aria-roledescription="carrusel" aria-label="Capturas de Salones de Belleza">
+              <div class="carousel-track" tabindex="0">
+                <figure><img src="/assets/img/salon-1.webp" width="479" height="960" decoding="async" alt="Salones: dashboard ejecutivo con ingresos del día"></figure>
+                <figure><img src="/assets/img/salon-2.webp" width="479" height="960" loading="lazy" decoding="async" alt="Salones: agenda de citas"></figure>
+                <figure><img src="/assets/img/salon-3.webp" width="479" height="960" loading="lazy" decoding="async" alt="Salones: comandas con estado y propinas"></figure>
+                <figure><img src="/assets/img/salon-4.webp" width="479" height="960" loading="lazy" decoding="async" alt="Salones: inventario de productos"></figure>
+                <figure><img src="/assets/img/salon-5.webp" width="479" height="960" loading="lazy" decoding="async" alt="Salones: gastos del mes"></figure>
+              </div>
+              <button class="carousel-btn prev" type="button" aria-label="Captura anterior"><svg aria-hidden="true"><use href="#i-left"/></svg></button>
+              <button class="carousel-btn next" type="button" aria-label="Captura siguiente"><svg aria-hidden="true"><use href="#i-right"/></svg></button>
+            </div>
+            <div class="carousel-foot"><div class="carousel-dots"></div><span class="carousel-caption">Elua Salón · producción</span></div>
+          </div>
+        </article>
+
+        <!-- Distribuidora -->
+        <article class="platform" aria-labelledby="p-dist">
+          <div class="platform-body">
+            <div class="platform-badges"><span class="badge badge-live">En producción</span><span class="badge">Multiempresa</span><span class="badge">PWA</span></div>
+            <h3 id="p-dist">Distribuidora SaaS</h3>
+            <p class="for">Software para distribuidoras y mayoristas</p>
+            <p class="desc">Ventas, inventario, créditos, entregas con GPS, planillas y reportes exportables, instalable directo en el celular del equipo.</p>
+            <ul class="features">
+              <li>Ventas, créditos y tendencia</li>
+              <li>Inventario con presentaciones y alertas</li>
+              <li>Detalle de crédito por cliente</li>
+              <li>Reportes a Excel y PDF</li>
+              <li>Planillas, puestos y pagos</li>
+              <li>Entregas con ubicación</li>
+            </ul>
+            <a class="link-arrow" href="https://wa.me/50241741369?text=Hola%2C%20quiero%20acceso%20a%20las%20pruebas%20de%20Distribuidora%20SaaS" target="_blank" rel="noopener" data-track="acceso_distribuidora">Solicitar acceso a la demo <svg width="16" height="16" aria-hidden="true"><use href="#i-right"/></svg></a>
+          </div>
+          <div class="platform-media">
+            <div class="carousel" data-carousel aria-roledescription="carrusel" aria-label="Capturas de Distribuidora SaaS">
+              <div class="carousel-track" tabindex="0">
+                <figure><img src="/assets/img/dist-1.webp" width="479" height="960" decoding="async" alt="Distribuidora: dashboard con ventas, créditos y gráfica de tendencia"></figure>
+                <figure><img src="/assets/img/dist-2.webp" width="479" height="960" loading="lazy" decoding="async" alt="Distribuidora: inventario por presentación"></figure>
+                <figure><img src="/assets/img/dist-3.webp" width="479" height="960" loading="lazy" decoding="async" alt="Distribuidora: registro de ventas"></figure>
+                <figure><img src="/assets/img/dist-4.webp" width="479" height="960" loading="lazy" decoding="async" alt="Distribuidora: reportes exportables"></figure>
+                <figure><img src="/assets/img/dist-5.webp" width="479" height="960" loading="lazy" decoding="async" alt="Distribuidora: planillas y pagos"></figure>
+              </div>
+              <button class="carousel-btn prev" type="button" aria-label="Captura anterior"><svg aria-hidden="true"><use href="#i-left"/></svg></button>
+              <button class="carousel-btn next" type="button" aria-label="Captura siguiente"><svg aria-hidden="true"><use href="#i-right"/></svg></button>
+            </div>
+            <div class="carousel-foot"><div class="carousel-dots"></div><span class="carousel-caption">Distribuidora · producción</span></div>
+          </div>
+        </article>
+
+        <!-- WalletApp -->
+        <article class="platform" aria-labelledby="p-wallet">
+          <div class="platform-body">
+            <div class="platform-badges"><span class="badge badge-live">En producción</span><span class="badge">Fintech</span><span class="badge">Quetzales</span></div>
+            <h3 id="p-wallet">WalletApp</h3>
+            <p class="for">Billetera digital para el mercado guatemalteco</p>
+            <p class="desc">Envíos P2P instantáneos en Quetzales con verificación por PIN, notificaciones en tiempo real y controles de cumplimiento regulatorio integrados.</p>
+            <ul class="features">
+              <li>Saldo en tiempo real con límites visibles</li>
+              <li>Envíos instantáneos sin comisión</li>
+              <li>PIN cifrado y verificación de correo</li>
+              <li>Panel de usuarios, saldos y transacciones</li>
+              <li>Límites regulatorios por usuario</li>
+              <li>Disponible 24/7</li>
+            </ul>
+            <a class="link-arrow" href="https://wa.me/50241741369?text=Hola%2C%20quiero%20acceso%20a%20las%20pruebas%20de%20WalletApp" target="_blank" rel="noopener" data-track="acceso_wallet">Solicitar acceso a la demo <svg width="16" height="16" aria-hidden="true"><use href="#i-right"/></svg></a>
+          </div>
+          <div class="platform-media">
+            <div class="carousel" data-carousel aria-roledescription="carrusel" aria-label="Capturas de WalletApp">
+              <div class="carousel-track" tabindex="0">
+                <figure><img src="/assets/img/wallet-1.webp" width="479" height="960" decoding="async" alt="WalletApp: inicio con saldo disponible"></figure>
+                <figure><img src="/assets/img/wallet-2.webp" width="479" height="960" loading="lazy" decoding="async" alt="WalletApp: billetera y límites"></figure>
+                <figure><img src="/assets/img/wallet-3.webp" width="479" height="960" loading="lazy" decoding="async" alt="WalletApp: perfil de usuario"></figure>
+                <figure><img src="/assets/img/wallet-4.webp" width="479" height="960" loading="lazy" decoding="async" alt="WalletApp: panel administrativo de transacciones"></figure>
+                <figure><img src="/assets/img/wallet-5.webp" width="479" height="960" loading="lazy" decoding="async" alt="WalletApp: panel administrativo de usuarios"></figure>
+              </div>
+              <button class="carousel-btn prev" type="button" aria-label="Captura anterior"><svg aria-hidden="true"><use href="#i-left"/></svg></button>
+              <button class="carousel-btn next" type="button" aria-label="Captura siguiente"><svg aria-hidden="true"><use href="#i-right"/></svg></button>
+            </div>
+            <div class="carousel-foot"><div class="carousel-dots"></div><span class="carousel-caption">WalletApp · producción</span></div>
+          </div>
+        </article>
       </div>
-      
-      <div class="platform-card has-showcase">
-        <div class="card-content">
-          <span class="platform-badge">PWA · Servicios</span>
-          <h3>Salones de Belleza</h3>
-          <p class="desc">Plataforma de administración integral para salones de belleza. Agenda, comandas, cobros, comisiones y paquetes prepagados — todo centralizado y accesible desde cualquier dispositivo.</p>
-          <ul class="platform-features">
-            <li>Dashboard ejecutivo con ingresos en tiempo real</li>
-            <li>Agenda de citas por bloques y walk-ins</li>
-            <li>Comandas con subtotales, propinas y estados</li>
-            <li>Inventario de productos por categoría y stock</li>
-            <li>Gestión de gastos mensual con promedios</li>
-            <li>Comisiones y liquidaciones por estilista</li>
-          </ul>
-          <a href="https://wa.me/50241741369?text=Hola%2C%20quiero%20acceso%20a%20las%20pruebas%20de%20Salones%20de%20Belleza" target="_blank" class="btn-card">Solicitar Acceso →</a>
+
+      <aside class="teaser" aria-labelledby="p-ai">
+        <div>
+          <div class="platform-badges"><span class="badge badge-soon">En desarrollo</span><span class="badge">IA · WhatsApp</span></div>
+          <h3 id="p-ai">Nadrika AI Sales</h3>
+          <p>Un vendedor con inteligencia artificial que atiende tu WhatsApp Business: responde, recomienda productos de tu catálogo, toma el pedido y lo deja registrado para pago contra entrega. Cada negocio conecta su propio número.</p>
         </div>
-        <div class="card-visual">
-          <div class="phone-carousel" data-carousel="salon">
-            <div class="phone-carousel-track">
-              <img src="salon-1.png" alt="Salón Dashboard" class="active">
-              <img src="salon-2.png" alt="Salón Citas">
-              <img src="salon-3.png" alt="Salón Comandas">
-              <img src="salon-4.png" alt="Salón Productos">
-              <img src="salon-5.png" alt="Salón Gastos">
-            </div>
-            <button class="carousel-btn prev" onclick="moveCarousel('salon',-1)">‹</button>
-            <button class="carousel-btn next" onclick="moveCarousel('salon',1)">›</button>
-            <div class="carousel-dots">
-              <button class="carousel-dot active" onclick="goToSlide('salon',0)"></button>
-              <button class="carousel-dot" onclick="goToSlide('salon',1)"></button>
-              <button class="carousel-dot" onclick="goToSlide('salon',2)"></button>
-              <button class="carousel-dot" onclick="goToSlide('salon',3)"></button>
-              <button class="carousel-dot" onclick="goToSlide('salon',4)"></button>
-            </div>
-          </div>
-          <p class="showcase-label">Capturas reales — Elua Salón en producción</p>
-        </div>
+        <a class="btn btn-ghost" href="https://wa.me/50241741369?text=Hola%2C%20quiero%20unirme%20a%20la%20lista%20de%20espera%20de%20Nadrika%20AI%20Sales" target="_blank" rel="noopener" data-track="lista_ai_sales">Unirme a la lista de espera</a>
+      </aside>
+    </div>
+  </section>
+
+  <!-- POR QUÉ -->
+  <section class="band" id="por-que" aria-labelledby="pq-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Por qué Nadrika</span>
+        <h2 class="h2" id="pq-title">La firma que construye la infraestructura detrás de las empresas que crecen.</h2>
+        <p class="lead">No somos una agencia de sitios web ni un freelancer aislado. Trabajamos con un número limitado de empresas para entregar plataformas que duran.</p>
       </div>
-      
-      <div class="platform-card has-showcase">
-        <div class="card-content">
-          <span class="platform-badge">Multi-tenant · PWA</span>
-          <h3>Distribuidora SaaS</h3>
-          <p class="desc">Sistema profesional para distribuidoras y mayoristas. Gestión completa de ventas, inventario, créditos, entregas con GPS, planillas y reportes exportables — instalable directo en el celular.</p>
-          <ul class="platform-features">
-            <li>Dashboard con ventas, créditos y gráfica de tendencia</li>
-            <li>Inventario con múltiples presentaciones y alertas</li>
-            <li>Ventas al contado y crédito con detalle por cliente</li>
-            <li>Reportes exportables a Excel y PDF</li>
-            <li>Planillas con salarios, puestos y pagos</li>
-            <li>Multi-empresa · PWA instalable</li>
-          </ul>
-          <a href="https://wa.me/50241741369?text=Hola%2C%20quiero%20acceso%20a%20las%20pruebas%20de%20Distribuidora%20SaaS" target="_blank" class="btn-card">Solicitar Acceso →</a>
-        </div>
-        <div class="card-visual">
-          <div class="phone-carousel" data-carousel="dist">
-            <div class="phone-carousel-track">
-              <img src="dist-1.png" alt="Distribuidora Dashboard" class="active">
-              <img src="dist-2.png" alt="Distribuidora Inventario">
-              <img src="dist-3.png" alt="Distribuidora Ventas">
-              <img src="dist-4.png" alt="Distribuidora Reportes">
-              <img src="dist-5.png" alt="Distribuidora Planillas">
-            </div>
-            <button class="carousel-btn prev" onclick="moveCarousel('dist',-1)">‹</button>
-            <button class="carousel-btn next" onclick="moveCarousel('dist',1)">›</button>
-            <div class="carousel-dots">
-              <button class="carousel-dot active" onclick="goToSlide('dist',0)"></button>
-              <button class="carousel-dot" onclick="goToSlide('dist',1)"></button>
-              <button class="carousel-dot" onclick="goToSlide('dist',2)"></button>
-              <button class="carousel-dot" onclick="goToSlide('dist',3)"></button>
-              <button class="carousel-dot" onclick="goToSlide('dist',4)"></button>
-            </div>
-          </div>
-          <p class="showcase-label">Capturas reales de Distribuidora en producción</p>
-        </div>
-      </div>
-      
-      <div class="platform-card has-showcase">
-        <div class="card-content">
-          <span class="platform-badge">Fintech · Guatemala</span>
-          <h3>WalletApp</h3>
-          <p class="desc">Billetera digital para el mercado guatemalteco. Envíos P2P instantáneos en Quetzales, con verificación por PIN, notificaciones en tiempo real y controles de cumplimiento regulatorio integrados.</p>
-          <ul class="platform-features">
-            <li>Balance en tiempo real con límites visibles</li>
-            <li>Envíos instantáneos con 0% comisión</li>
-            <li>PIN SHA-256 y verificación de email</li>
-            <li>Panel admin: usuarios, saldos y transacciones</li>
-            <li>Límites regulatorios configurables por usuario</li>
-            <li>Dark theme nativo · Disponibilidad 24/7</li>
-          </ul>
-          <a href="https://wa.me/50241741369?text=Hola%2C%20quiero%20acceso%20a%20las%20pruebas%20de%20WalletApp" target="_blank" class="btn-card">Solicitar Acceso →</a>
-        </div>
-        <div class="card-visual">
-          <div class="phone-carousel" data-carousel="wallet">
-            <div class="phone-carousel-track">
-              <img src="wallet-1.png" alt="WalletApp Home" class="active">
-              <img src="wallet-2.png" alt="WalletApp Wallet">
-              <img src="wallet-3.png" alt="WalletApp Perfil">
-              <img src="wallet-4.png" alt="WalletApp Admin Transacciones">
-              <img src="wallet-5.png" alt="WalletApp Admin Usuarios">
-            </div>
-            <button class="carousel-btn prev" onclick="moveCarousel('wallet',-1)">‹</button>
-            <button class="carousel-btn next" onclick="moveCarousel('wallet',1)">›</button>
-            <div class="carousel-dots">
-              <button class="carousel-dot active" onclick="goToSlide('wallet',0)"></button>
-              <button class="carousel-dot" onclick="goToSlide('wallet',1)"></button>
-              <button class="carousel-dot" onclick="goToSlide('wallet',2)"></button>
-              <button class="carousel-dot" onclick="goToSlide('wallet',3)"></button>
-              <button class="carousel-dot" onclick="goToSlide('wallet',4)"></button>
-            </div>
-          </div>
-          <p class="showcase-label">Capturas reales de WalletApp en producción</p>
-        </div>
+      <div class="compare-wrap" role="region" aria-label="Comparación de opciones de desarrollo" tabindex="0">
+        <table class="compare">
+          <thead>
+            <tr><th scope="col"><span class="sr-only">Criterio</span></th><th scope="col" class="us">Nadrika</th><th scope="col">Agencia web</th><th scope="col">Freelancer</th><th scope="col">ERP corporativo</th></tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">Qué entrega</th><td class="us">Plataforma operativa con arquitectura propia</td><td>Sitio web o app de presentación</td><td>Código para una necesidad puntual</td><td>Software estándar que se configura</td></tr>
+            <tr><th scope="row">Arquitectura multiempresa y por roles</th><td class="us">Desde el primer día</td><td>Poco común</td><td>Depende de la persona</td><td>Sí, con implementación extensa</td></tr>
+            <tr><th scope="row">Adaptado a procesos locales</th><td class="us">Quetzales, crédito, rutas y planillas</td><td>Parcial</td><td>Parcial</td><td>Requiere consultoría adicional</td></tr>
+            <tr><th scope="row">Modelo de cobro</th><td class="us">Pago único, sin suscripción obligatoria</td><td>Por proyecto</td><td>Por hora o proyecto</td><td>Licencias recurrentes</td></tr>
+            <tr><th scope="row">Uso desde el celular</th><td class="us">PWA instalable en todas las plataformas</td><td>Variable</td><td>Variable</td><td>Módulos móviles aparte</td></tr>
+          </tbody>
+        </table>
       </div>
     </div>
-  </div>
-</section>
+  </section>
 
-<!-- ===== CUSTOM DEVELOPMENT ===== -->
-<section class="section custom-dev" id="desarrollo">
+  <!-- STACK -->
+  <section class="band band-alt" id="arquitectura" aria-labelledby="st-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Arquitectura tecnológica</span>
+        <h2 class="h2" id="st-title">Infraestructura moderna, <span class="grad">diseñada para crecer.</span></h2>
+        <p class="lead">Cada herramienta del stack se eligió por robustez y costo de operación, no por moda.</p>
+      </div>
+      <div class="stack">
+        <div class="stack-item"><span class="tag">REACT 18</span><h3>Interfaces rápidas y modulares</h3><p>Componentes reutilizables y renderizado concurrente para pantallas fluidas aun con mucha información.</p></div>
+        <div class="stack-item"><span class="tag">FIREBASE</span><h3>Backend serverless de Google Cloud</h3><p>Autenticación, base de datos y hosting administrados. Sin servidores propios que parchear ni caídas por picos de uso.</p></div>
+        <div class="stack-item"><span class="tag">FIRESTORE</span><h3>Datos en tiempo real y sin conexión</h3><p>Índices compuestos y datos desnormalizados para lecturas rápidas. La app sigue funcionando sin internet y sincroniza al volver la señal.</p></div>
+        <div class="stack-item"><span class="tag">SECURITY RULES</span><h3>Seguridad por roles</h3><p>Reglas a nivel de documento: cada usuario ve solo lo que su rol y su empresa permiten. Cero confianza por defecto.</p></div>
+        <div class="stack-item"><span class="tag">MODULAR</span><h3>Módulos que se activan por empresa</h3><p>Rutas, gastos, reportes o facturación se encienden según el plan de cada cliente sin desplegar otra versión.</p></div>
+        <div class="stack-item"><span class="tag">PWA</span><h3>Una app para todos los dispositivos</h3><p>Se instala desde el navegador en Android, iPhone y computadora, con actualizaciones automáticas y sin tiendas de aplicaciones.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROCESO -->
+  <section class="band" id="proceso" aria-labelledby="pr-title">
+    <div class="container">
+      <div class="section-head center">
+        <span class="eyebrow">Proceso</span>
+        <h2 class="h2" id="pr-title">Cinco etapas, un solo responsable.</h2>
+      </div>
+      <ol class="process">
+        <li><span class="num" aria-hidden="true">01</span><div><h3>Estrategia</h3><p>Entendemos tu operación y definimos objetivos de negocio y alcance.</p></div></li>
+        <li><span class="num" aria-hidden="true">02</span><div><h3>Arquitectura</h3><p>Diseñamos datos, roles, módulos y seguridad antes de programar.</p></div></li>
+        <li><span class="num" aria-hidden="true">03</span><div><h3>Desarrollo</h3><p>Construimos por fases con entregas que puedes probar.</p></div></li>
+        <li><span class="num" aria-hidden="true">04</span><div><h3>Implementación</h3><p>Puesta en producción, migración de datos y capacitación del equipo.</p></div></li>
+        <li><span class="num" aria-hidden="true">05</span><div><h3>Escalamiento</h3><p>Nuevos módulos, sucursales y empresas sobre la misma base.</p></div></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="band band-alt" id="preguntas" aria-labelledby="faq-title">
+    <div class="container">
+      <div class="section-head center">
+        <span class="eyebrow">Preguntas frecuentes</span>
+        <h2 class="h2" id="faq-title">Lo que nos preguntan antes de empezar.</h2>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>¿Qué es un sistema a medida y cuándo lo necesita mi empresa?</summary>
+          <p>Un sistema a medida es software diseñado para los procesos exactos de tu empresa. Conviene cuando las hojas de Excel, los cuadernos o un software genérico ya no alcanzan para controlar ventas, inventario, créditos o rutas, y el crecimiento exige datos confiables en tiempo real.</p>
+        </details>
+        <details>
+          <summary>¿Nadrika cobra mensualidades?</summary>
+          <p>Nadrika prioriza un modelo de pago único en lugar de suscripciones. Los costos de infraestructura en la nube y el soporte se detallan por separado en cada propuesta, según el uso real de la plataforma.</p>
+        </details>
+        <details>
+          <summary>¿Los sistemas funcionan en el celular?</summary>
+          <p>Sí. Todas las plataformas de Nadrika son Progressive Web Apps: se instalan en Android, iPhone y computadora desde el navegador, sin pasar por tiendas de aplicaciones.</p>
+        </details>
+        <details>
+          <summary>¿Qué tan seguros están los datos de mi empresa?</summary>
+          <p>Cada empresa opera en un espacio aislado. El acceso se controla por roles (administrador, operador, vendedor) con reglas de seguridad a nivel de documento en Firebase, y toda la comunicación viaja cifrada por HTTPS.</p>
+        </details>
+        <details>
+          <summary>¿Trabajan con empresas fuera de Guatemala?</summary>
+          <p>Sí. Nadrika tiene base en Guatemala y atiende empresas en El Salvador y el resto de Latinoamérica de forma remota.</p>
+        </details>
+        <details>
+          <summary>¿Cómo empiezo un proyecto con Nadrika?</summary>
+          <p>Agenda una consultoría estratégica por WhatsApp al +502 4174-1369 o escribe a projects@nadrika.com. En la consultoría revisamos tus procesos, definimos el alcance y entregamos una propuesta por fases.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="band cta" id="contacto" aria-labelledby="cta-title">
+    <div class="container">
+      <span class="eyebrow">Consultoría privada</span>
+      <h2 id="cta-title">Si tu empresa necesita una plataforma real, <span class="grad">hablemos.</span></h2>
+      <p class="lead">Consultoría estratégica sin compromiso. Evaluamos tu proyecto y definimos el camino técnico.</p>
+      <div class="cta-actions">
+        <a class="btn btn-primary btn-lg" href="https://wa.me/50241741369?text=Hola%2C%20me%20interesa%20una%20consultor%C3%ADa%20privada%20con%20Nadrika" target="_blank" rel="noopener" data-track="cta_whatsapp"><svg aria-hidden="true"><use href="#i-wa"/></svg>Agendar consultoría privada</a>
+        <a class="btn btn-ghost btn-lg" href="mailto:projects@nadrika.com?subject=Consultor%C3%ADa%20Nadrika" data-track="cta_email">Escribir por correo</a>
+      </div>
+      <p class="contact-line">WhatsApp <a href="https://wa.me/50241741369" target="_blank" rel="noopener">+502 4174-1369</a> · Correo <a href="mailto:projects@nadrika.com">projects@nadrika.com</a></p>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
   <div class="container">
-    <div class="custom-dev-grid">
-      <div class="custom-dev-content">
-        <span class="section-label">Desarrollo a Medida</span>
-        <h2 class="section-title">Desarrollo boutique<br><span class="glow-text">a medida.</span></h2>
-        <p class="section-desc">
-          Trabajamos con un número limitado de empresas para diseñar arquitecturas SaaS personalizadas, sólidas y listas para escalar.
-        </p>
-        <ul class="custom-dev-list">
-          <li><span class="num">01</span> SaaS empresariales</li>
-          <li><span class="num">02</span> Dashboards de alto rendimiento</li>
-          <li><span class="num">03</span> Sistemas logísticos</li>
-          <li><span class="num">04</span> MVP Fintech</li>
-          <li><span class="num">05</span> Infraestructura multiempresa</li>
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <svg class="logo" viewBox="0 0 218 34" role="img" aria-label="Nadrika"><use href="#nadrika-logo"/></svg>
+        <p class="slogan">Arquitectura que escala. Tecnología que trasciende.</p>
+        <p>Boutique tecnológica especializada en arquitectura SaaS y software a medida. Guatemala, LATAM.</p>
+      </div>
+      <nav class="footer-col" aria-labelledby="f-nav">
+        <h2 id="f-nav">Explorar</h2>
+        <ul>
+          <li><a href="#soluciones">Soluciones</a></li>
+          <li><a href="#plataformas">Plataformas</a></li>
+          <li><a href="#arquitectura">Arquitectura</a></li>
+          <li><a href="#preguntas">Preguntas frecuentes</a></li>
+        </ul>
+      </nav>
+      <div class="footer-col">
+        <h2>Contacto</h2>
+        <ul>
+          <li><a href="https://wa.me/50241741369" target="_blank" rel="noopener">WhatsApp +502 4174-1369</a></li>
+          <li><a href="mailto:projects@nadrika.com">projects@nadrika.com</a></li>
+          <li><span style="font-size:.88rem;color:var(--fg-2)">Guatemala, Centroamérica</span></li>
         </ul>
       </div>
-      <div class="custom-dev-visual">
-        <div class="code-block">
-          <div class="code-dots">
-            <span></span><span></span><span></span>
-          </div>
-          <code>
-            <span class="code-line"><span class="code-comment">// Arquitectura Nadrika</span></span>
-            <span class="code-line"><span class="code-keyword">const</span> platform = {</span>
-            <span class="code-line">  tenant: <span class="code-string">'multi'</span>,</span>
-            <span class="code-line">  scale: <span class="code-string">'serverless'</span>,</span>
-            <span class="code-line">  auth: <span class="code-string">'role_based'</span>,</span>
-            <span class="code-line">  modules: <span class="code-string">'dynamic'</span>,</span>
-            <span class="code-line">  deploy: <span class="code-string">'continuous'</span>,</span>
-            <span class="code-line">};</span>
-            <span class="code-line">&nbsp;</span>
-            <span class="code-line"><span class="code-keyword">export</span> <span class="code-keyword">default</span> platform;</span>
-          </code>
-        </div>
-      </div>
     </div>
-  </div>
-</section>
-
-<!-- ===== ARCHITECTURE ===== -->
-<section class="section" id="arquitectura">
-  <div class="container">
-    <span class="section-label">Stack Tecnológico</span>
-    <h2 class="section-title">Infraestructura moderna,<br><span class="glow-text">diseñada para crecer.</span></h2>
-    <p class="section-desc">Cada herramienta en nuestro stack fue elegida estratégicamente. No seguimos tendencias: elegimos robustez.</p>
-    
-    <div class="arch-grid">
-      <div class="arch-item">
-        <span class="tech-tag mono">REACT 18</span>
-        <h4>Interfaces Reactivas</h4>
-        <p>Componentes modulares con renderizado eficiente. Concurrent features para experiencias fluidas bajo carga.</p>
-      </div>
-      <div class="arch-item">
-        <span class="tech-tag mono">FIREBASE</span>
-        <h4>Backend Serverless</h4>
-        <p>Autenticación, base de datos en tiempo real y hosting. Sin servidores, sin DevOps, escalamiento automático.</p>
-      </div>
-      <div class="arch-item">
-        <span class="tech-tag mono">FIRESTORE</span>
-        <h4>Base de Datos NoSQL</h4>
-        <p>Queries optimizadas con índices compuestos. Datos desnormalizados para lecturas ultra-rápidas.</p>
-      </div>
-      <div class="arch-item">
-        <span class="tech-tag mono">SECURITY RULES</span>
-        <h4>Seguridad por Roles</h4>
-        <p>Reglas granulares a nivel de documento. Aislamiento de datos por empresa. Zero-trust por defecto.</p>
-      </div>
-      <div class="arch-item">
-        <span class="tech-tag mono">MODULAR</span>
-        <h4>Arquitectura de Módulos</h4>
-        <p>Cada funcionalidad es un módulo independiente que se activa o desactiva sin afectar el sistema core.</p>
-      </div>
-      <div class="arch-item">
-        <span class="tech-tag mono">MULTI-TENANT</span>
-        <h4>Multiempresa Nativo</h4>
-        <p>Un deployment, múltiples clientes. Cada empresa opera en su propio espacio aislado y seguro.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<div class="section-divider"></div>
-
-<!-- ===== PROCESS ===== -->
-<section class="section process-section" id="proceso">
-  <div class="container">
-    <div style="text-align: center; margin-bottom: 1rem;">
-      <span class="section-label">Proceso</span>
-    </div>
-    <h2 class="section-title" style="text-align: center;">Nuestro proceso</h2>
-    
-    <div class="process-track">
-      <div class="process-step">
-        <div class="process-number">01</div>
-        <div>
-          <h4>Estrategia</h4>
-          <p>Definimos objetivos de negocio y alcance técnico</p>
-        </div>
-      </div>
-      <div class="process-step">
-        <div class="process-number">02</div>
-        <div>
-          <h4>Arquitectura</h4>
-          <p>Diseñamos la estructura de datos y sistemas</p>
-        </div>
-      </div>
-      <div class="process-step">
-        <div class="process-number">03</div>
-        <div>
-          <h4>Desarrollo</h4>
-          <p>Construimos con código limpio y modular</p>
-        </div>
-      </div>
-      <div class="process-step">
-        <div class="process-number">04</div>
-        <div>
-          <h4>Implementación</h4>
-          <p>Deploy, testing y puesta en producción</p>
-        </div>
-      </div>
-      <div class="process-step">
-        <div class="process-number">05</div>
-        <div>
-          <h4>Escalamiento</h4>
-          <p>Crecimiento continuo y módulos nuevos</p>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ===== CTA ===== -->
-<section class="cta-section" id="contacto">
-  <div class="cta-glow"></div>
-  <div class="container">
-    <h2>Si tu empresa necesita una<br>plataforma real, <span class="glow-text">hablemos.</span></h2>
-    <p>Consultoría estratégica sin compromiso. Evaluamos tu proyecto y definimos el camino técnico.</p>
-    <div style="display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap; align-items: center;">
-      <a href="https://wa.me/50241741369?text=Hola%2C%20me%20interesa%20una%20consultor%C3%ADa%20privada%20con%20Nadrika" target="_blank" class="btn-large">💬 WhatsApp Directo →</a>
-      <a href="/cdn-cgi/l/email-protection#4131332e2b24223532012f202533282a206f222e2c" class="btn-secondary" style="padding: 1rem 2rem; font-size: 0.95rem;">✉ <span class="__cf_email__" data-cfemail="79090b16131c1a0d0a3917181d0b101218571a1614">[email&#160;protected]</span></a>
-    </div>
-  </div>
-</section>
-
-<!-- ===== FOOTER ===== -->
-<footer class="footer">
-  <div class="container">
-    <div class="footer-inner">
-      <div class="footer-brand">
-        <h3>NADRIKA</h3>
-        <p>Boutique tecnológica especializada en arquitectura SaaS.<br>Guatemala — LATAM</p>
-      </div>
-      <div class="footer-right">
-        <p style="margin-bottom: 0.4rem;"><a href="https://wa.me/50241741369" target="_blank" style="color: var(--accent); text-decoration: none;">+502 4174-1369</a></p>
-        <p style="margin-bottom: 0.8rem;"><a href="/cdn-cgi/l/email-protection#2a5a5845404f495e596a444b4e5843414b04494547" style="color: var(--accent); text-decoration: none;"><span class="__cf_email__" data-cfemail="f9898b96939c9a8d8ab997989d8b909298d79a9694">[email&#160;protected]</span></a></p>
-        <p>© 2026 Nadrika. Todos los derechos reservados.</p>
-      </div>
+    <div class="footer-bottom">
+      <span>© 2026 Nadrika. Todos los derechos reservados.</span>
+      <span>Hecho en Guatemala</span>
     </div>
   </div>
 </footer>
 
-<!-- ===== SCROLL ANIMATIONS ===== -->
-<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>
-  // Carousel state
-  const carouselState = {};
-
-  function moveCarousel(id, dir) {
-    const carousel = document.querySelector('[data-carousel="'+id+'"]');
-    const imgs = carousel.querySelectorAll('.phone-carousel-track img');
-    const dots = carousel.querySelectorAll('.carousel-dot');
-    if (!carouselState[id]) carouselState[id] = 0;
-    imgs[carouselState[id]].classList.remove('active');
-    dots[carouselState[id]].classList.remove('active');
-    carouselState[id] = (carouselState[id] + dir + imgs.length) % imgs.length;
-    imgs[carouselState[id]].classList.add('active');
-    dots[carouselState[id]].classList.add('active');
-  }
-
-  function goToSlide(id, index) {
-    const carousel = document.querySelector('[data-carousel="'+id+'"]');
-    const imgs = carousel.querySelectorAll('.phone-carousel-track img');
-    const dots = carousel.querySelectorAll('.carousel-dot');
-    if (!carouselState[id]) carouselState[id] = 0;
-    imgs[carouselState[id]].classList.remove('active');
-    dots[carouselState[id]].classList.remove('active');
-    carouselState[id] = index;
-    imgs[carouselState[id]].classList.add('active');
-    dots[carouselState[id]].classList.add('active');
-  }
-
-  // Auto-rotate
-  ['aqua','salon','dist','wallet'].forEach(function(id) {
-    carouselState[id] = 0;
-    setInterval(function() { moveCarousel(id, 1); }, 4000 + Math.random() * 1000);
-  });
-
-  // Scroll animations
-  const observer = new IntersectionObserver(function(entries) {
-    entries.forEach(function(entry) {
-      if (entry.isIntersecting) {
-        en
+<script src="/assets/js/main.js" defer></script>
+</body>
+</html>

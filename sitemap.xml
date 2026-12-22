@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://nadrika.com/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <image:image><image:loc>https://nadrika.com/assets/img/aqua-5.webp</image:loc></image:image>
+    <image:image><image:loc>https://nadrika.com/assets/img/salon-1.webp</image:loc></image:image>
+    <image:image><image:loc>https://nadrika.com/assets/img/dist-1.webp</image:loc></image:image>
+    <image:image><image:loc>https://nadrika.com/assets/img/wallet-1.webp</image:loc></image:image>
+  </url>
+</urlset>
