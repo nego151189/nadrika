@@ -7,6 +7,10 @@
 <title>Desarrollo de Software a Medida en Guatemala | Nadrika</title>
 <meta name="description" content="Nadrika diseña y desarrolla sistemas a medida y plataformas SaaS para empresas en Guatemala y LATAM: ventas, inventario, logística y fintech.">
 <link rel="canonical" href="https://nadrika.com/">
+<link rel="alternate" hreflang="es" href="https://nadrika.com/">
+<link rel="alternate" hreflang="en" href="https://nadrika.com/en/">
+<link rel="alternate" hreflang="pt" href="https://nadrika.com/pt/">
+<link rel="alternate" hreflang="x-default" href="https://nadrika.com/en/">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <meta name="author" content="Nadrika">
 <meta name="theme-color" content="#0B0F19">
@@ -70,16 +74,14 @@
       },
       "areaServed": [
         { "@type": "Country", "name": "Guatemala" },
-        { "@type": "Country", "name": "El Salvador" },
-        { "@type": "Place", "name": "Latinoamérica" }
+        { "@type": "Place", "name": "Todo el mundo" }
       ],
       "contactPoint": {
         "@type": "ContactPoint",
         "telephone": "+50241741369",
         "email": "projects@nadrika.com",
         "contactType": "sales",
-        "availableLanguage": ["es"],
-        "areaServed": "GT"
+        "availableLanguage": ["es"]
       },
       "knowsAbout": [
         "Desarrollo de software a medida",
@@ -128,7 +130,7 @@
         { "@type": "Question", "name": "¿Nadrika cobra mensualidades?", "acceptedAnswer": { "@type": "Answer", "text": "Nadrika prioriza un modelo de pago único en lugar de suscripciones. Los costos de infraestructura en la nube y el soporte se detallan por separado en cada propuesta, según el uso real de la plataforma." } },
         { "@type": "Question", "name": "¿Los sistemas funcionan en el celular?", "acceptedAnswer": { "@type": "Answer", "text": "Sí. Todas las plataformas de Nadrika son Progressive Web Apps: se instalan en Android, iPhone y computadora desde el navegador, sin pasar por tiendas de aplicaciones." } },
         { "@type": "Question", "name": "¿Qué tan seguros están los datos de mi empresa?", "acceptedAnswer": { "@type": "Answer", "text": "Cada empresa opera en un espacio aislado. El acceso se controla por roles (administrador, operador, vendedor) con reglas de seguridad a nivel de documento en Firebase, y toda la comunicación viaja cifrada por HTTPS." } },
-        { "@type": "Question", "name": "¿Trabajan con empresas fuera de Guatemala?", "acceptedAnswer": { "@type": "Answer", "text": "Sí. Nadrika tiene base en Guatemala y atiende empresas en El Salvador y el resto de Latinoamérica de forma remota." } },
+        { "@type": "Question", "name": "¿Trabajan con empresas fuera de Guatemala?", "acceptedAnswer": { "@type": "Answer", "text": "Sí. Nadrika tiene su base en Guatemala y puede atender de forma remota a empresas de cualquier país." } },
         { "@type": "Question", "name": "¿Cómo empiezo un proyecto con Nadrika?", "acceptedAnswer": { "@type": "Answer", "text": "Agenda una consultoría estratégica por WhatsApp al +502 4174-1369 o escribe a projects@nadrika.com. En la consultoría revisamos tus procesos, definimos el alcance y entregamos una propuesta por fases." } }
       ]
     }
@@ -260,6 +262,22 @@ p { text-wrap: pretty; }
 .nav-toggle[aria-expanded="true"] span { background: transparent; }
 .nav-toggle[aria-expanded="true"] span::before { transform: translateY(6px) rotate(45deg); }
 .nav-toggle[aria-expanded="true"] span::after { transform: translateY(-6px) rotate(-45deg); }
+
+.langs { display: flex; align-items: center; gap: 0.15rem; }
+.nav-links .langs a { padding: 0.4rem 0.45rem; font-size: 0.78rem; border-radius: 6px; }
+.langs a[aria-current="true"] { color: var(--fg); font-weight: 700; }
+.footer-bottom .langs { gap: 1.1rem; }
+.footer-bottom .langs a { color: var(--fg-2); text-decoration: none; }
+.footer-bottom .langs a:hover { color: var(--fg); }
+.lang-bar {
+  position: fixed; z-index: 90; left: 50%; transform: translateX(-50%); bottom: calc(env(safe-area-inset-bottom, 0px) + 16px);
+  width: max-content; max-width: calc(100% - 32px); display: flex; align-items: center; gap: 0.75rem;
+  background: #111827; border: 1px solid var(--line-strong); border-radius: 14px; padding: 0.6rem 0.6rem 0.6rem 1.1rem;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.55); font-size: 0.9rem;
+}
+.lang-bar .btn { white-space: nowrap; }
+.lang-bar button { width: 44px; height: 44px; flex: none; border: 0; border-radius: 10px; background: transparent; color: var(--fg-2); font-size: 1.3rem; line-height: 1; cursor: pointer; }
+.lang-bar button:hover { color: var(--fg); background: rgba(255, 255, 255, 0.05); }
 
 /* Hero */
 .hero {
@@ -462,7 +480,7 @@ p { text-wrap: pretty; }
   .process li { display: grid; grid-template-columns: 56px minmax(0, 1fr); gap: 1.25rem; align-items: center; }
   .process .num { margin-bottom: 0; }
 }
-@media (max-width: 900px) {
+@media (max-width: 1080px) {
   .nav-toggle { display: inline-flex; }
   .nav-links {
     display: none; position: absolute; top: calc(100% + 8px); left: 0; right: 0; flex-direction: column; align-items: stretch; gap: 0;
@@ -472,6 +490,10 @@ p { text-wrap: pretty; }
   .nav-links a { display: block; padding: 0.85rem 1rem; font-size: 1rem; border-radius: 10px; }
   .nav-links a:hover { background: rgba(255, 255, 255, 0.04); }
   .nav-cta .btn-primary { padding-inline: 1rem; }
+  .nav-links .langs { padding: 0.35rem 0.25rem 0.25rem; border-top: 1px solid var(--line); }
+  .nav-links .langs a { padding: 0.75rem 0.9rem; }
+}
+@media (max-width: 900px) {
   .proof { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .platform { grid-template-columns: 1fr; }
   .platform:nth-child(even) .platform-media { order: 0; }
@@ -521,6 +543,11 @@ p { text-wrap: pretty; }
       <li><a href="#por-que">Por qué Nadrika</a></li>
       <li><a href="#proceso">Proceso</a></li>
       <li><a href="#preguntas">Preguntas</a></li>
+      <li class="langs" role="group" aria-label="Idioma">
+        <a href="/" hreflang="es" lang="es" data-lang="es" title="Español" aria-current="true">ES</a>
+        <a href="/en/" hreflang="en" lang="en" data-lang="en" title="English">EN</a>
+        <a href="/pt/" hreflang="pt" lang="pt" data-lang="pt" title="Português">PT</a>
+      </li>
     </ul>
     <div class="nav-cta">
       <a class="btn btn-primary" href="https://wa.me/50241741369?text=Hola%2C%20me%20interesa%20agendar%20una%20consultor%C3%ADa%20con%20Nadrika" target="_blank" rel="noopener" data-track="nav_consultoria">Agendar<span class="long"> consultoría</span></a>
@@ -534,7 +561,7 @@ p { text-wrap: pretty; }
   <!-- HERO -->
   <section class="hero" aria-labelledby="hero-title">
     <div class="container">
-      <p class="hero-tag rise">Software a medida · Guatemala y LATAM</p>
+      <p class="hero-tag rise">Software a medida · Guatemala y el mundo</p>
       <h1 id="hero-title" class="rise rise-2">Arquitectura SaaS para empresas que piensan <span class="grad">en grande.</span></h1>
       <p class="lead rise rise-3">Diseñamos y desarrollamos sistemas a medida y plataformas digitales escalables para empresas en crecimiento: ventas, inventario, logística, servicios y fintech, sobre infraestructura moderna y con visión estratégica.</p>
       <div class="hero-actions rise rise-4">
@@ -803,7 +830,7 @@ p { text-wrap: pretty; }
       </div>
       <div class="stack">
         <div class="stack-item"><span class="tag">REACT 18</span><h3>Interfaces rápidas y modulares</h3><p>Componentes reutilizables y renderizado concurrente para pantallas fluidas aun con mucha información.</p></div>
-        <div class="stack-item"><span class="tag">FIREBASE</span><h3>Backend serverless de Google Cloud</h3><p>Autenticación, base de datos y hosting administrados. Sin servidores propios que parchear ni caídas por picos de uso.</p></div>
+        <div class="stack-item"><span class="tag">FIREBASE</span><h3>Backend serverless de Google Cloud</h3><p>Autenticación, base de datos y hosting administrados. Sin servidores propios que parchear.</p></div>
         <div class="stack-item"><span class="tag">FIRESTORE</span><h3>Datos en tiempo real y sin conexión</h3><p>Índices compuestos y datos desnormalizados para lecturas rápidas. La app sigue funcionando sin internet y sincroniza al volver la señal.</p></div>
         <div class="stack-item"><span class="tag">SECURITY RULES</span><h3>Seguridad por roles</h3><p>Reglas a nivel de documento: cada usuario ve solo lo que su rol y su empresa permiten. Cero confianza por defecto.</p></div>
         <div class="stack-item"><span class="tag">MODULAR</span><h3>Módulos que se activan por empresa</h3><p>Rutas, gastos, reportes o facturación se encienden según el plan de cada cliente sin desplegar otra versión.</p></div>
@@ -855,7 +882,7 @@ p { text-wrap: pretty; }
         </details>
         <details>
           <summary>¿Trabajan con empresas fuera de Guatemala?</summary>
-          <p>Sí. Nadrika tiene base en Guatemala y atiende empresas en El Salvador y el resto de Latinoamérica de forma remota.</p>
+          <p>Sí. Nadrika tiene su base en Guatemala y puede atender de forma remota a empresas de cualquier país.</p>
         </details>
         <details>
           <summary>¿Cómo empiezo un proyecto con Nadrika?</summary>
@@ -887,7 +914,7 @@ p { text-wrap: pretty; }
       <div class="footer-brand">
         <svg class="logo" viewBox="0 0 218 34" role="img" aria-label="Nadrika"><use href="#nadrika-logo"/></svg>
         <p class="slogan">Arquitectura que escala. Tecnología que trasciende.</p>
-        <p>Boutique tecnológica especializada en arquitectura SaaS y software a medida. Guatemala, LATAM.</p>
+        <p>Boutique tecnológica especializada en arquitectura SaaS y software a medida. De Guatemala para el mundo.</p>
       </div>
       <nav class="footer-col" aria-labelledby="f-nav">
         <h2 id="f-nav">Explorar</h2>
@@ -909,6 +936,11 @@ p { text-wrap: pretty; }
     </div>
     <div class="footer-bottom">
       <span>© 2026 Nadrika. Todos los derechos reservados.</span>
+      <span class="langs">
+        <a href="/" hreflang="es" lang="es" data-lang="es" aria-current="true">Español</a>
+        <a href="/en/" hreflang="en" lang="en" data-lang="en">English</a>
+        <a href="/pt/" hreflang="pt" lang="pt" data-lang="pt">Português</a>
+      </span>
       <span>Hecho en Guatemala</span>
     </div>
   </div>

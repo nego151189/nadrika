@@ -15,3 +15,12 @@ cargo build --release --manifest-path tools/nadrika-audit/Cargo.toml
 # Auditar el sitio en vivo (incluye headers de seguridad de Cloudflare)
 ./tools/nadrika-audit/target/release/nadrika-audit check https://nadrika.com/
 ```
+
+## i18n (español, inglés, portugués)
+
+`index.html` es la fuente en español. `/en/` y `/pt/` se generan; no se editan a mano.
+
+```bash
+# 1. Editar index.html   2. Traducir los textos nuevos en tools/i18n/strings.json   3. Generar:
+python3 tools/i18n/build.py
+```

@@ -28,7 +28,13 @@ jobs:
         run: cargo build --release --manifest-path tools/nadrika-audit/Cargo.toml
 
       - name: Auditar el código del sitio (estricto)
-        run: ./tools/nadrika-audit/target/release/nadrika-audit check index.html --site-dir . --strict
+        run: |
+          for page in index.html en/index.html pt/index.html; do
+            ./tools/nadrika-audit/target/release/nadrika-audit check "$page" --site-dir . --strict
+          done
+
+      - name: Verificar que las traducciones estén al día
+        run: python3 tools/i18n/build.py --check
 
       - name: Auditar nadrika.com en vivo (informativo)
         if: github.event_name != 'pull_request'

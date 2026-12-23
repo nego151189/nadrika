@@ -4,6 +4,59 @@
 
   var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
+  /* ---------- Idioma ---------- */
+  var LANGS = {
+    es: { path: '/', open: 'Abrir menú', close: 'Cerrar menú', shot: 'Ver captura {i} de {n}', ask: 'Esta página está disponible en español.', go: 'Ver en español', dismiss: 'Cerrar' },
+    en: { path: '/en/', open: 'Open menu', close: 'Close menu', shot: 'View screenshot {i} of {n}', ask: 'This page is available in English.', go: 'View in English', dismiss: 'Close' },
+    pt: { path: '/pt/', open: 'Abrir menu', close: 'Fechar menu', shot: 'Ver captura {i} de {n}', ask: 'Esta página está disponível em português.', go: 'Ver em português', dismiss: 'Fechar' }
+  };
+  var current = (document.documentElement.lang || 'es').slice(0, 2);
+  if (!LANGS[current]) current = 'es';
+  var T = LANGS[current];
+
+  function readLang() { try { return localStorage.getItem('nadrika-lang'); } catch (e) { return null; } }
+  function saveLang(l) { try { localStorage.setItem('nadrika-lang', l); } catch (e) { /* sin almacenamiento */ } }
+
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest('a[data-lang]');
+    if (a) saveLang(a.getAttribute('data-lang'));
+  });
+
+  (function chooseLanguage() {
+    var saved = readLang();
+    var internal = document.referrer.indexOf(location.origin + '/') === 0;
+    // Quien ya eligió idioma entra directo a su versión.
+    if (LANGS[saved]) {
+      if (saved !== current && !internal) location.replace(LANGS[saved].path + location.hash);
+      return;
+    }
+    // Primera visita: se sugiere según el idioma del navegador, sin redirigir (así Google indexa cada versión).
+    var prefs = (navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language || ''])
+      .map(function (l) { return l.slice(0, 2).toLowerCase(); });
+    var want = prefs.filter(function (l) { return LANGS[l]; })[0] || 'en';
+    if (want === current) return;
+    var W = LANGS[want];
+    var bar = document.createElement('div');
+    bar.className = 'lang-bar';
+    bar.lang = want;
+    bar.setAttribute('role', 'region');
+    bar.setAttribute('aria-label', W.go);
+    var text = document.createElement('span');
+    text.textContent = W.ask;
+    var go = document.createElement('a');
+    go.className = 'btn btn-primary';
+    go.href = W.path;
+    go.setAttribute('data-lang', want);
+    go.textContent = W.go;
+    var x = document.createElement('button');
+    x.type = 'button';
+    x.setAttribute('aria-label', W.dismiss);
+    x.textContent = '\u00d7';
+    x.addEventListener('click', function () { saveLang(current); bar.remove(); });
+    bar.append(text, go, x);
+    document.body.appendChild(bar);
+  })();
+
   /* ---------- Menú móvil ---------- */
   var toggle = document.querySelector('.nav-toggle');
   var links = document.getElementById('nav-links');
@@ -11,7 +64,7 @@
     var setOpen = function (open) {
       links.classList.toggle('open', open);
       toggle.setAttribute('aria-expanded', String(open));
-      toggle.setAttribute('aria-label', open ? 'Cerrar menú' : 'Abrir menú');
+      toggle.setAttribute('aria-label', open ? T.close : T.open);
     };
     toggle.addEventListener('click', function () {
       setOpen(toggle.getAttribute('aria-expanded') !== 'true');
@@ -39,7 +92,7 @@
       slides.forEach(function (_, i) {
         var b = document.createElement('button');
         b.type = 'button';
-        b.setAttribute('aria-label', 'Ver captura ' + (i + 1) + ' de ' + slides.length);
+        b.setAttribute('aria-label', T.shot.replace('{i}', i + 1).replace('{n}', slides.length));
         b.addEventListener('click', function () { go(i); pause(); });
         dotsBox.appendChild(b);
         dots.push(b);
