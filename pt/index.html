@@ -237,7 +237,15 @@
           "name": "A Nadrika cobra mensalidades?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "A Nadrika prioriza o pagamento único em vez de assinaturas, com projetos a partir de GTQ 1.200 conforme o escopo. Inclui 30 dias de suporte a partir da entrada em produção. A infraestrutura em nuvem e o suporte adicional são detalhados separadamente em cada proposta."
+            "text": "A Nadrika prioriza o pagamento único em vez de assinaturas, com projetos a partir de GTQ 1.200, com IVA incluído, conforme o escopo. Inclui 60 dias de suporte a partir da entrada em produção. A infraestrutura em nuvem e o suporte adicional são detalhados separadamente em cada proposta."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Vocês podem integrar a fatura eletrônica (FEL)?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sim. A Nadrika não emite faturas FEL (a fatura eletrônica da Guatemala) diretamente, mas pode integrar seu sistema a um certificador autorizado pela autoridade fiscal (SAT). A integração é orçada à parte, conforme o certificador que você usa."
           }
         },
         {
@@ -835,7 +843,7 @@ p { text-wrap: pretty; }
           </ul>
           <p class="plan-empty" hidden>Escolha pelo menos uma área para ver sua proposta inicial.</p>
           <div class="plan-now">
-          <p data-now="excel" hidden>Passamos seus dados para o sistema para você não começar do zero.</p>
+          <p data-now="excel" hidden>A partir do plano Processo, passamos seus dados para o sistema para você não começar do zero.</p>
           <p data-now="corto" hidden>Analisamos o que manter e o que substituir antes de programar.</p>
           <p data-now="varios" hidden>Definimos uma única fonte de dados para toda a empresa.</p>
           <p data-now="cero" hidden>Definimos com você a primeira versão, só com o essencial.</p>
@@ -847,7 +855,7 @@ p { text-wrap: pretty; }
           <a class="plan-ref" data-ref="reportes" href="#p-dist" hidden><img src="/assets/img/dist-4.webp" width="479" height="960" loading="lazy" alt=""><span><small>Já funciona em</small><strong>Distribuidora SaaS</strong></span><svg width="16" height="16" aria-hidden="true"><use href="#i-right"/></svg></a>
           <a class="plan-ref" data-ref="ia" href="#p-ai" hidden><span><small>Em desenvolvimento</small><strong>Nadrika AI Sales</strong></span><svg width="16" height="16" aria-hidden="true"><use href="#i-right"/></svg></a>
           <a class="btn btn-primary btn-lg plan-send" id="plan-send" href="https://wa.me/50241741369?text=Ol%C3%A1%2C%20gostaria%20de%20um%20or%C3%A7amento%20para%20um%20sistema%20sob%20medida%20com%20a%20Nadrika." target="_blank" rel="noopener" data-track="armador_enviar"><svg aria-hidden="true"><use href="#i-wa"/></svg>Enviar pelo WhatsApp</a>
-          <p class="plan-terms"><a href="#precios">A partir de GTQ 1.200 · 30 dias de suporte incluídos</a></p>
+          <p class="plan-terms"><a href="#precios">A partir de GTQ 1.200 · 60 dias de suporte incluídos</a></p>
           <p class="plan-note">O WhatsApp abre com seu resumo escrito. Você decide se envia.</p>
           <div hidden>
             <span id="msg-hola">Olá, gostaria de um orçamento para um sistema sob medida com a Nadrika.</span>
@@ -859,12 +867,12 @@ p { text-wrap: pretty; }
       </form>
 
       <dl class="answers">
-        <div><dt>Quanto custa?</dt><dd>A partir de GTQ 1.200 (quetzais guatemaltecos) em pagamento único, conforme o escopo. A nuvem e o suporte adicional são detalhados à parte na sua proposta.</dd></div>
+        <div><dt>Quanto custa?</dt><dd>A partir de GTQ 1.200 (quetzais guatemaltecos) em pagamento único, com IVA incluído. A nuvem e o suporte adicional são detalhados à parte na sua proposta.</dd></div>
         <div><dt>Como sei que está avançando?</dt><dd>Construímos por fases com entregas que você pode testar, não só relatórios.</dd></div>
         <div><dt>Com quem eu falo?</dt><dd>Um só responsável, da primeira reunião até a entrada em operação.</dd></div>
-        <div><dt>O que acontece com meus dados?</dt><dd>Migramos para o novo sistema. Cada pessoa vê apenas o que sua função permite.</dd></div>
+        <div><dt>O que acontece com meus dados?</dt><dd>A migração para o novo sistema está incluída a partir do plano Processo. Cada pessoa vê apenas o que sua função permite.</dd></div>
         <div><dt>O código é meu?</dt><dd>Se você solicitar, o código fica em nome da sua empresa, com a documentação.</dd></div>
-        <div><dt>E depois da entrega?</dt><dd>Inclui 30 dias de suporte a partir da entrada do sistema em produção.</dd></div>
+        <div><dt>E depois da entrega?</dt><dd>Inclui 60 dias de suporte a partir da entrada do sistema em produção.</dd></div>
       </dl>
     </div>
   </section>
@@ -1068,6 +1076,7 @@ p { text-wrap: pretty; }
             <li>Vários módulos conectados entre si</li>
             <li>Permissões conforme a função de cada pessoa</li>
             <li>Relatórios do processo</li>
+            <li>Migração dos seus dados atuais</li>
           </ul>
           <a class="btn btn-ghost" href="https://wa.me/50241741369?text=Ol%C3%A1%2C%20tenho%20interesse%20no%20plano%20Processo%20da%20Nadrika." target="_blank" rel="noopener" data-track="precio_proceso">Pedir orçamento</a>
         </article>
@@ -1080,6 +1089,7 @@ p { text-wrap: pretty; }
             <li>Dashboard para a gestão</li>
             <li>Relatórios em Excel e PDF</li>
             <li>Permissões conforme a função de cada pessoa</li>
+            <li>Migração dos seus dados atuais</li>
           </ul>
           <a class="btn btn-primary" href="https://wa.me/50241741369?text=Ol%C3%A1%2C%20tenho%20interesse%20no%20plano%20Empresa%20da%20Nadrika." target="_blank" rel="noopener" data-track="precio_empresa">Pedir orçamento</a>
         </article>
@@ -1091,12 +1101,13 @@ p { text-wrap: pretty; }
             <li>Arquitetura multiempresa</li>
             <li>Módulos ativados por cliente</li>
             <li>Painel de administração geral</li>
+            <li>Migração dos seus dados atuais</li>
           </ul>
           <a class="btn btn-ghost" href="https://wa.me/50241741369?text=Ol%C3%A1%2C%20tenho%20interesse%20no%20plano%20Plataforma%20da%20Nadrika." target="_blank" rel="noopener" data-track="precio_plataforma">Pedir orçamento</a>
         </article>
       </div>
-      <p class="price-all"><strong>Todos incluem</strong> instalação no celular e no computador e 30 dias de suporte a partir da entrada em produção. Se você solicitar, o código fica em nome da sua empresa.</p>
-      <p class="price-note">Preços iniciais em quetzais guatemaltecos (GTQ). O preço final é definido por escrito conforme o escopo, antes de começar. A nuvem e o suporte adicional são detalhados à parte.</p>
+      <p class="price-all"><strong>Todos incluem</strong> instalação no celular e no computador e 60 dias de suporte a partir da entrada em produção. Se você solicitar, o código fica em nome da sua empresa.</p>
+      <p class="price-note">Preços iniciais em quetzais guatemaltecos (GTQ), com IVA incluído. O preço final é definido por escrito conforme o escopo, antes de começar. A nuvem, a integração com a fatura eletrônica da Guatemala (FEL) e o suporte adicional são detalhados à parte.</p>
     </div>
   </section>
 
@@ -1155,7 +1166,7 @@ p { text-wrap: pretty; }
         <li><span class="num" aria-hidden="true">01</span><div><h3>Estratégia</h3><p>Entendemos sua operação e definimos objetivos de negócio e escopo.</p></div></li>
         <li><span class="num" aria-hidden="true">02</span><div><h3>Arquitetura</h3><p>Projetamos dados, funções, módulos e segurança antes de programar.</p></div></li>
         <li><span class="num" aria-hidden="true">03</span><div><h3>Desenvolvimento</h3><p>Construímos por fases, com entregas que você pode testar.</p></div></li>
-        <li><span class="num" aria-hidden="true">04</span><div><h3>Implantação</h3><p>Entrada em produção, migração de dados e treinamento da equipe.</p></div></li>
+        <li><span class="num" aria-hidden="true">04</span><div><h3>Implantação</h3><p>Entrada em produção, migração de dados conforme o plano e treinamento da equipe.</p></div></li>
         <li><span class="num" aria-hidden="true">05</span><div><h3>Expansão</h3><p>Novos módulos, filiais e empresas sobre a mesma base.</p></div></li>
       </ol>
     </div>
@@ -1175,7 +1186,11 @@ p { text-wrap: pretty; }
         </details>
         <details>
           <summary>A Nadrika cobra mensalidades?</summary>
-          <p>A Nadrika prioriza o pagamento único em vez de assinaturas, com projetos a partir de GTQ 1.200 conforme o escopo. Inclui 30 dias de suporte a partir da entrada em produção. A infraestrutura em nuvem e o suporte adicional são detalhados separadamente em cada proposta.</p>
+          <p>A Nadrika prioriza o pagamento único em vez de assinaturas, com projetos a partir de GTQ 1.200, com IVA incluído, conforme o escopo. Inclui 60 dias de suporte a partir da entrada em produção. A infraestrutura em nuvem e o suporte adicional são detalhados separadamente em cada proposta.</p>
+        </details>
+        <details>
+          <summary>Vocês podem integrar a fatura eletrônica (FEL)?</summary>
+          <p>Sim. A Nadrika não emite faturas FEL (a fatura eletrônica da Guatemala) diretamente, mas pode integrar seu sistema a um certificador autorizado pela autoridade fiscal (SAT). A integração é orçada à parte, conforme o certificador que você usa.</p>
         </details>
         <details>
           <summary>Os sistemas funcionam no celular?</summary>

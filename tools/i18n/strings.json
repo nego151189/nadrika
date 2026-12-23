@@ -119,9 +119,17 @@
   "en": "Does Nadrika charge monthly fees?",
   "pt": "A Nadrika cobra mensalidades?"
  },
- "Nadrika prioriza el pago único en lugar de suscripciones, con proyectos desde Q1,200 según el alcance. Incluye 30 días de soporte desde la puesta en producción. La infraestructura en la nube y el soporte adicional se detallan por separado en cada propuesta.": {
-  "en": "Nadrika favors one-time payment over subscriptions, with projects from GTQ 1,200 depending on scope. It includes 30 days of support from go-live. Cloud infrastructure and additional support are itemized separately in each proposal.",
-  "pt": "A Nadrika prioriza o pagamento único em vez de assinaturas, com projetos a partir de GTQ 1.200 conforme o escopo. Inclui 30 dias de suporte a partir da entrada em produção. A infraestrutura em nuvem e o suporte adicional são detalhados separadamente em cada proposta."
+ "Nadrika prioriza el pago único en lugar de suscripciones, con proyectos desde Q1,200, IVA incluido, según el alcance. Incluye 60 días de soporte desde la puesta en producción. La infraestructura en la nube y el soporte adicional se detallan por separado en cada propuesta.": {
+  "en": "Nadrika favors one-time payment over subscriptions, with projects from GTQ 1,200, VAT included, depending on scope. It includes 60 days of support from go-live. Cloud infrastructure and additional support are itemized separately in each proposal.",
+  "pt": "A Nadrika prioriza o pagamento único em vez de assinaturas, com projetos a partir de GTQ 1.200, com IVA incluído, conforme o escopo. Inclui 60 dias de suporte a partir da entrada em produção. A infraestrutura em nuvem e o suporte adicional são detalhados separadamente em cada proposta."
+ },
+ "¿Pueden integrar factura electrónica (FEL)?": {
+  "en": "Can you integrate electronic invoicing (FEL)?",
+  "pt": "Vocês podem integrar a fatura eletrônica (FEL)?"
+ },
+ "Sí. Nadrika no emite facturas FEL directamente, pero puede integrar tu sistema con un certificador autorizado por la SAT. La integración se cotiza aparte, según el certificador que uses.": {
+  "en": "Yes. Nadrika does not issue FEL invoices (Guatemala's electronic invoicing) directly, but it can integrate your system with a certifier authorized by the tax authority (SAT). The integration is quoted separately, depending on the certifier you use.",
+  "pt": "Sim. A Nadrika não emite faturas FEL (a fatura eletrônica da Guatemala) diretamente, mas pode integrar seu sistema a um certificador autorizado pela autoridade fiscal (SAT). A integração é orçada à parte, conforme o certificador que você usa."
  },
  "¿Los sistemas funcionan en el celular?": {
   "en": "Do the systems work on mobile phones?",
@@ -410,9 +418,9 @@
   "en": "Choose at least one area to see your starting plan.",
   "pt": "Escolha pelo menos uma área para ver sua proposta inicial."
  },
- "Pasamos tus datos al sistema para que no empieces de cero.": {
-  "en": "We move your data into the system so you don't start from scratch.",
-  "pt": "Passamos seus dados para o sistema para você não começar do zero."
+ "Desde el plan Proceso, pasamos tus datos al sistema para que no empieces de cero.": {
+  "en": "From the Process plan up, we move your data into the system so you don't start from scratch.",
+  "pt": "A partir do plano Processo, passamos seus dados para o sistema para você não começar do zero."
  },
  "Revisamos qué conservar y qué reemplazar antes de programar.": {
   "en": "We review what to keep and what to replace before writing code.",
@@ -443,9 +451,9 @@
   "en": "Send on WhatsApp",
   "pt": "Enviar pelo WhatsApp"
  },
- "Desde Q1,200 · 30 días de soporte incluidos": {
-  "en": "From GTQ 1,200 · 30 days of support included",
-  "pt": "A partir de GTQ 1.200 · 30 dias de suporte incluídos"
+ "Desde Q1,200 · 60 días de soporte incluidos": {
+  "en": "From GTQ 1,200 · 60 days of support included",
+  "pt": "A partir de GTQ 1.200 · 60 dias de suporte incluídos"
  },
  "Se abre WhatsApp con tu resumen escrito. Tú decides si lo envías.": {
   "en": "WhatsApp opens with your summary written. You decide whether to send it.",
@@ -471,9 +479,9 @@
   "en": "How much does it cost?",
   "pt": "Quanto custa?"
  },
- "Desde Q1,200 en un pago único, según el alcance. La nube y el soporte adicional se detallan aparte en tu propuesta.": {
-  "en": "From GTQ 1,200 (Guatemalan quetzales) as a one-time payment, depending on scope. Cloud and additional support are itemized separately in your proposal.",
-  "pt": "A partir de GTQ 1.200 (quetzais guatemaltecos) em pagamento único, conforme o escopo. A nuvem e o suporte adicional são detalhados à parte na sua proposta."
+ "Desde Q1,200 en un pago único, con IVA incluido. La nube y el soporte adicional se detallan aparte en tu propuesta.": {
+  "en": "From GTQ 1,200 (Guatemalan quetzales) as a one-time payment, VAT included. Cloud and additional support are itemized separately in your proposal.",
+  "pt": "A partir de GTQ 1.200 (quetzais guatemaltecos) em pagamento único, com IVA incluído. A nuvem e o suporte adicional são detalhados à parte na sua proposta."
  },
  "¿Cómo sé que avanza?": {
   "en": "How do I know it is moving forward?",
@@ -495,9 +503,9 @@
   "en": "What happens to my data?",
   "pt": "O que acontece com meus dados?"
  },
- "Los migramos al sistema nuevo. Cada persona ve solo lo que su rol permite.": {
-  "en": "We migrate it to the new system. Each person sees only what their role allows.",
-  "pt": "Migramos para o novo sistema. Cada pessoa vê apenas o que sua função permite."
+ "La migración al sistema nuevo está incluida desde el plan Proceso. Cada persona ve solo lo que su rol permite.": {
+  "en": "Migration to the new system is included from the Process plan up. Each person sees only what their role allows.",
+  "pt": "A migração para o novo sistema está incluída a partir do plano Processo. Cada pessoa vê apenas o que sua função permite."
  },
  "¿El código es mío?": {
   "en": "Do I own the code?",
@@ -511,9 +519,9 @@
   "en": "What about after delivery?",
   "pt": "E depois da entrega?"
  },
- "Incluye 30 días de soporte desde que el sistema entra en producción.": {
-  "en": "It includes 30 days of support from the day the system goes live.",
-  "pt": "Inclui 30 dias de suporte a partir da entrada do sistema em produção."
+ "Incluye 60 días de soporte desde que el sistema entra en producción.": {
+  "en": "It includes 60 days of support from the day the system goes live.",
+  "pt": "Inclui 60 dias de suporte a partir da entrada do sistema em produção."
  },
  "Filosofía": {
   "en": "Philosophy",
@@ -940,6 +948,10 @@
   "en": "Process reports",
   "pt": "Relatórios do processo"
  },
+ "Migración de tus datos actuales": {
+  "en": "Migration of your current data",
+  "pt": "Migração dos seus dados atuais"
+ },
  "Empresa": {
   "en": "Business",
   "pt": "Empresa"
@@ -988,13 +1000,13 @@
   "en": "All plans include",
   "pt": "Todos incluem"
  },
- "instalación en celular y computadora, y 30 días de soporte desde la puesta en producción. Si lo solicitas, el código queda a nombre de tu empresa.": {
-  "en": "installation on mobile and desktop, and 30 days of support from go-live. On request, the code is transferred to your company.",
-  "pt": "instalação no celular e no computador e 30 dias de suporte a partir da entrada em produção. Se você solicitar, o código fica em nome da sua empresa."
+ "instalación en celular y computadora, y 60 días de soporte desde la puesta en producción. Si lo solicitas, el código queda a nombre de tu empresa.": {
+  "en": "installation on mobile and desktop, and 60 days of support from go-live. On request, the code is transferred to your company.",
+  "pt": "instalação no celular e no computador e 60 dias de suporte a partir da entrada em produção. Se você solicitar, o código fica em nome da sua empresa."
  },
- "Precios iniciales en quetzales. El precio final se define por escrito según el alcance, antes de empezar. La nube y el soporte adicional se detallan aparte.": {
-  "en": "Starting prices in Guatemalan quetzales (GTQ). The final price is set in writing according to scope, before we start. Cloud and additional support are itemized separately.",
-  "pt": "Preços iniciais em quetzais guatemaltecos (GTQ). O preço final é definido por escrito conforme o escopo, antes de começar. A nuvem e o suporte adicional são detalhados à parte."
+ "Precios iniciales en quetzales, con IVA incluido. El precio final se define por escrito según el alcance, antes de empezar. La nube, la integración con factura electrónica (FEL) y el soporte adicional se detallan aparte.": {
+  "en": "Starting prices in Guatemalan quetzales (GTQ), VAT included. The final price is set in writing according to scope, before we start. Cloud, integration with Guatemalan electronic invoicing (FEL) and additional support are itemized separately.",
+  "pt": "Preços iniciais em quetzais guatemaltecos (GTQ), com IVA incluído. O preço final é definido por escrito conforme o escopo, antes de começar. A nuvem, a integração com a fatura eletrônica da Guatemala (FEL) e o suporte adicional são detalhados à parte."
  },
  "Hola, me interesa el plan Inicial de Nadrika.": {
   "en": "Hi, I am interested in the Nadrika Starter plan.",
@@ -1230,9 +1242,9 @@
   "en": "Launch",
   "pt": "Implantação"
  },
- "Puesta en producción, migración de datos y capacitación del equipo.": {
-  "en": "Go-live, data migration and team training.",
-  "pt": "Entrada em produção, migração de dados e treinamento da equipe."
+ "Puesta en producción, migración de datos según el plan y capacitación del equipo.": {
+  "en": "Go-live, data migration depending on the plan, and team training.",
+  "pt": "Entrada em produção, migração de dados conforme o plano e treinamento da equipe."
  },
  "Escalamiento": {
   "en": "Scaling",

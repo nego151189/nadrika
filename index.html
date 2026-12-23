@@ -127,7 +127,8 @@
       "@type": "FAQPage",
       "mainEntity": [
         { "@type": "Question", "name": "¿Qué es un sistema a medida y cuándo lo necesita mi empresa?", "acceptedAnswer": { "@type": "Answer", "text": "Un sistema a medida es software diseñado para los procesos exactos de tu empresa. Conviene cuando las hojas de Excel, los cuadernos o un software genérico ya no alcanzan para controlar ventas, inventario, créditos o rutas, y el crecimiento exige datos confiables en tiempo real." } },
-        { "@type": "Question", "name": "¿Nadrika cobra mensualidades?", "acceptedAnswer": { "@type": "Answer", "text": "Nadrika prioriza el pago único en lugar de suscripciones, con proyectos desde Q1,200 según el alcance. Incluye 30 días de soporte desde la puesta en producción. La infraestructura en la nube y el soporte adicional se detallan por separado en cada propuesta." } },
+        { "@type": "Question", "name": "¿Nadrika cobra mensualidades?", "acceptedAnswer": { "@type": "Answer", "text": "Nadrika prioriza el pago único en lugar de suscripciones, con proyectos desde Q1,200, IVA incluido, según el alcance. Incluye 60 días de soporte desde la puesta en producción. La infraestructura en la nube y el soporte adicional se detallan por separado en cada propuesta." } },
+        {"@type": "Question", "name": "¿Pueden integrar factura electrónica (FEL)?", "acceptedAnswer": {"@type": "Answer", "text": "Sí. Nadrika no emite facturas FEL directamente, pero puede integrar tu sistema con un certificador autorizado por la SAT. La integración se cotiza aparte, según el certificador que uses."}},
         { "@type": "Question", "name": "¿Los sistemas funcionan en el celular?", "acceptedAnswer": { "@type": "Answer", "text": "Sí. Todas las plataformas de Nadrika son Progressive Web Apps: se instalan en Android, iPhone y computadora desde el navegador, sin pasar por tiendas de aplicaciones." } },
         { "@type": "Question", "name": "¿Qué tan seguros están los datos de mi empresa?", "acceptedAnswer": { "@type": "Answer", "text": "Cada empresa opera en un espacio aislado. El acceso se controla por roles (administrador, operador, vendedor) con reglas de seguridad a nivel de documento en Firebase, y toda la comunicación viaja cifrada por HTTPS." } },
         { "@type": "Question", "name": "¿Trabajan con empresas fuera de Guatemala?", "acceptedAnswer": { "@type": "Answer", "text": "Sí. Nadrika tiene su base en Guatemala y puede atender de forma remota a empresas de cualquier país." } },
@@ -695,7 +696,7 @@ p { text-wrap: pretty; }
           </ul>
           <p class="plan-empty" hidden>Elige al menos un área para ver tu propuesta inicial.</p>
           <div class="plan-now">
-          <p data-now="excel" hidden>Pasamos tus datos al sistema para que no empieces de cero.</p>
+          <p data-now="excel" hidden>Desde el plan Proceso, pasamos tus datos al sistema para que no empieces de cero.</p>
           <p data-now="corto" hidden>Revisamos qué conservar y qué reemplazar antes de programar.</p>
           <p data-now="varios" hidden>Definimos una sola fuente de datos para toda la empresa.</p>
           <p data-now="cero" hidden>Definimos contigo la primera versión, solo con lo esencial.</p>
@@ -707,7 +708,7 @@ p { text-wrap: pretty; }
           <a class="plan-ref" data-ref="reportes" href="#p-dist" hidden><img src="/assets/img/dist-4.webp" width="479" height="960" loading="lazy" alt=""><span><small>Ya funciona en</small><strong>Distribuidora SaaS</strong></span><svg width="16" height="16" aria-hidden="true"><use href="#i-right"/></svg></a>
           <a class="plan-ref" data-ref="ia" href="#p-ai" hidden><span><small>En desarrollo</small><strong>Nadrika AI Sales</strong></span><svg width="16" height="16" aria-hidden="true"><use href="#i-right"/></svg></a>
           <a class="btn btn-primary btn-lg plan-send" id="plan-send" href="https://wa.me/50241741369?text=Hola%2C%20quiero%20cotizar%20un%20sistema%20a%20medida%20con%20Nadrika." target="_blank" rel="noopener" data-track="armador_enviar"><svg aria-hidden="true"><use href="#i-wa"/></svg>Enviar por WhatsApp</a>
-          <p class="plan-terms"><a href="#precios">Desde Q1,200 · 30 días de soporte incluidos</a></p>
+          <p class="plan-terms"><a href="#precios">Desde Q1,200 · 60 días de soporte incluidos</a></p>
           <p class="plan-note">Se abre WhatsApp con tu resumen escrito. Tú decides si lo envías.</p>
           <div hidden>
             <span id="msg-hola">Hola, quiero cotizar un sistema a medida con Nadrika.</span>
@@ -719,12 +720,12 @@ p { text-wrap: pretty; }
       </form>
 
       <dl class="answers">
-        <div><dt>¿Cuánto cuesta?</dt><dd>Desde Q1,200 en un pago único, según el alcance. La nube y el soporte adicional se detallan aparte en tu propuesta.</dd></div>
+        <div><dt>¿Cuánto cuesta?</dt><dd>Desde Q1,200 en un pago único, con IVA incluido. La nube y el soporte adicional se detallan aparte en tu propuesta.</dd></div>
         <div><dt>¿Cómo sé que avanza?</dt><dd>Construimos por fases con entregas que puedes probar, no solo informes.</dd></div>
         <div><dt>¿Quién me responde?</dt><dd>Un solo responsable, desde la primera reunión hasta la puesta en marcha.</dd></div>
-        <div><dt>¿Qué pasa con mis datos?</dt><dd>Los migramos al sistema nuevo. Cada persona ve solo lo que su rol permite.</dd></div>
+        <div><dt>¿Qué pasa con mis datos?</dt><dd>La migración al sistema nuevo está incluida desde el plan Proceso. Cada persona ve solo lo que su rol permite.</dd></div>
         <div><dt>¿El código es mío?</dt><dd>Si lo solicitas, el código queda a nombre de tu empresa, con su documentación.</dd></div>
-        <div><dt>¿Y después de la entrega?</dt><dd>Incluye 30 días de soporte desde que el sistema entra en producción.</dd></div>
+        <div><dt>¿Y después de la entrega?</dt><dd>Incluye 60 días de soporte desde que el sistema entra en producción.</dd></div>
       </dl>
     </div>
   </section>
@@ -928,6 +929,7 @@ p { text-wrap: pretty; }
             <li>Varios módulos conectados entre sí</li>
             <li>Permisos según el rol de cada persona</li>
             <li>Reportes del proceso</li>
+            <li>Migración de tus datos actuales</li>
           </ul>
           <a class="btn btn-ghost" href="https://wa.me/50241741369?text=Hola%2C%20me%20interesa%20el%20plan%20Proceso%20de%20Nadrika." target="_blank" rel="noopener" data-track="precio_proceso">Cotizar</a>
         </article>
@@ -940,6 +942,7 @@ p { text-wrap: pretty; }
             <li>Dashboard para dirección</li>
             <li>Reportes a Excel y PDF</li>
             <li>Permisos según el rol de cada persona</li>
+            <li>Migración de tus datos actuales</li>
           </ul>
           <a class="btn btn-primary" href="https://wa.me/50241741369?text=Hola%2C%20me%20interesa%20el%20plan%20Empresa%20de%20Nadrika." target="_blank" rel="noopener" data-track="precio_empresa">Cotizar</a>
         </article>
@@ -951,12 +954,13 @@ p { text-wrap: pretty; }
             <li>Arquitectura multiempresa</li>
             <li>Módulos que se activan por cliente</li>
             <li>Panel de administración general</li>
+            <li>Migración de tus datos actuales</li>
           </ul>
           <a class="btn btn-ghost" href="https://wa.me/50241741369?text=Hola%2C%20me%20interesa%20el%20plan%20Plataforma%20de%20Nadrika." target="_blank" rel="noopener" data-track="precio_plataforma">Cotizar</a>
         </article>
       </div>
-      <p class="price-all"><strong>Todos incluyen</strong> instalación en celular y computadora, y 30 días de soporte desde la puesta en producción. Si lo solicitas, el código queda a nombre de tu empresa.</p>
-      <p class="price-note">Precios iniciales en quetzales. El precio final se define por escrito según el alcance, antes de empezar. La nube y el soporte adicional se detallan aparte.</p>
+      <p class="price-all"><strong>Todos incluyen</strong> instalación en celular y computadora, y 60 días de soporte desde la puesta en producción. Si lo solicitas, el código queda a nombre de tu empresa.</p>
+      <p class="price-note">Precios iniciales en quetzales, con IVA incluido. El precio final se define por escrito según el alcance, antes de empezar. La nube, la integración con factura electrónica (FEL) y el soporte adicional se detallan aparte.</p>
     </div>
   </section>
 
@@ -1015,7 +1019,7 @@ p { text-wrap: pretty; }
         <li><span class="num" aria-hidden="true">01</span><div><h3>Estrategia</h3><p>Entendemos tu operación y definimos objetivos de negocio y alcance.</p></div></li>
         <li><span class="num" aria-hidden="true">02</span><div><h3>Arquitectura</h3><p>Diseñamos datos, roles, módulos y seguridad antes de programar.</p></div></li>
         <li><span class="num" aria-hidden="true">03</span><div><h3>Desarrollo</h3><p>Construimos por fases con entregas que puedes probar.</p></div></li>
-        <li><span class="num" aria-hidden="true">04</span><div><h3>Implementación</h3><p>Puesta en producción, migración de datos y capacitación del equipo.</p></div></li>
+        <li><span class="num" aria-hidden="true">04</span><div><h3>Implementación</h3><p>Puesta en producción, migración de datos según el plan y capacitación del equipo.</p></div></li>
         <li><span class="num" aria-hidden="true">05</span><div><h3>Escalamiento</h3><p>Nuevos módulos, sucursales y empresas sobre la misma base.</p></div></li>
       </ol>
     </div>
@@ -1035,7 +1039,11 @@ p { text-wrap: pretty; }
         </details>
         <details>
           <summary>¿Nadrika cobra mensualidades?</summary>
-          <p>Nadrika prioriza el pago único en lugar de suscripciones, con proyectos desde Q1,200 según el alcance. Incluye 30 días de soporte desde la puesta en producción. La infraestructura en la nube y el soporte adicional se detallan por separado en cada propuesta.</p>
+          <p>Nadrika prioriza el pago único en lugar de suscripciones, con proyectos desde Q1,200, IVA incluido, según el alcance. Incluye 60 días de soporte desde la puesta en producción. La infraestructura en la nube y el soporte adicional se detallan por separado en cada propuesta.</p>
+        </details>
+        <details>
+          <summary>¿Pueden integrar factura electrónica (FEL)?</summary>
+          <p>Sí. Nadrika no emite facturas FEL directamente, pero puede integrar tu sistema con un certificador autorizado por la SAT. La integración se cotiza aparte, según el certificador que uses.</p>
         </details>
         <details>
           <summary>¿Los sistemas funcionan en el celular?</summary>
