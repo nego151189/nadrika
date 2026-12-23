@@ -612,6 +612,23 @@ p { text-wrap: pretty; }
 .process h3 { font-size: 0.98rem; font-weight: 700; margin-bottom: 0.35rem; }
 .process p { font-size: 0.84rem; color: var(--fg-2); line-height: 1.55; }
 
+/* Precios */
+.prices { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); border: 1px solid var(--line-strong); border-radius: 20px; overflow: hidden; }
+.price { display: flex; flex-direction: column; padding: 2rem 1.6rem; min-width: 0; border-left: 1px solid var(--line); }
+.price:first-child { border-left: 0; }
+.price-main { background: rgba(59, 130, 246, 0.1); }
+.price h3 { font-size: 1.15rem; font-weight: 700; margin-bottom: 0.35rem; }
+.price-for { font-size: 0.92rem; color: var(--fg-2); line-height: 1.5; min-height: 3em; }
+.price-num { margin: 1.25rem 0 1.4rem; padding-bottom: 1.4rem; border-bottom: 1px solid var(--line-strong); line-height: 1.2; }
+.price-num span { display: block; font-size: 0.86rem; color: var(--fg-2); margin-bottom: 0.2rem; }
+.price-num strong { font-family: var(--font-display); font-size: 2rem; font-weight: 800; letter-spacing: -0.03em; font-variant-numeric: tabular-nums; }
+.price ul { list-style: none; display: grid; gap: 0.7rem; align-content: start; flex: 1; margin-bottom: 1.75rem; }
+.price li { font-size: 0.92rem; line-height: 1.5; padding-left: 1.4rem; position: relative; }
+.price li::before { content: ""; position: absolute; left: 2px; top: 0.35em; width: 5px; height: 9px; border: solid var(--accent); border-width: 0 2px 2px 0; transform: rotate(45deg); }
+.price-all { margin-top: 1.75rem; font-size: 0.96rem; max-width: 80ch; }
+.price-note { margin-top: 0.6rem; font-size: 0.86rem; color: var(--fg-2); max-width: 80ch; }
+.plan-terms a { text-decoration: underline; text-decoration-color: rgba(255, 255, 255, 0.3); text-underline-offset: 4px; }
+
 /* FAQ */
 .faq { max-width: 860px; margin-inline: auto; display: flex; flex-direction: column; gap: 0.75rem; }
 .faq details { border: 1px solid var(--line); border-radius: 14px; background: rgba(255, 255, 255, 0.015); transition: border-color 0.25s; }
@@ -650,14 +667,17 @@ p { text-wrap: pretty; }
 
 /* Responsive */
 @media (max-width: 1000px) {
-  .stack, .answers { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .stack, .answers, .prices { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .price:nth-child(3) { border-left: 0; }
+  .price:nth-child(n+3) { border-top: 1px solid var(--line); }
+  .price-for { min-height: 0; }
   .principles { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .process { grid-template-columns: 1fr; gap: 1.5rem; }
   .process::before { top: 28px; bottom: 28px; left: 27px; right: auto; width: 1px; height: auto; background: linear-gradient(180deg, var(--accent), var(--glow)); }
   .process li { display: grid; grid-template-columns: 56px minmax(0, 1fr); gap: 1.25rem; align-items: center; }
   .process .num { margin-bottom: 0; }
 }
-@media (max-width: 1080px) {
+@media (max-width: 1180px) {
   .nav-toggle { display: inline-flex; }
   .nav-links {
     display: none; position: absolute; top: calc(100% + 8px); left: 0; right: 0; flex-direction: column; align-items: stretch; gap: 0;
@@ -683,7 +703,9 @@ p { text-wrap: pretty; }
   .footer-brand { grid-column: 1 / -1; }
 }
 @media (max-width: 600px) {
-  .stack, .principles, .answers { grid-template-columns: 1fr; }
+  .stack, .principles, .answers, .prices { grid-template-columns: 1fr; }
+  .price { border-left: 0; }
+  .price + .price { border-top: 1px solid var(--line); }
   .features { grid-template-columns: 1fr; }
   .nav-cta .btn-primary .long { display: none; }
   .hero-actions .btn { flex: 1 1 100%; }
@@ -718,6 +740,7 @@ p { text-wrap: pretty; }
     <ul class="nav-links" id="nav-links">
       <li><a href="#soluciones">Solutions</a></li>
       <li><a href="#plataformas">Platforms</a></li>
+      <li><a href="#precios">Pricing</a></li>
       <li><a href="#por-que">Why Nadrika</a></li>
       <li><a href="#proceso">Process</a></li>
       <li><a href="#preguntas">FAQ</a></li>
@@ -824,7 +847,7 @@ p { text-wrap: pretty; }
           <a class="plan-ref" data-ref="reportes" href="#p-dist" hidden><img src="/assets/img/dist-4.webp" width="479" height="960" loading="lazy" alt=""><span><small>Already running in</small><strong>Distribution SaaS</strong></span><svg width="16" height="16" aria-hidden="true"><use href="#i-right"/></svg></a>
           <a class="plan-ref" data-ref="ia" href="#p-ai" hidden><span><small>In development</small><strong>Nadrika AI Sales</strong></span><svg width="16" height="16" aria-hidden="true"><use href="#i-right"/></svg></a>
           <a class="btn btn-primary btn-lg plan-send" id="plan-send" href="https://wa.me/50241741369?text=Hi%2C%20I%20would%20like%20a%20quote%20for%20a%20custom%20system%20from%20Nadrika." target="_blank" rel="noopener" data-track="armador_enviar"><svg aria-hidden="true"><use href="#i-wa"/></svg>Send on WhatsApp</a>
-          <p class="plan-terms">From GTQ 1,200 · 30 days of support included</p>
+          <p class="plan-terms"><a href="#precios">From GTQ 1,200 · 30 days of support included</a></p>
           <p class="plan-note">WhatsApp opens with your summary written. You decide whether to send it.</p>
           <div hidden>
             <span id="msg-hola">Hi, I would like a quote for a custom system from Nadrika.</span>
@@ -1019,8 +1042,66 @@ p { text-wrap: pretty; }
     </div>
   </section>
 
+  <!-- PRECIOS -->
+  <section class="band" id="precios" aria-labelledby="precio-title">
+    <div class="container">
+      <div class="section-head">
+        <h2 class="h2" id="precio-title">Clear pricing from the start.</h2>
+        <p class="lead">One payment for development. Start with what you need today and add modules as you grow.</p>
+      </div>
+      <div class="prices">
+        <article class="price">
+          <h3>Starter</h3>
+          <p class="price-for">One module to replace the notebook.</p>
+          <p class="price-num"><span>From</span> <strong>GTQ 1,200</strong></p>
+          <ul>
+            <li>One module: sales, inventory, appointments or expenses</li>
+            <li>Up to 5 users and 1 administrator</li>
+          </ul>
+          <a class="btn btn-ghost" href="https://wa.me/50241741369?text=Hi%2C%20I%20am%20interested%20in%20the%20Nadrika%20Starter%20plan." target="_blank" rel="noopener" data-track="precio_inicial">Get a quote</a>
+        </article>
+        <article class="price">
+          <h3>Process</h3>
+          <p class="price-for">One complete process, end to end.</p>
+          <p class="price-num"><span>From</span> <strong>GTQ 6,300</strong></p>
+          <ul>
+            <li>Several connected modules</li>
+            <li>Permissions based on each person's role</li>
+            <li>Process reports</li>
+          </ul>
+          <a class="btn btn-ghost" href="https://wa.me/50241741369?text=Hi%2C%20I%20am%20interested%20in%20the%20Nadrika%20Process%20plan." target="_blank" rel="noopener" data-track="precio_proceso">Get a quote</a>
+        </article>
+        <article class="price price-main">
+          <h3>Business</h3>
+          <p class="price-for">The system for your whole operation.</p>
+          <p class="price-num"><span>From</span> <strong>GTQ 10,800</strong></p>
+          <ul>
+            <li>Sales, inventory, credit and deliveries</li>
+            <li>Management dashboard</li>
+            <li>Excel and PDF reports</li>
+            <li>Permissions based on each person's role</li>
+          </ul>
+          <a class="btn btn-primary" href="https://wa.me/50241741369?text=Hi%2C%20I%20am%20interested%20in%20the%20Nadrika%20Business%20plan." target="_blank" rel="noopener" data-track="precio_empresa">Get a quote</a>
+        </article>
+        <article class="price">
+          <h3>Platform</h3>
+          <p class="price-for">For multiple branches, companies or clients.</p>
+          <p class="price-num"><span>From</span> <strong>GTQ 54,000</strong></p>
+          <ul>
+            <li>Multi-tenant architecture</li>
+            <li>Modules enabled per client</li>
+            <li>Global administration panel</li>
+          </ul>
+          <a class="btn btn-ghost" href="https://wa.me/50241741369?text=Hi%2C%20I%20am%20interested%20in%20the%20Nadrika%20Platform%20plan." target="_blank" rel="noopener" data-track="precio_plataforma">Get a quote</a>
+        </article>
+      </div>
+      <p class="price-all"><strong>All plans include</strong> installation on mobile and desktop, and 30 days of support from go-live. On request, the code is transferred to your company.</p>
+      <p class="price-note">Starting prices in Guatemalan quetzales (GTQ). The final price is set in writing according to scope, before we start. Cloud and additional support are itemized separately.</p>
+    </div>
+  </section>
+
   <!-- POR QUÉ -->
-  <section class="band" id="por-que" aria-labelledby="pq-title">
+  <section class="band band-alt" id="por-que" aria-labelledby="pq-title">
     <div class="container">
       <div class="section-head">
         <span class="eyebrow">Why Nadrika</span>
@@ -1045,7 +1126,7 @@ p { text-wrap: pretty; }
   </section>
 
   <!-- STACK -->
-  <section class="band band-alt" id="arquitectura" aria-labelledby="st-title">
+  <section class="band" id="arquitectura" aria-labelledby="st-title">
     <div class="container">
       <div class="section-head">
         <span class="eyebrow">Technology architecture</span>
@@ -1064,7 +1145,7 @@ p { text-wrap: pretty; }
   </section>
 
   <!-- PROCESO -->
-  <section class="band" id="proceso" aria-labelledby="pr-title">
+  <section class="band band-alt" id="proceso" aria-labelledby="pr-title">
     <div class="container">
       <div class="section-head center">
         <span class="eyebrow">Process</span>
@@ -1081,7 +1162,7 @@ p { text-wrap: pretty; }
   </section>
 
   <!-- FAQ -->
-  <section class="band band-alt" id="preguntas" aria-labelledby="faq-title">
+  <section class="band" id="preguntas" aria-labelledby="faq-title">
     <div class="container">
       <div class="section-head center">
         <span class="eyebrow">Frequently asked questions</span>
@@ -1145,6 +1226,7 @@ p { text-wrap: pretty; }
         <ul>
           <li><a href="#soluciones">Solutions</a></li>
           <li><a href="#plataformas">Platforms</a></li>
+          <li><a href="#precios">Pricing</a></li>
           <li><a href="#arquitectura">Architecture</a></li>
           <li><a href="#preguntas">Frequently asked questions</a></li>
         </ul>

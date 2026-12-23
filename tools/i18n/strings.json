@@ -167,6 +167,10 @@
   "en": "Platforms",
   "pt": "Plataformas"
  },
+ "Precios": {
+  "en": "Pricing",
+  "pt": "Preços"
+ },
  "Por qué Nadrika": {
   "en": "Why Nadrika",
   "pt": "Por que a Nadrika"
@@ -879,6 +883,134 @@
  "Hola, quiero unirme a la lista de espera de Nadrika AI Sales": {
   "en": "Hi, I would like to join the Nadrika AI Sales waiting list",
   "pt": "Olá, gostaria de entrar na lista de espera do Nadrika AI Sales"
+ },
+ "Precios claros desde el inicio.": {
+  "en": "Clear pricing from the start.",
+  "pt": "Preços claros desde o início."
+ },
+ "Un pago único por el desarrollo. Empieza con lo que necesitas hoy y agrega módulos cuando crezcas.": {
+  "en": "One payment for development. Start with what you need today and add modules as you grow.",
+  "pt": "Um pagamento único pelo desenvolvimento. Comece com o que você precisa hoje e adicione módulos quando crescer."
+ },
+ "Inicial": {
+  "en": "Starter",
+  "pt": "Inicial"
+ },
+ "Un módulo para dejar el cuaderno.": {
+  "en": "One module to replace the notebook.",
+  "pt": "Um módulo para deixar o caderno."
+ },
+ "Desde": {
+  "en": "From",
+  "pt": "A partir de"
+ },
+ "Q1,200": {
+  "en": "GTQ 1,200",
+  "pt": "GTQ 1.200"
+ },
+ "Un módulo: ventas, inventario, citas o gastos": {
+  "en": "One module: sales, inventory, appointments or expenses",
+  "pt": "Um módulo: vendas, estoque, agenda ou despesas"
+ },
+ "Hasta 5 usuarios y 1 administrador": {
+  "en": "Up to 5 users and 1 administrator",
+  "pt": "Até 5 usuários e 1 administrador"
+ },
+ "Cotizar": {
+  "en": "Get a quote",
+  "pt": "Pedir orçamento"
+ },
+ "Un proceso completo, de principio a fin.": {
+  "en": "One complete process, end to end.",
+  "pt": "Um processo completo, do início ao fim."
+ },
+ "Q6,300": {
+  "en": "GTQ 6,300",
+  "pt": "GTQ 6.300"
+ },
+ "Varios módulos conectados entre sí": {
+  "en": "Several connected modules",
+  "pt": "Vários módulos conectados entre si"
+ },
+ "Permisos según el rol de cada persona": {
+  "en": "Permissions based on each person's role",
+  "pt": "Permissões conforme a função de cada pessoa"
+ },
+ "Reportes del proceso": {
+  "en": "Process reports",
+  "pt": "Relatórios do processo"
+ },
+ "Empresa": {
+  "en": "Business",
+  "pt": "Empresa"
+ },
+ "El sistema de toda tu operación.": {
+  "en": "The system for your whole operation.",
+  "pt": "O sistema de toda a sua operação."
+ },
+ "Q10,800": {
+  "en": "GTQ 10,800",
+  "pt": "GTQ 10.800"
+ },
+ "Ventas, inventario, créditos y entregas": {
+  "en": "Sales, inventory, credit and deliveries",
+  "pt": "Vendas, estoque, crédito e entregas"
+ },
+ "Dashboard para dirección": {
+  "en": "Management dashboard",
+  "pt": "Dashboard para a gestão"
+ },
+ "Plataforma": {
+  "en": "Platform",
+  "pt": "Plataforma"
+ },
+ "Para varias sucursales, empresas o clientes.": {
+  "en": "For multiple branches, companies or clients.",
+  "pt": "Para várias filiais, empresas ou clientes."
+ },
+ "Q54,000": {
+  "en": "GTQ 54,000",
+  "pt": "GTQ 54.000"
+ },
+ "Arquitectura multiempresa": {
+  "en": "Multi-tenant architecture",
+  "pt": "Arquitetura multiempresa"
+ },
+ "Módulos que se activan por cliente": {
+  "en": "Modules enabled per client",
+  "pt": "Módulos ativados por cliente"
+ },
+ "Panel de administración general": {
+  "en": "Global administration panel",
+  "pt": "Painel de administração geral"
+ },
+ "Todos incluyen": {
+  "en": "All plans include",
+  "pt": "Todos incluem"
+ },
+ "instalación en celular y computadora, y 30 días de soporte desde la puesta en producción. Si lo solicitas, el código queda a nombre de tu empresa.": {
+  "en": "installation on mobile and desktop, and 30 days of support from go-live. On request, the code is transferred to your company.",
+  "pt": "instalação no celular e no computador e 30 dias de suporte a partir da entrada em produção. Se você solicitar, o código fica em nome da sua empresa."
+ },
+ "Precios iniciales en quetzales. El precio final se define por escrito según el alcance, antes de empezar. La nube y el soporte adicional se detallan aparte.": {
+  "en": "Starting prices in Guatemalan quetzales (GTQ). The final price is set in writing according to scope, before we start. Cloud and additional support are itemized separately.",
+  "pt": "Preços iniciais em quetzais guatemaltecos (GTQ). O preço final é definido por escrito conforme o escopo, antes de começar. A nuvem e o suporte adicional são detalhados à parte."
+ },
+ "Hola, me interesa el plan Inicial de Nadrika.": {
+  "en": "Hi, I am interested in the Nadrika Starter plan.",
+  "pt": "Olá, tenho interesse no plano Inicial da Nadrika."
+ },
+ "Hola, me interesa el plan Proceso de Nadrika.": {
+  "en": "Hi, I am interested in the Nadrika Process plan.",
+  "pt": "Olá, tenho interesse no plano Processo da Nadrika."
+ },
+ "Hola, me interesa el plan Empresa de Nadrika.": {
+  "en": "Hi, I am interested in the Nadrika Business plan.",
+  "pt": "Olá, tenho interesse no plano Empresa da Nadrika."
+ },
+ "Hola, me interesa el plan Plataforma de Nadrika.": {
+  "en": "Hi, I am interested in the Nadrika Platform plan.",
+  "pt": "Olá, tenho interesse no plano Plataforma da Nadrika."
  },
  "La firma que construye la infraestructura detrás de las empresas que crecen.": {
   "en": "The firm that builds the infrastructure behind growing companies.",
