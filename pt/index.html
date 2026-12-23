@@ -443,14 +443,16 @@ p { text-wrap: pretty; }
   font-family: var(--font-mono); font-size: 0.7rem; letter-spacing: 0.12em; text-transform: uppercase; color: #93C5FD;
 }
 .hero-tag::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: var(--ok); box-shadow: 0 0 10px var(--ok); }
-.hero h1 { font-size: clamp(2.5rem, 6.2vw, 4.6rem); font-weight: 800; letter-spacing: -0.035em; line-height: 1.04; max-width: 15ch; margin-bottom: 1.5rem; }
+.hero h1 { font-size: clamp(2.4rem, 5.2vw, 4.1rem); font-weight: 800; letter-spacing: -0.035em; line-height: 1.04; max-width: 14ch; margin-bottom: 1.5rem; }
 .hero .lead { font-size: clamp(1.05rem, 1.6vw, 1.2rem); max-width: 58ch; margin-bottom: 2.25rem; }
-.hero-actions { display: flex; flex-wrap: wrap; gap: 0.85rem; margin-bottom: clamp(3rem, 6vw, 4.5rem); }
-.proof {
-  display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1px;
-  background: var(--line); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden;
-}
-.proof > div { background: var(--bg); padding: 1.25rem 1.4rem; }
+.hero-actions { display: flex; flex-wrap: wrap; gap: 0.85rem; margin-bottom: clamp(2.5rem, 5vw, 3.5rem); }
+.hero-grid { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 0.75fr); gap: clamp(2rem, 5vw, 5rem); align-items: center; }
+.hero-phones { position: relative; height: 590px; }
+.hero-phones img { position: absolute; top: 0; height: auto; filter: drop-shadow(0 34px 60px rgba(0, 0, 0, 0.6)); }
+.hero-phones .front { width: 270px; right: 0; top: 24px; }
+.hero-phones .back { width: 226px; right: 176px; top: 92px; opacity: 0.5; }
+.proof { display: flex; flex-wrap: wrap; gap: 1.25rem 2.5rem; border-top: 1px solid var(--line); padding-top: 1.5rem; }
+.proof > div { flex: 1 1 150px; min-width: 0; }
 .proof dt { font-family: var(--font-display); font-weight: 800; font-size: 1.05rem; color: var(--fg); margin-bottom: 0.15rem; }
 .proof dd { font-size: 0.82rem; color: var(--fg-2); line-height: 1.5; }
 @media (prefers-reduced-motion: no-preference) {
@@ -459,13 +461,47 @@ p { text-wrap: pretty; }
   @keyframes rise { from { transform: translateY(18px); opacity: 0.001; } to { transform: none; opacity: 1; } }
 }
 
-/* Solutions */
-.solutions { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1px; background: var(--line); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; }
-.solution { background: var(--bg); padding: 2rem; transition: background 0.3s; min-width: 0; }
-.solution:hover { background: #0E1320; }
-.solution .tag { font-family: var(--font-mono); font-size: 0.68rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--accent); display: block; margin-bottom: 0.9rem; }
-.solution h3 { font-size: 1.08rem; font-weight: 700; margin-bottom: 0.5rem; }
-.solution p { font-size: 0.9rem; color: var(--fg-2); line-height: 1.65; }
+/* Armador de proyecto */
+[hidden] { display: none !important; }
+.builder { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 0.8fr); gap: clamp(2rem, 5vw, 4.5rem); align-items: start; }
+.builder-q { display: grid; gap: 2.75rem; min-width: 0; }
+.builder fieldset { border: 0; min-width: 0; }
+.builder legend { font-family: var(--font-display); font-weight: 700; font-size: 1.15rem; margin-bottom: 0.9rem; }
+.builder .hint { font-size: 0.86rem; color: var(--fg-2); margin: -0.6rem 0 0.9rem; }
+.opts { border-top: 1px solid var(--line-strong); }
+.opt { display: flex; align-items: center; gap: 1rem; padding: 1rem 0.25rem; border-bottom: 1px solid var(--line); cursor: pointer; transition: padding 0.25s; position: relative; }
+.opt:hover { padding-left: 0.6rem; }
+.opt strong { display: block; font-family: var(--font-display); font-weight: 600; font-size: 1rem; line-height: 1.35; }
+.opt small { display: block; font-size: 0.86rem; color: var(--fg-2); line-height: 1.45; }
+.opt input, .chip input { position: absolute; opacity: 0; width: 1px; height: 1px; }
+.opt-box { flex: none; width: 24px; height: 24px; border-radius: 7px; border: 1.5px solid rgba(255, 255, 255, 0.32); position: relative; transition: background 0.2s, border-color 0.2s; }
+.opt-box::after { content: ""; position: absolute; left: 7.5px; top: 3px; width: 6px; height: 11px; border: solid #fff; border-width: 0 2px 2px 0; transform: rotate(45deg) scale(0); transition: transform 0.2s; }
+.opt input:checked + .opt-box { background: var(--accent); border-color: var(--accent); }
+.opt input:checked + .opt-box::after { transform: rotate(45deg) scale(1); }
+.opt input:focus-visible + .opt-box, .chip input:focus-visible + span { outline: 2px solid var(--accent); outline-offset: 3px; }
+.chips { display: flex; flex-wrap: wrap; gap: 0.6rem; }
+.chip { position: relative; cursor: pointer; }
+.chip span { display: flex; align-items: center; min-height: 44px; padding: 0.5rem 1.05rem; border: 1px solid var(--line-strong); border-radius: 10px; font-size: 0.92rem; transition: background 0.2s, border-color 0.2s; }
+.chip:hover span { border-color: rgba(255, 255, 255, 0.32); }
+.chip input:checked + span { background: rgba(59, 130, 246, 0.18); border-color: var(--accent); }
+.plan { position: sticky; top: 110px; background: var(--bg); border: 1px solid var(--line-strong); border-radius: 20px; padding: clamp(1.4rem, 2.6vw, 2rem); min-width: 0; }
+.plan h3 { font-size: 1.25rem; font-weight: 800; margin-bottom: 1.1rem; }
+.plan-list { list-style: none; display: grid; gap: 1rem; }
+.plan-list strong { display: block; font-family: var(--font-display); font-weight: 600; font-size: 0.98rem; }
+.plan-list span { display: block; font-size: 0.87rem; color: var(--fg-2); line-height: 1.55; }
+.plan-empty, .plan-now p { font-size: 0.9rem; color: var(--fg-2); }
+.plan-now p { margin-top: 1rem; padding-top: 1rem; border-top: 1px solid var(--line); color: var(--fg); }
+.plan-ref { display: flex; align-items: center; gap: 0.9rem; margin-top: 1.25rem; padding: 0.7rem 0.9rem 0.7rem 0.7rem; border-radius: 12px; background: var(--bg-2); text-decoration: none; transition: background 0.2s; }
+.plan-ref:hover { background: #18213a; }
+.plan-ref img { width: 52px; height: 64px; object-fit: cover; object-position: top; border-radius: 8px; }
+.plan-ref span { flex: 1; min-width: 0; }
+.plan-ref small { display: block; font-size: 0.78rem; color: var(--fg-2); }
+.plan-ref strong { display: block; font-family: var(--font-display); font-weight: 600; font-size: 0.95rem; }
+.plan-send { width: 100%; margin-top: 1.25rem; }
+.plan-note { font-size: 0.8rem; color: var(--fg-2); text-align: center; margin-top: 0.75rem; }
+.answers { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 2rem 2.25rem; margin-top: clamp(3.5rem, 7vw, 5rem); padding-top: 2.25rem; border-top: 1px solid var(--line); }
+.answers dt { font-family: var(--font-display); font-weight: 700; margin-bottom: 0.4rem; }
+.answers dd { font-size: 0.9rem; color: var(--fg-2); line-height: 1.6; }
 
 /* Principles */
 .principles { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 2.5rem 3rem; }
@@ -613,7 +649,7 @@ p { text-wrap: pretty; }
 
 /* Responsive */
 @media (max-width: 1000px) {
-  .solutions, .stack { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .stack, .answers { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .principles { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .process { grid-template-columns: 1fr; gap: 1.5rem; }
   .process::before { top: 28px; bottom: 28px; left: 27px; right: auto; width: 1px; height: auto; background: linear-gradient(180deg, var(--accent), var(--glow)); }
@@ -634,7 +670,11 @@ p { text-wrap: pretty; }
   .nav-links .langs a { padding: 0.75rem 0.9rem; }
 }
 @media (max-width: 900px) {
-  .proof { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .hero-grid, .builder { grid-template-columns: minmax(0, 1fr); }
+  .plan { position: static; }
+  .hero-phones { height: 400px; overflow: hidden; margin-inline: auto; width: 100%; max-width: 380px; -webkit-mask-image: linear-gradient(#000 70%, transparent); mask-image: linear-gradient(#000 70%, transparent); }
+  .hero-phones .front { width: 230px; }
+  .hero-phones .back { width: 195px; right: 150px; }
   .platform { grid-template-columns: 1fr; }
   .platform:nth-child(even) .platform-media { order: 0; }
   .teaser { grid-template-columns: 1fr; }
@@ -642,16 +682,13 @@ p { text-wrap: pretty; }
   .footer-brand { grid-column: 1 / -1; }
 }
 @media (max-width: 600px) {
-  .solutions, .stack, .principles { grid-template-columns: 1fr; }
+  .stack, .principles, .answers { grid-template-columns: 1fr; }
   .features { grid-template-columns: 1fr; }
   .nav-cta .btn-primary .long { display: none; }
   .hero-actions .btn { flex: 1 1 100%; }
   .hero-tag { font-size: 0.62rem; letter-spacing: 0.08em; }
   .carousel-btn.prev { left: -6px; }
   .carousel-btn.next { right: -6px; }
-}
-@media (max-width: 380px) {
-  .proof { grid-template-columns: 1fr; }
 }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
@@ -700,65 +737,108 @@ p { text-wrap: pretty; }
 
   <!-- HERO -->
   <section class="hero" aria-labelledby="hero-title">
-    <div class="container">
-      <p class="hero-tag rise">Software sob medida · Guatemala e o mundo</p>
-      <h1 id="hero-title" class="rise rise-2">Arquitetura SaaS para empresas que pensam <span class="grad">grande.</span></h1>
-      <p class="lead rise rise-3">Projetamos e desenvolvemos sistemas sob medida e plataformas digitais escaláveis para empresas em crescimento: vendas, estoque, logística, serviços e fintech, com infraestrutura moderna e visão estratégica.</p>
-      <div class="hero-actions rise rise-4">
-        <a class="btn btn-primary btn-lg" href="https://wa.me/50241741369?text=Ol%C3%A1%2C%20tenho%20interesse%20em%20uma%20consultoria%20estrat%C3%A9gica%20com%20a%20Nadrika" target="_blank" rel="noopener" data-track="hero_consultoria">
-          <svg aria-hidden="true"><use href="#i-wa"/></svg>Agendar consultoria estratégica
-        </a>
-        <a class="btn btn-ghost btn-lg" href="#plataformas">Ver plataformas em produção</a>
+    <div class="container hero-grid">
+      <div class="hero-copy">
+        <p class="hero-tag rise">Software sob medida · Guatemala e o mundo</p>
+        <h1 id="hero-title" class="rise rise-2">Software sob medida para empresas que pensam <span class="grad">grande.</span></h1>
+        <p class="lead rise rise-3">Entendemos como sua empresa trabalha e construímos o sistema que organiza suas vendas, seu estoque e sua operação.</p>
+        <div class="hero-actions rise rise-4">
+          <a class="btn btn-primary btn-lg" href="#soluciones" data-track="hero_armar">Montar meu projeto</a>
+          <a class="btn btn-ghost btn-lg" href="https://wa.me/50241741369?text=Ol%C3%A1%2C%20tenho%20interesse%20em%20uma%20consultoria%20estrat%C3%A9gica%20com%20a%20Nadrika" target="_blank" rel="noopener" data-track="hero_consultoria"><svg aria-hidden="true"><use href="#i-wa"/></svg>Falar pelo WhatsApp</a>
+        </div>
+        <dl class="proof rise rise-5">
+          <div><dt>4 plataformas</dt><dd>em produção com clientes reais</dd></div>
+          <div><dt>Pagamento único</dt><dd>sem depender de assinaturas</dd></div>
+          <div><dt>Instalável</dt><dd>no Android, iPhone e computador</dd></div>
+        </dl>
       </div>
-      <dl class="proof rise rise-5">
-        <div><dt>4 plataformas</dt><dd>em produção com clientes reais</dd></div>
-        <div><dt>Pagamento único</dt><dd>sem depender de assinaturas</dd></div>
-        <div><dt>Instalável</dt><dd>no Android, iPhone e computador</dd></div>
-        <div><dt>Multiempresa</dt><dd>dados isolados e acesso por função</dd></div>
-      </dl>
+      <div class="hero-phones rise rise-3">
+        <img class="back" src="/assets/img/aqua-5.webp" width="479" height="960" alt="AquaControl: dashboard executivo com vendas, produção e estoque do dia">
+        <img class="front" src="/assets/img/dist-1.webp" width="479" height="960" fetchpriority="high" alt="Distribuidora: dashboard com vendas, crédito e gráfico de tendência">
+      </div>
     </div>
   </section>
 
-  <!-- SOLUCIONES -->
+  <!-- SOLUCIONES: armador de proyecto -->
   <section class="band band-alt" id="soluciones" aria-labelledby="sol-title">
     <div class="container">
       <div class="section-head">
-        <span class="eyebrow">Soluções</span>
-        <h2 class="h2" id="sol-title">Sistemas feitos para o jeito como sua empresa opera.</h2>
-        <p class="lead">Se a sua operação já não cabe em planilhas, cadernos ou em um software genérico, construímos a plataforma que organiza seus dados e permite crescer sem refazer tudo a cada ano.</p>
+        <h2 class="h2" id="sol-title">Conte o que você precisa organizar.</h2>
+        <p class="lead">Três perguntas, menos de um minuto. Você verá o que seu sistema incluiria e poderá nos enviar pelo WhatsApp.</p>
       </div>
-      <div class="solutions">
-        <article class="solution">
-          <span class="tag">Comercial</span>
-          <h3>Vendas, orçamentos e estoque</h3>
-          <p>Vendas à vista e a prazo, contas a receber, preços por tipo de cliente, estoque por apresentação e alertas de reposição.</p>
-        </article>
-        <article class="solution">
-          <span class="tag">Operações</span>
-          <h3>Logística, rotas e distribuição</h3>
-          <p>Rotas de entrega, entregas com acompanhamento, produção e controle de matéria-prima para distribuidoras, atacadistas e fábricas.</p>
-        </article>
-        <article class="solution">
-          <span class="tag">Serviços</span>
-          <h3>Agenda, comandas e comissões</h3>
-          <p>Agendamento por horário, atendimento sem hora marcada, comandas com gorjetas e cálculo de comissões para negócios de serviços.</p>
-        </article>
-        <article class="solution">
-          <span class="tag">Fintech</span>
-          <h3>Carteiras, pagamentos e crédito</h3>
-          <p>MVP fintech com transferências P2P, limites regulatórios configuráveis, verificação por PIN e painéis de conformidade.</p>
-        </article>
-        <article class="solution">
-          <span class="tag">Gestão</span>
-          <h3>Dashboards e relatórios executivos</h3>
-          <p>Indicadores em tempo real para a gestão, relatórios exportáveis para Excel e PDF, folha de pagamento e controle mensal de despesas.</p>
-        </article>
-        <article class="solution">
-          <span class="tag">Automação</span>
-          <h3>WhatsApp e inteligência artificial</h3>
-          <p>Atendimento e vendas automatizados pelo WhatsApp, integrados ao seu catálogo, clientes e pedidos.</p>
-        </article>
-      </div>
+      <form class="builder" id="armador">
+        <div class="builder-q">
+          <fieldset>
+            <legend>O que você quer melhorar?</legend>
+            <p class="hint">Escolha todas as que se aplicam.</p>
+            <div class="opts">
+            <label class="opt"><input type="checkbox" name="area" value="ventas" checked><span class="opt-box" aria-hidden="true"></span><span><strong>Vendas e estoque</strong><small>Vender, cobrar e saber o que há em estoque</small></span></label>
+            <label class="opt"><input type="checkbox" name="area" value="rutas"><span class="opt-box" aria-hidden="true"></span><span><strong>Rotas e entregas</strong><small>Entregar, produzir e acompanhar</small></span></label>
+            <label class="opt"><input type="checkbox" name="area" value="citas"><span class="opt-box" aria-hidden="true"></span><span><strong>Agenda e serviços</strong><small>Agendar, atender e pagar comissões</small></span></label>
+            <label class="opt"><input type="checkbox" name="area" value="pagos"><span class="opt-box" aria-hidden="true"></span><span><strong>Pagamentos e crédito</strong><small>Movimentar dinheiro com controle e limites</small></span></label>
+            <label class="opt"><input type="checkbox" name="area" value="reportes"><span class="opt-box" aria-hidden="true"></span><span><strong>Relatórios para a gestão</strong><small>Ver o negócio inteiro em uma tela</small></span></label>
+            <label class="opt"><input type="checkbox" name="area" value="ia"><span class="opt-box" aria-hidden="true"></span><span><strong>WhatsApp com IA</strong><small>Responder e vender sem ficar preso ao telefone</small></span></label>
+            </div>
+          </fieldset>
+          <fieldset>
+            <legend>Como vocês fazem hoje?</legend>
+            <div class="chips">
+            <label class="chip"><input type="radio" name="hoy" value="excel"><span>Planilhas ou cadernos</span></label>
+            <label class="chip"><input type="radio" name="hoy" value="corto"><span>Um sistema que ficou limitado</span></label>
+            <label class="chip"><input type="radio" name="hoy" value="varios"><span>Vários sistemas separados</span></label>
+            <label class="chip"><input type="radio" name="hoy" value="cero"><span>Começamos do zero</span></label>
+            </div>
+          </fieldset>
+          <fieldset>
+            <legend>Para quando você precisa?</legend>
+            <div class="chips">
+            <label class="chip"><input type="radio" name="cuando" value="ya"><span>O quanto antes</span></label>
+            <label class="chip"><input type="radio" name="cuando" value="meses"><span>Em 1 a 3 meses</span></label>
+            <label class="chip"><input type="radio" name="cuando" value="luego"><span>Mais adiante</span></label>
+            <label class="chip"><input type="radio" name="cuando" value="explorando"><span>Só estou pesquisando</span></label>
+            </div>
+          </fieldset>
+        </div>
+        <aside class="plan" aria-labelledby="plan-title">
+          <h3 id="plan-title">Seu sistema incluiria</h3>
+          <ul class="plan-list" aria-live="polite">
+          <li data-area="ventas"><strong>Vendas e estoque</strong><span>Vendas à vista e a prazo, contas a receber, preços por tipo de cliente, estoque por apresentação e alertas de reposição.</span></li>
+          <li data-area="rutas" hidden><strong>Rotas e entregas</strong><span>Rotas de entrega, entregas com acompanhamento, produção e controle de matéria-prima para distribuidoras, atacadistas e fábricas.</span></li>
+          <li data-area="citas" hidden><strong>Agenda e serviços</strong><span>Agendamento por horário, atendimento sem hora marcada, comandas com gorjetas e cálculo de comissões para negócios de serviços.</span></li>
+          <li data-area="pagos" hidden><strong>Pagamentos e crédito</strong><span>Carteira digital com transferências entre usuários, limites configuráveis, verificação por PIN e painel de conformidade.</span></li>
+          <li data-area="reportes" hidden><strong>Relatórios para a gestão</strong><span>Indicadores em tempo real para a gestão, relatórios exportáveis para Excel e PDF, folha de pagamento e controle mensal de despesas.</span></li>
+          <li data-area="ia" hidden><strong>WhatsApp com IA</strong><span>Atendimento e vendas automatizados pelo WhatsApp, integrados ao seu catálogo, clientes e pedidos.</span></li>
+          </ul>
+          <p class="plan-empty" hidden>Escolha pelo menos uma área para ver sua proposta inicial.</p>
+          <div class="plan-now">
+          <p data-now="excel" hidden>Passamos seus dados para o sistema para você não começar do zero.</p>
+          <p data-now="corto" hidden>Analisamos o que manter e o que substituir antes de programar.</p>
+          <p data-now="varios" hidden>Definimos uma única fonte de dados para toda a empresa.</p>
+          <p data-now="cero" hidden>Definimos com você a primeira versão, só com o essencial.</p>
+          </div>
+          <a class="plan-ref" data-ref="ventas" href="#p-dist"><img src="/assets/img/dist-1.webp" width="479" height="960" loading="lazy" alt=""><span><small>Já funciona em</small><strong>Distribuidora SaaS</strong></span><svg width="16" height="16" aria-hidden="true"><use href="#i-right"/></svg></a>
+          <a class="plan-ref" data-ref="rutas" href="#p-aqua" hidden><img src="/assets/img/aqua-5.webp" width="479" height="960" loading="lazy" alt=""><span><small>Já funciona em</small><strong>AquaControl</strong></span><svg width="16" height="16" aria-hidden="true"><use href="#i-right"/></svg></a>
+          <a class="plan-ref" data-ref="citas" href="#p-salon" hidden><img src="/assets/img/salon-1.webp" width="479" height="960" loading="lazy" alt=""><span><small>Já funciona em</small><strong>Salões de Beleza</strong></span><svg width="16" height="16" aria-hidden="true"><use href="#i-right"/></svg></a>
+          <a class="plan-ref" data-ref="pagos" href="#p-wallet" hidden><img src="/assets/img/wallet-1.webp" width="479" height="960" loading="lazy" alt=""><span><small>Já funciona em</small><strong>WalletApp</strong></span><svg width="16" height="16" aria-hidden="true"><use href="#i-right"/></svg></a>
+          <a class="plan-ref" data-ref="reportes" href="#p-dist" hidden><img src="/assets/img/dist-4.webp" width="479" height="960" loading="lazy" alt=""><span><small>Já funciona em</small><strong>Distribuidora SaaS</strong></span><svg width="16" height="16" aria-hidden="true"><use href="#i-right"/></svg></a>
+          <a class="plan-ref" data-ref="ia" href="#p-ai" hidden><span><small>Em desenvolvimento</small><strong>Nadrika AI Sales</strong></span><svg width="16" height="16" aria-hidden="true"><use href="#i-right"/></svg></a>
+          <a class="btn btn-primary btn-lg plan-send" id="plan-send" href="https://wa.me/50241741369?text=Ol%C3%A1%2C%20gostaria%20de%20um%20or%C3%A7amento%20para%20um%20sistema%20sob%20medida%20com%20a%20Nadrika." target="_blank" rel="noopener" data-track="armador_enviar"><svg aria-hidden="true"><use href="#i-wa"/></svg>Enviar pelo WhatsApp</a>
+          <p class="plan-note">O WhatsApp abre com seu resumo escrito. Você decide se envia.</p>
+          <div hidden>
+            <span id="msg-hola">Olá, gostaria de um orçamento para um sistema sob medida com a Nadrika.</span>
+            <span id="msg-que">Quero melhorar:</span>
+            <span id="msg-hoy">Como fazemos hoje:</span>
+            <span id="msg-cuando">Preciso para:</span>
+          </div>
+        </aside>
+      </form>
+
+      <dl class="answers">
+        <div><dt>Quanto custa?</dt><dd>Você recebe uma proposta por fases que separa desenvolvimento, nuvem e suporte. O desenvolvimento é pagamento único.</dd></div>
+        <div><dt>Como sei que está avançando?</dt><dd>Construímos por fases com entregas que você pode testar, não só relatórios.</dd></div>
+        <div><dt>Com quem eu falo?</dt><dd>Um só responsável, da primeira reunião até a entrada em operação.</dd></div>
+        <div><dt>O que acontece com meus dados?</dt><dd>Migramos para o novo sistema. Cada pessoa vê apenas o que sua função permite.</dd></div>
+      </dl>
     </div>
   </section>
 
@@ -1086,6 +1166,6 @@ p { text-wrap: pretty; }
   </div>
 </footer>
 
-<script src="/assets/js/main.js" defer></script>
+<script src="/assets/js/main.js?v=20261223b" defer></script>
 </body>
 </html>

@@ -77,6 +77,38 @@
     });
   }
 
+  /* ---------- Armador de proyecto ---------- */
+  var form = document.getElementById('armador');
+  if (form) {
+    var send = document.getElementById('plan-send');
+    var last = 'ventas';
+    var txt = function (id) { return document.getElementById(id).textContent.trim(); };
+    var label = function (input) { return (input.parentNode.querySelector('strong') || input.nextElementSibling).textContent.trim(); };
+    var show = function (attr, test) {
+      form.querySelectorAll('[' + attr + ']').forEach(function (el) { el.hidden = !test(el.getAttribute(attr)); });
+    };
+    var update = function (e) {
+      var areas = Array.prototype.slice.call(form.querySelectorAll('input[name="area"]:checked'));
+      var keys = areas.map(function (a) { return a.value; });
+      if (e && e.target.name === 'area' && e.target.checked) last = e.target.value;
+      if (keys.indexOf(last) < 0) last = keys[keys.length - 1];
+      var now = form.querySelector('input[name="hoy"]:checked');
+      var when = form.querySelector('input[name="cuando"]:checked');
+      show('data-area', function (v) { return keys.indexOf(v) >= 0; });
+      show('data-ref', function (v) { return v === last; });
+      show('data-now', function (v) { return !!now && v === now.value; });
+      form.querySelector('.plan-empty').hidden = keys.length > 0;
+      var lines = [txt('msg-hola')];
+      if (areas.length) lines.push(txt('msg-que') + ' ' + areas.map(label).join(', '));
+      if (now) lines.push(txt('msg-hoy') + ' ' + label(now));
+      if (when) lines.push(txt('msg-cuando') + ' ' + label(when));
+      send.href = 'https://wa.me/50241741369?text=' + encodeURIComponent(lines.join('\n'));
+    };
+    form.addEventListener('change', update);
+    form.addEventListener('submit', function (e) { e.preventDefault(); });
+    update();
+  }
+
   /* ---------- Carruseles (scroll-snap nativo) ---------- */
   document.querySelectorAll('[data-carousel]').forEach(function (carousel) {
     var track = carousel.querySelector('.carousel-track');

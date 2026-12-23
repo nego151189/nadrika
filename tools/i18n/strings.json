@@ -214,25 +214,25 @@
   "en": "Custom software · Guatemala and worldwide",
   "pt": "Software sob medida · Guatemala e o mundo"
  },
- "Arquitectura SaaS para empresas que piensan": {
-  "en": "SaaS architecture for companies that think",
-  "pt": "Arquitetura SaaS para empresas que pensam"
+ "Software a medida para empresas que piensan": {
+  "en": "Custom software for companies that think",
+  "pt": "Software sob medida para empresas que pensam"
  },
  "en grande.": {
   "en": "big.",
   "pt": "grande."
  },
- "Diseñamos y desarrollamos sistemas a medida y plataformas digitales escalables para empresas en crecimiento: ventas, inventario, logística, servicios y fintech, sobre infraestructura moderna y con visión estratégica.": {
-  "en": "We design and build custom systems and scalable digital platforms for growing companies: sales, inventory, logistics, services and fintech, on modern infrastructure and with strategic vision.",
-  "pt": "Projetamos e desenvolvemos sistemas sob medida e plataformas digitais escaláveis para empresas em crescimento: vendas, estoque, logística, serviços e fintech, com infraestrutura moderna e visão estratégica."
+ "Entendemos cómo trabaja tu empresa y construimos el sistema que ordena tus ventas, tu inventario y tu operación.": {
+  "en": "We learn how your company works and build the system that organizes your sales, inventory and operations.",
+  "pt": "Entendemos como sua empresa trabalha e construímos o sistema que organiza suas vendas, seu estoque e sua operação."
  },
- "Agendar consultoría estratégica": {
-  "en": "Book a strategy consultation",
-  "pt": "Agendar consultoria estratégica"
+ "Armar mi proyecto": {
+  "en": "Plan my project",
+  "pt": "Montar meu projeto"
  },
- "Ver plataformas en producción": {
-  "en": "See platforms in production",
-  "pt": "Ver plataformas em produção"
+ "Hablar por WhatsApp": {
+  "en": "Chat on WhatsApp",
+  "pt": "Falar pelo WhatsApp"
  },
  "4 plataformas": {
   "en": "4 platforms",
@@ -258,93 +258,238 @@
   "en": "on Android, iPhone and desktop",
   "pt": "no Android, iPhone e computador"
  },
- "Multiempresa": {
-  "en": "Multi-tenant",
-  "pt": "Multiempresa"
+ "AquaControl: dashboard ejecutivo con ventas, producción e inventario del día": {
+  "en": "AquaControl: executive dashboard with the day's sales, production and inventory",
+  "pt": "AquaControl: dashboard executivo com vendas, produção e estoque do dia"
  },
- "datos aislados y acceso por roles": {
-  "en": "isolated data and role-based access",
-  "pt": "dados isolados e acesso por função"
+ "Distribuidora: dashboard con ventas, créditos y gráfica de tendencia": {
+  "en": "Distribution: dashboard with sales, credit and trend chart",
+  "pt": "Distribuidora: dashboard com vendas, crédito e gráfico de tendência"
  },
  "Hola, me interesa una consultoría estratégica con Nadrika": {
   "en": "Hi, I am interested in a strategy consultation with Nadrika",
   "pt": "Olá, tenho interesse em uma consultoria estratégica com a Nadrika"
  },
- "Sistemas a la medida de cómo opera tu empresa.": {
-  "en": "Systems built around how your company operates.",
-  "pt": "Sistemas feitos para o jeito como sua empresa opera."
+ "Cuéntanos qué necesitas ordenar.": {
+  "en": "Tell us what you need to fix.",
+  "pt": "Conte o que você precisa organizar."
  },
- "Si tu operación ya no cabe en Excel, cuadernos o un software genérico, construimos la plataforma que ordena tus datos y te deja crecer sin reescribir todo cada año.": {
-  "en": "If your operation has outgrown spreadsheets, notebooks or off-the-shelf software, we build the platform that organizes your data and lets you grow without rewriting everything each year.",
-  "pt": "Se a sua operação já não cabe em planilhas, cadernos ou em um software genérico, construímos a plataforma que organiza seus dados e permite crescer sem refazer tudo a cada ano."
+ "Tres preguntas, menos de un minuto. Verás qué incluiría tu sistema y podrás enviárnoslo por WhatsApp.": {
+  "en": "Three questions, under a minute. You will see what your system would include and can send it to us on WhatsApp.",
+  "pt": "Três perguntas, menos de um minuto. Você verá o que seu sistema incluiria e poderá nos enviar pelo WhatsApp."
  },
- "Comercial": {
-  "en": "Sales",
-  "pt": "Comercial"
+ "¿Qué quieres mejorar?": {
+  "en": "What do you want to improve?",
+  "pt": "O que você quer melhorar?"
  },
- "Ventas, cotizaciones e inventario": {
-  "en": "Sales, quotes and inventory",
-  "pt": "Vendas, orçamentos e estoque"
+ "Elige todas las que apliquen.": {
+  "en": "Choose all that apply.",
+  "pt": "Escolha todas as que se aplicam."
+ },
+ "Ventas e inventario": {
+  "en": "Sales and inventory",
+  "pt": "Vendas e estoque"
+ },
+ "Vender, cobrar y saber qué hay en existencia": {
+  "en": "Sell, collect and know what is in stock",
+  "pt": "Vender, cobrar e saber o que há em estoque"
+ },
+ "Rutas y entregas": {
+  "en": "Routes and deliveries",
+  "pt": "Rotas e entregas"
+ },
+ "Repartir, producir y dar seguimiento": {
+  "en": "Deliver, produce and follow up",
+  "pt": "Entregar, produzir e acompanhar"
+ },
+ "Citas y servicios": {
+  "en": "Appointments and services",
+  "pt": "Agenda e serviços"
+ },
+ "Agendar, atender y pagar comisiones": {
+  "en": "Schedule, serve and pay commissions",
+  "pt": "Agendar, atender e pagar comissões"
+ },
+ "Pagos y crédito": {
+  "en": "Payments and credit",
+  "pt": "Pagamentos e crédito"
+ },
+ "Mover dinero con control y límites": {
+  "en": "Move money with controls and limits",
+  "pt": "Movimentar dinheiro com controle e limites"
+ },
+ "Reportes para dirección": {
+  "en": "Management reports",
+  "pt": "Relatórios para a gestão"
+ },
+ "Ver el negocio completo en una pantalla": {
+  "en": "See the whole business on one screen",
+  "pt": "Ver o negócio inteiro em uma tela"
+ },
+ "WhatsApp con IA": {
+  "en": "WhatsApp with AI",
+  "pt": "WhatsApp com IA"
+ },
+ "Responder y vender sin estar pegado al teléfono": {
+  "en": "Reply and sell without being glued to the phone",
+  "pt": "Responder e vender sem ficar preso ao telefone"
+ },
+ "¿Cómo lo manejan hoy?": {
+  "en": "How do you handle it today?",
+  "pt": "Como vocês fazem hoje?"
+ },
+ "Excel o cuadernos": {
+  "en": "Spreadsheets or notebooks",
+  "pt": "Planilhas ou cadernos"
+ },
+ "Un sistema que se quedó corto": {
+  "en": "A system we have outgrown",
+  "pt": "Um sistema que ficou limitado"
+ },
+ "Varios sistemas separados": {
+  "en": "Several separate systems",
+  "pt": "Vários sistemas separados"
+ },
+ "Empezamos de cero": {
+  "en": "We are starting from scratch",
+  "pt": "Começamos do zero"
+ },
+ "¿Para cuándo lo necesitas?": {
+  "en": "When do you need it?",
+  "pt": "Para quando você precisa?"
+ },
+ "Lo antes posible": {
+  "en": "As soon as possible",
+  "pt": "O quanto antes"
+ },
+ "En 1 a 3 meses": {
+  "en": "In 1 to 3 months",
+  "pt": "Em 1 a 3 meses"
+ },
+ "Más adelante": {
+  "en": "Later on",
+  "pt": "Mais adiante"
+ },
+ "Solo estoy explorando": {
+  "en": "Just exploring",
+  "pt": "Só estou pesquisando"
+ },
+ "Tu sistema incluiría": {
+  "en": "Your system would include",
+  "pt": "Seu sistema incluiria"
  },
  "Ventas al contado y crédito, cuentas por cobrar, precios por tipo de cliente, existencias por presentación y alertas de stock.": {
   "en": "Cash and credit sales, accounts receivable, pricing by customer type, stock by package size and low-stock alerts.",
   "pt": "Vendas à vista e a prazo, contas a receber, preços por tipo de cliente, estoque por apresentação e alertas de reposição."
  },
- "Operaciones": {
-  "en": "Operations",
-  "pt": "Operações"
- },
- "Logística, rutas y distribución": {
-  "en": "Logistics, routes and distribution",
-  "pt": "Logística, rotas e distribuição"
- },
  "Rutas de reparto, entregas con seguimiento, producción y control de materia prima para distribuidoras, mayoristas y plantas.": {
   "en": "Delivery routes, tracked deliveries, production and raw material control for distributors, wholesalers and plants.",
   "pt": "Rotas de entrega, entregas com acompanhamento, produção e controle de matéria-prima para distribuidoras, atacadistas e fábricas."
- },
- "Servicios": {
-  "en": "Services",
-  "pt": "Serviços"
- },
- "Agenda, comandas y comisiones": {
-  "en": "Appointments, tickets and commissions",
-  "pt": "Agenda, comandas e comissões"
  },
  "Citas por bloque, atención sin cita, comandas con propinas y liquidación de comisiones para negocios de servicios.": {
   "en": "Time-slot appointments, walk-ins, service tickets with tips and commission payouts for service businesses.",
   "pt": "Agendamento por horário, atendimento sem hora marcada, comandas com gorjetas e cálculo de comissões para negócios de serviços."
  },
- "Billeteras, pagos y crédito": {
-  "en": "Wallets, payments and credit",
-  "pt": "Carteiras, pagamentos e crédito"
- },
- "MVP fintech en Quetzales con envíos P2P, límites regulatorios configurables, verificación por PIN y paneles de cumplimiento.": {
-  "en": "Fintech MVPs with P2P transfers, configurable regulatory limits, PIN verification and compliance dashboards.",
-  "pt": "MVP fintech com transferências P2P, limites regulatórios configuráveis, verificação por PIN e painéis de conformidade."
- },
- "Dirección": {
-  "en": "Management",
-  "pt": "Gestão"
- },
- "Dashboards y reportes ejecutivos": {
-  "en": "Executive dashboards and reports",
-  "pt": "Dashboards e relatórios executivos"
+ "Billetera digital con envíos entre usuarios, límites configurables, verificación por PIN y panel de cumplimiento.": {
+  "en": "Digital wallet with transfers between users, configurable limits, PIN verification and a compliance dashboard.",
+  "pt": "Carteira digital com transferências entre usuários, limites configuráveis, verificação por PIN e painel de conformidade."
  },
  "Indicadores en tiempo real para gerencia, reportes exportables a Excel y PDF, planillas y control de gastos mensual.": {
   "en": "Real-time indicators for management, reports exportable to Excel and PDF, payroll and monthly expense control.",
   "pt": "Indicadores em tempo real para a gestão, relatórios exportáveis para Excel e PDF, folha de pagamento e controle mensal de despesas."
  },
- "Automatización": {
-  "en": "Automation",
-  "pt": "Automação"
- },
- "WhatsApp e inteligencia artificial": {
-  "en": "WhatsApp and artificial intelligence",
-  "pt": "WhatsApp e inteligência artificial"
- },
  "Atención y ventas automatizadas por WhatsApp, integradas con tu catálogo, tus clientes y tus pedidos.": {
   "en": "Automated service and sales on WhatsApp, integrated with your catalog, customers and orders.",
   "pt": "Atendimento e vendas automatizados pelo WhatsApp, integrados ao seu catálogo, clientes e pedidos."
+ },
+ "Elige al menos un área para ver tu propuesta inicial.": {
+  "en": "Choose at least one area to see your starting plan.",
+  "pt": "Escolha pelo menos uma área para ver sua proposta inicial."
+ },
+ "Pasamos tus datos al sistema para que no empieces de cero.": {
+  "en": "We move your data into the system so you don't start from scratch.",
+  "pt": "Passamos seus dados para o sistema para você não começar do zero."
+ },
+ "Revisamos qué conservar y qué reemplazar antes de programar.": {
+  "en": "We review what to keep and what to replace before writing code.",
+  "pt": "Analisamos o que manter e o que substituir antes de programar."
+ },
+ "Definimos una sola fuente de datos para toda la empresa.": {
+  "en": "We define a single source of data for the whole company.",
+  "pt": "Definimos uma única fonte de dados para toda a empresa."
+ },
+ "Definimos contigo la primera versión, solo con lo esencial.": {
+  "en": "We define the first version with you, with only the essentials.",
+  "pt": "Definimos com você a primeira versão, só com o essencial."
+ },
+ "Ya funciona en": {
+  "en": "Already running in",
+  "pt": "Já funciona em"
+ },
+ "Salones de Belleza": {
+  "en": "Beauty Salons",
+  "pt": "Salões de Beleza"
+ },
+ "En desarrollo": {
+  "en": "In development",
+  "pt": "Em desenvolvimento"
+ },
+ "Nadrika AI Sales": null,
+ "Enviar por WhatsApp": {
+  "en": "Send on WhatsApp",
+  "pt": "Enviar pelo WhatsApp"
+ },
+ "Se abre WhatsApp con tu resumen escrito. Tú decides si lo envías.": {
+  "en": "WhatsApp opens with your summary written. You decide whether to send it.",
+  "pt": "O WhatsApp abre com seu resumo escrito. Você decide se envia."
+ },
+ "Hola, quiero cotizar un sistema a medida con Nadrika.": {
+  "en": "Hi, I would like a quote for a custom system from Nadrika.",
+  "pt": "Olá, gostaria de um orçamento para um sistema sob medida com a Nadrika."
+ },
+ "Quiero mejorar:": {
+  "en": "I want to improve:",
+  "pt": "Quero melhorar:"
+ },
+ "Hoy lo manejamos con:": {
+  "en": "How we handle it today:",
+  "pt": "Como fazemos hoje:"
+ },
+ "Lo necesito:": {
+  "en": "When I need it:",
+  "pt": "Preciso para:"
+ },
+ "¿Cuánto cuesta?": {
+  "en": "How much does it cost?",
+  "pt": "Quanto custa?"
+ },
+ "Recibes una propuesta por fases que separa desarrollo, nube y soporte. El desarrollo es pago único.": {
+  "en": "You get a phased proposal that separates development, cloud and support. Development is a one-time payment.",
+  "pt": "Você recebe uma proposta por fases que separa desenvolvimento, nuvem e suporte. O desenvolvimento é pagamento único."
+ },
+ "¿Cómo sé que avanza?": {
+  "en": "How do I know it is moving forward?",
+  "pt": "Como sei que está avançando?"
+ },
+ "Construimos por fases con entregas que puedes probar, no solo informes.": {
+  "en": "We build in phases with deliveries you can try, not just status reports.",
+  "pt": "Construímos por fases com entregas que você pode testar, não só relatórios."
+ },
+ "¿Quién me responde?": {
+  "en": "Who is accountable to me?",
+  "pt": "Com quem eu falo?"
+ },
+ "Un solo responsable, desde la primera reunión hasta la puesta en marcha.": {
+  "en": "One point of contact, from the first meeting to launch.",
+  "pt": "Um só responsável, da primeira reunião até a entrada em operação."
+ },
+ "¿Qué pasa con mis datos?": {
+  "en": "What happens to my data?",
+  "pt": "O que acontece com meus dados?"
+ },
+ "Los migramos al sistema nuevo. Cada persona ve solo lo que su rol permite.": {
+  "en": "We migrate it to the new system. Each person sees only what their role allows.",
+  "pt": "Migramos para o novo sistema. Cada pessoa vê apenas o que sua função permite."
  },
  "Filosofía": {
   "en": "Philosophy",
@@ -422,6 +567,10 @@
   "en": "In production",
   "pt": "Em produção"
  },
+ "Multiempresa": {
+  "en": "Multi-tenant",
+  "pt": "Multiempresa"
+ },
  "PWA": null,
  "Sistema de gestión para purificadoras de agua": {
   "en": "Management system for water purification companies",
@@ -471,10 +620,6 @@
   "en": "AquaControl screenshots",
   "pt": "Capturas do AquaControl"
  },
- "AquaControl: dashboard ejecutivo con ventas, producción e inventario del día": {
-  "en": "AquaControl: executive dashboard with the day's sales, production and inventory",
-  "pt": "AquaControl: dashboard executivo com vendas, produção e estoque do dia"
- },
  "AquaControl: menú de módulos de la plataforma": {
   "en": "AquaControl: platform module menu",
   "pt": "AquaControl: menu de módulos da plataforma"
@@ -503,9 +648,9 @@
   "en": "Hi, I would like access to the AquaControl demo",
   "pt": "Olá, gostaria de acesso à demonstração do AquaControl"
  },
- "Salones de Belleza": {
-  "en": "Beauty Salons",
-  "pt": "Salões de Beleza"
+ "Servicios": {
+  "en": "Services",
+  "pt": "Serviços"
  },
  "Sistema de administración para salones y spas": {
   "en": "Management system for salons and spas",
@@ -611,10 +756,6 @@
   "en": "Distribution SaaS screenshots",
   "pt": "Capturas do Distribuidora SaaS"
  },
- "Distribuidora: dashboard con ventas, créditos y gráfica de tendencia": {
-  "en": "Distribution: dashboard with sales, credit and trend chart",
-  "pt": "Distribuidora: dashboard com vendas, crédito e gráfico de tendência"
- },
  "Distribuidora: inventario por presentación": {
   "en": "Distribution: inventory by package size",
   "pt": "Distribuidora: estoque por apresentação"
@@ -675,15 +816,10 @@
   "en": "WalletApp · production",
   "pt": "WalletApp · produção"
  },
- "En desarrollo": {
-  "en": "In development",
-  "pt": "Em desenvolvimento"
- },
  "IA · WhatsApp": {
   "en": "AI · WhatsApp",
   "pt": "IA · WhatsApp"
  },
- "Nadrika AI Sales": null,
  "Un vendedor con inteligencia artificial que atiende tu WhatsApp Business: responde, recomienda productos de tu catálogo, toma el pedido y lo deja registrado para pago contra entrega. Cada negocio conecta su propio número.": {
   "en": "An AI salesperson for your WhatsApp Business: it replies, recommends products from your catalog, takes the order and records it for cash on delivery. Each business connects its own number.",
   "pt": "Um vendedor com inteligência artificial para o seu WhatsApp Business: responde, recomenda produtos do seu catálogo, recebe o pedido e o deixa registrado para pagamento na entrega. Cada negócio conecta o próprio número."
