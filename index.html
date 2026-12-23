@@ -127,7 +127,7 @@
       "@type": "FAQPage",
       "mainEntity": [
         { "@type": "Question", "name": "¿Qué es un sistema a medida y cuándo lo necesita mi empresa?", "acceptedAnswer": { "@type": "Answer", "text": "Un sistema a medida es software diseñado para los procesos exactos de tu empresa. Conviene cuando las hojas de Excel, los cuadernos o un software genérico ya no alcanzan para controlar ventas, inventario, créditos o rutas, y el crecimiento exige datos confiables en tiempo real." } },
-        { "@type": "Question", "name": "¿Nadrika cobra mensualidades?", "acceptedAnswer": { "@type": "Answer", "text": "Nadrika prioriza un modelo de pago único en lugar de suscripciones. Los costos de infraestructura en la nube y el soporte se detallan por separado en cada propuesta, según el uso real de la plataforma." } },
+        { "@type": "Question", "name": "¿Nadrika cobra mensualidades?", "acceptedAnswer": { "@type": "Answer", "text": "Nadrika prioriza el pago único en lugar de suscripciones, con proyectos desde Q1,200 según el alcance. Incluye 30 días de soporte desde la puesta en producción. La infraestructura en la nube y el soporte adicional se detallan por separado en cada propuesta." } },
         { "@type": "Question", "name": "¿Los sistemas funcionan en el celular?", "acceptedAnswer": { "@type": "Answer", "text": "Sí. Todas las plataformas de Nadrika son Progressive Web Apps: se instalan en Android, iPhone y computadora desde el navegador, sin pasar por tiendas de aplicaciones." } },
         { "@type": "Question", "name": "¿Qué tan seguros están los datos de mi empresa?", "acceptedAnswer": { "@type": "Answer", "text": "Cada empresa opera en un espacio aislado. El acceso se controla por roles (administrador, operador, vendedor) con reglas de seguridad a nivel de documento en Firebase, y toda la comunicación viaja cifrada por HTTPS." } },
         { "@type": "Question", "name": "¿Trabajan con empresas fuera de Guatemala?", "acceptedAnswer": { "@type": "Answer", "text": "Sí. Nadrika tiene su base en Guatemala y puede atender de forma remota a empresas de cualquier país." } },
@@ -358,8 +358,9 @@ p { text-wrap: pretty; }
 .plan-ref small { display: block; font-size: 0.78rem; color: var(--fg-2); }
 .plan-ref strong { display: block; font-family: var(--font-display); font-weight: 600; font-size: 0.95rem; }
 .plan-send { width: 100%; margin-top: 1.25rem; }
-.plan-note { font-size: 0.8rem; color: var(--fg-2); text-align: center; margin-top: 0.75rem; }
-.answers { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 2rem 2.25rem; margin-top: clamp(3.5rem, 7vw, 5rem); padding-top: 2.25rem; border-top: 1px solid var(--line); }
+.plan-terms { text-align: center; font-size: 0.92rem; font-weight: 600; margin-top: 1rem; }
+.plan-note { font-size: 0.8rem; color: var(--fg-2); text-align: center; margin-top: 0.35rem; }
+.answers { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 2rem 2.25rem; margin-top: clamp(3.5rem, 7vw, 5rem); padding-top: 2.25rem; border-top: 1px solid var(--line); }
 .answers dt { font-family: var(--font-display); font-weight: 700; margin-bottom: 0.4rem; }
 .answers dd { font-size: 0.9rem; color: var(--fg-2); line-height: 1.6; }
 
@@ -608,7 +609,7 @@ p { text-wrap: pretty; }
         </div>
         <dl class="proof rise rise-5">
           <div><dt>4 plataformas</dt><dd>en producción con clientes reales</dd></div>
-          <div><dt>Pago único</dt><dd>sin depender de suscripciones</dd></div>
+          <div><dt>Desde Q1,200</dt><dd>pago único, sin suscripciones</dd></div>
           <div><dt>Instalable</dt><dd>en Android, iPhone y computadora</dd></div>
         </dl>
       </div>
@@ -683,6 +684,7 @@ p { text-wrap: pretty; }
           <a class="plan-ref" data-ref="reportes" href="#p-dist" hidden><img src="/assets/img/dist-4.webp" width="479" height="960" loading="lazy" alt=""><span><small>Ya funciona en</small><strong>Distribuidora SaaS</strong></span><svg width="16" height="16" aria-hidden="true"><use href="#i-right"/></svg></a>
           <a class="plan-ref" data-ref="ia" href="#p-ai" hidden><span><small>En desarrollo</small><strong>Nadrika AI Sales</strong></span><svg width="16" height="16" aria-hidden="true"><use href="#i-right"/></svg></a>
           <a class="btn btn-primary btn-lg plan-send" id="plan-send" href="https://wa.me/50241741369?text=Hola%2C%20quiero%20cotizar%20un%20sistema%20a%20medida%20con%20Nadrika." target="_blank" rel="noopener" data-track="armador_enviar"><svg aria-hidden="true"><use href="#i-wa"/></svg>Enviar por WhatsApp</a>
+          <p class="plan-terms">Desde Q1,200 · 30 días de soporte incluidos</p>
           <p class="plan-note">Se abre WhatsApp con tu resumen escrito. Tú decides si lo envías.</p>
           <div hidden>
             <span id="msg-hola">Hola, quiero cotizar un sistema a medida con Nadrika.</span>
@@ -694,10 +696,12 @@ p { text-wrap: pretty; }
       </form>
 
       <dl class="answers">
-        <div><dt>¿Cuánto cuesta?</dt><dd>Recibes una propuesta por fases que separa desarrollo, nube y soporte. El desarrollo es pago único.</dd></div>
+        <div><dt>¿Cuánto cuesta?</dt><dd>Desde Q1,200 en un pago único, según el alcance. La nube y el soporte adicional se detallan aparte en tu propuesta.</dd></div>
         <div><dt>¿Cómo sé que avanza?</dt><dd>Construimos por fases con entregas que puedes probar, no solo informes.</dd></div>
         <div><dt>¿Quién me responde?</dt><dd>Un solo responsable, desde la primera reunión hasta la puesta en marcha.</dd></div>
         <div><dt>¿Qué pasa con mis datos?</dt><dd>Los migramos al sistema nuevo. Cada persona ve solo lo que su rol permite.</dd></div>
+        <div><dt>¿El código es mío?</dt><dd>Si lo solicitas, el código queda a nombre de tu empresa, con su documentación.</dd></div>
+        <div><dt>¿Y después de la entrega?</dt><dd>Incluye 30 días de soporte desde que el sistema entra en producción.</dd></div>
       </dl>
     </div>
   </section>
@@ -950,7 +954,7 @@ p { text-wrap: pretty; }
         </details>
         <details>
           <summary>¿Nadrika cobra mensualidades?</summary>
-          <p>Nadrika prioriza un modelo de pago único en lugar de suscripciones. Los costos de infraestructura en la nube y el soporte se detallan por separado en cada propuesta, según el uso real de la plataforma.</p>
+          <p>Nadrika prioriza el pago único en lugar de suscripciones, con proyectos desde Q1,200 según el alcance. Incluye 30 días de soporte desde la puesta en producción. La infraestructura en la nube y el soporte adicional se detallan por separado en cada propuesta.</p>
         </details>
         <details>
           <summary>¿Los sistemas funcionan en el celular?</summary>

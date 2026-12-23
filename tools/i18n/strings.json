@@ -119,9 +119,9 @@
   "en": "Does Nadrika charge monthly fees?",
   "pt": "A Nadrika cobra mensalidades?"
  },
- "Nadrika prioriza un modelo de pago único en lugar de suscripciones. Los costos de infraestructura en la nube y el soporte se detallan por separado en cada propuesta, según el uso real de la plataforma.": {
-  "en": "Nadrika favors a one-time payment model over subscriptions. Cloud infrastructure and support costs are itemized separately in each proposal, based on the actual use of the platform.",
-  "pt": "A Nadrika prioriza o pagamento único em vez de assinaturas. Os custos de infraestrutura em nuvem e de suporte são detalhados separadamente em cada proposta, conforme o uso real da plataforma."
+ "Nadrika prioriza el pago único en lugar de suscripciones, con proyectos desde Q1,200 según el alcance. Incluye 30 días de soporte desde la puesta en producción. La infraestructura en la nube y el soporte adicional se detallan por separado en cada propuesta.": {
+  "en": "Nadrika favors one-time payment over subscriptions, with projects from GTQ 1,200 depending on scope. It includes 30 days of support from go-live. Cloud infrastructure and additional support are itemized separately in each proposal.",
+  "pt": "A Nadrika prioriza o pagamento único em vez de assinaturas, com projetos a partir de GTQ 1.200 conforme o escopo. Inclui 30 dias de suporte a partir da entrada em produção. A infraestrutura em nuvem e o suporte adicional são detalhados separadamente em cada proposta."
  },
  "¿Los sistemas funcionan en el celular?": {
   "en": "Do the systems work on mobile phones?",
@@ -242,13 +242,13 @@
   "en": "in production with real clients",
   "pt": "em produção com clientes reais"
  },
- "Pago único": {
-  "en": "One-time payment",
-  "pt": "Pagamento único"
+ "Desde Q1,200": {
+  "en": "From GTQ 1,200",
+  "pt": "A partir de GTQ 1.200"
  },
- "sin depender de suscripciones": {
-  "en": "no dependence on subscriptions",
-  "pt": "sem depender de assinaturas"
+ "pago único, sin suscripciones": {
+  "en": "one-time payment, no subscriptions",
+  "pt": "pagamento único, sem assinaturas"
  },
  "Instalable": {
   "en": "Installable",
@@ -439,6 +439,10 @@
   "en": "Send on WhatsApp",
   "pt": "Enviar pelo WhatsApp"
  },
+ "Desde Q1,200 · 30 días de soporte incluidos": {
+  "en": "From GTQ 1,200 · 30 days of support included",
+  "pt": "A partir de GTQ 1.200 · 30 dias de suporte incluídos"
+ },
  "Se abre WhatsApp con tu resumen escrito. Tú decides si lo envías.": {
   "en": "WhatsApp opens with your summary written. You decide whether to send it.",
   "pt": "O WhatsApp abre com seu resumo escrito. Você decide se envia."
@@ -463,9 +467,9 @@
   "en": "How much does it cost?",
   "pt": "Quanto custa?"
  },
- "Recibes una propuesta por fases que separa desarrollo, nube y soporte. El desarrollo es pago único.": {
-  "en": "You get a phased proposal that separates development, cloud and support. Development is a one-time payment.",
-  "pt": "Você recebe uma proposta por fases que separa desenvolvimento, nuvem e suporte. O desenvolvimento é pagamento único."
+ "Desde Q1,200 en un pago único, según el alcance. La nube y el soporte adicional se detallan aparte en tu propuesta.": {
+  "en": "From GTQ 1,200 (Guatemalan quetzales) as a one-time payment, depending on scope. Cloud and additional support are itemized separately in your proposal.",
+  "pt": "A partir de GTQ 1.200 (quetzais guatemaltecos) em pagamento único, conforme o escopo. A nuvem e o suporte adicional são detalhados à parte na sua proposta."
  },
  "¿Cómo sé que avanza?": {
   "en": "How do I know it is moving forward?",
@@ -490,6 +494,22 @@
  "Los migramos al sistema nuevo. Cada persona ve solo lo que su rol permite.": {
   "en": "We migrate it to the new system. Each person sees only what their role allows.",
   "pt": "Migramos para o novo sistema. Cada pessoa vê apenas o que sua função permite."
+ },
+ "¿El código es mío?": {
+  "en": "Do I own the code?",
+  "pt": "O código é meu?"
+ },
+ "Si lo solicitas, el código queda a nombre de tu empresa, con su documentación.": {
+  "en": "On request, the code is transferred to your company, with its documentation.",
+  "pt": "Se você solicitar, o código fica em nome da sua empresa, com a documentação."
+ },
+ "¿Y después de la entrega?": {
+  "en": "What about after delivery?",
+  "pt": "E depois da entrega?"
+ },
+ "Incluye 30 días de soporte desde que el sistema entra en producción.": {
+  "en": "It includes 30 days of support from the day the system goes live.",
+  "pt": "Inclui 30 dias de suporte a partir da entrada do sistema em produção."
  },
  "Filosofía": {
   "en": "Philosophy",
