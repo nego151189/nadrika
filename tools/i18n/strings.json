@@ -519,9 +519,9 @@
   "en": "What about after delivery?",
   "pt": "E depois da entrega?"
  },
- "Incluye 60 días de soporte desde que el sistema entra en producción.": {
-  "en": "It includes 60 days of support from the day the system goes live.",
-  "pt": "Inclui 60 dias de suporte a partir da entrada do sistema em produção."
+ "Incluye 60 días de soporte desde que el sistema entra en producción. Cubre la corrección de errores; las funciones nuevas se cotizan aparte.": {
+  "en": "It includes 60 days of support from the day the system goes live. It covers bug fixes; new features are quoted separately.",
+  "pt": "Inclui 60 dias de suporte a partir da entrada do sistema em produção. Cobre a correção de erros; novas funções são orçadas à parte."
  },
  "Filosofía": {
   "en": "Philosophy",
@@ -635,6 +635,10 @@
  "Multisucursal": {
   "en": "Multi-branch",
   "pt": "Várias filiais"
+ },
+ "Conocer AquaControl": {
+  "en": "Discover AquaControl",
+  "pt": "Conhecer o AquaControl"
  },
  "Solicitar acceso a la demo": {
   "en": "Request demo access",
@@ -1300,6 +1304,10 @@
   "en": "Explore",
   "pt": "Explorar"
  },
+ "Sistema para purificadoras": {
+  "en": "Water purification software",
+  "pt": "Sistema para purificadoras"
+ },
  "Contacto": {
   "en": "Contact",
   "pt": "Contato"
@@ -1327,5 +1335,241 @@
  "Consultoría Nadrika": {
   "en": "Nadrika consultation",
   "pt": "Consultoria Nadrika"
+ },
+ "Sistema para Purificadoras de Agua | AquaControl": {
+  "en": "Software for Water Purification Plants | AquaControl",
+  "pt": "Sistema para Purificadoras de Água | AquaControl"
+ },
+ "Sistema para purificadoras de agua: controla rutas, ventas al contado y crédito, producción, inventario y gastos desde el celular. Desde Q1,200.": {
+  "en": "Software for water purification plants: manage routes, cash and credit sales, production, inventory and expenses from your phone. From GTQ 1,200.",
+  "pt": "Sistema para purificadoras de água: controle rotas, vendas à vista e a prazo, produção, estoque e despesas pelo celular. A partir de GTQ 1.200."
+ },
+ "Rutas, ventas, créditos, producción y gastos de tu purificadora en un solo sistema, desde el celular.": {
+  "en": "Routes, sales, credit, production and expenses for your purification plant in one system, on your phone.",
+  "pt": "Rotas, vendas, crédito, produção e despesas da sua purificadora em um só sistema, pelo celular."
+ },
+ "Inicio": {
+  "en": "Home",
+  "pt": "Início"
+ },
+ "¿Cuánto cuesta AquaControl?": {
+  "en": "How much does AquaControl cost?",
+  "pt": "Quanto custa o AquaControl?"
+ },
+ "Desde Q1,200 en un pago único, con IVA incluido y licencia de uso permanente. El precio final depende de los módulos y usuarios que necesites. La nube se detalla aparte en tu propuesta.": {
+  "en": "From GTQ 1,200 (Guatemalan quetzales) as a one-time payment, VAT included, with a permanent license. The final price depends on the modules and users you need. Cloud costs are itemized separately in your proposal.",
+  "pt": "A partir de GTQ 1.200 (quetzais guatemaltecos) em pagamento único, com IVA incluído e licença de uso permanente. O preço final depende dos módulos e usuários de que você precisa. A nuvem é detalhada à parte na sua proposta."
+ },
+ "¿Tengo que comprar equipo especial?": {
+  "en": "Do I need to buy special equipment?",
+  "pt": "Preciso comprar equipamento especial?"
+ },
+ "No. AquaControl funciona en el navegador del celular o la computadora que ya usas, y se puede instalar como una aplicación.": {
+  "en": "No. AquaControl runs in the browser of the phone or computer you already use, and can be installed as an app.",
+  "pt": "Não. O AquaControl funciona no navegador do celular ou computador que você já usa e pode ser instalado como aplicativo."
+ },
+ "¿Pueden pasar mis datos del cuaderno o de Excel?": {
+  "en": "Can you move my data from the notebook or Excel?",
+  "pt": "Vocês podem passar meus dados do caderno ou do Excel?"
+ },
+ "Sí. La migración de tus clientes, productos y saldos está incluida desde el plan Proceso.": {
+  "en": "Yes. Migration of your customers, products and balances is included from the Process plan up.",
+  "pt": "Sim. A migração dos seus clientes, produtos e saldos está incluída a partir do plano Processo."
+ },
+ "¿Sirve si tengo más de una sucursal?": {
+  "en": "Does it work if I have more than one branch?",
+  "pt": "Serve se eu tiver mais de uma filial?"
+ },
+ "Sí. Puedes manejar varias sucursales desde un solo lugar.": {
+  "en": "Yes. You can manage several branches from one place.",
+  "pt": "Sim. Você pode administrar várias filiais em um só lugar."
+ },
+ "¿Puede emitir factura electrónica (FEL)?": {
+  "en": "Can it issue electronic invoices (FEL)?",
+  "pt": "Pode emitir fatura eletrônica (FEL)?"
+ },
+ "AquaControl no emite FEL directamente, pero podemos integrarlo con un certificador autorizado por la SAT. Se cotiza aparte.": {
+  "en": "AquaControl does not issue FEL (Guatemala's electronic invoices) directly, but we can integrate it with a certifier authorized by the tax authority (SAT). It is quoted separately.",
+  "pt": "O AquaControl não emite FEL (a fatura eletrônica da Guatemala) diretamente, mas podemos integrá-lo a um certificador autorizado pela autoridade fiscal (SAT). É orçado à parte."
+ },
+ "¿Se puede adaptar a mi purificadora?": {
+  "en": "Can it be adapted to my plant?",
+  "pt": "Pode ser adaptado à minha purificadora?"
+ },
+ "Sí. Partimos del sistema que ya funciona y ajustamos productos, precios, rutas y módulos a tu operación.": {
+  "en": "Yes. We start from the system that already works and adjust products, prices, routes and modules to your operation.",
+  "pt": "Sim. Partimos do sistema que já funciona e ajustamos produtos, preços, rotas e módulos à sua operação."
+ },
+ "/ AquaControl": {
+  "en": "/ AquaControl",
+  "pt": "/ AquaControl"
+ },
+ "El sistema para purificadoras de agua que reemplaza el cuaderno.": {
+  "en": "The water purification plant software that replaces the notebook.",
+  "pt": "O sistema para purificadoras de água que substitui o caderno."
+ },
+ "Controla rutas, ventas, créditos, producción y gastos de tu purificadora desde el celular o la computadora.": {
+  "en": "Manage your plant's routes, sales, credit, production and expenses from your phone or computer.",
+  "pt": "Controle rotas, vendas, crédito, produção e despesas da sua purificadora pelo celular ou computador."
+ },
+ "Pedir una demostración": {
+  "en": "Request a demo",
+  "pt": "Pedir uma demonstração"
+ },
+ "Ver precios": {
+  "en": "See pricing",
+  "pt": "Ver preços"
+ },
+ "en una purificadora real": {
+  "en": "at a real purification plant",
+  "pt": "em uma purificadora real"
+ },
+ "Al cerrar el día, estas respuestas ya están listas.": {
+  "en": "When the day ends, these answers are ready.",
+  "pt": "Ao fechar o dia, estas respostas já estão prontas."
+ },
+ "¿Cuánto vendió cada ruta?": {
+  "en": "How much did each route sell?",
+  "pt": "Quanto cada rota vendeu?"
+ },
+ "Cada venta queda registrada al contado o al crédito, desde el celular y durante el reparto.": {
+  "en": "Every sale is recorded as cash or credit, from the phone, during delivery.",
+  "pt": "Cada venda fica registrada à vista ou a prazo, pelo celular e durante a entrega."
+ },
+ "¿Quién te debe y cuánto?": {
+  "en": "Who owes you, and how much?",
+  "pt": "Quem deve a você e quanto?"
+ },
+ "El saldo de cada cliente y los cobros pendientes están siempre a la vista, sin buscar en el cuaderno.": {
+  "en": "Each customer's balance and pending collections are always in view, with no searching through the notebook.",
+  "pt": "O saldo de cada cliente e as cobranças pendentes estão sempre à vista, sem procurar no caderno."
+ },
+ "¿Cuánto se produjo y cuánto queda?": {
+  "en": "How much was produced, and how much is left?",
+  "pt": "Quanto foi produzido e quanto resta?"
+ },
+ "La producción del día, el producto terminado en planta y la materia prima están en el mismo sistema.": {
+  "en": "The day's production, finished product at the plant and raw materials are in the same system.",
+  "pt": "A produção do dia, o produto acabado na fábrica e a matéria-prima estão no mesmo sistema."
+ },
+ "¿Cuánto gastaste?": {
+  "en": "How much did you spend?",
+  "pt": "Quanto você gastou?"
+ },
+ "Registra los gastos por tipo y fecha, y separa los de las rutas de todos los demás.": {
+  "en": "Record expenses by type and date, and keep route costs apart from everything else.",
+  "pt": "Registre as despesas por tipo e data e separe as das rotas de todas as outras."
+ },
+ "Un precio para cada tipo de cliente.": {
+  "en": "A price for each type of customer.",
+  "pt": "Um preço para cada tipo de cliente."
+ },
+ "Clasifica a tus clientes en Premium, Regular y Ocasional. El sistema guarda el precio que le toca a cada uno por producto, para que nadie cobre de más ni de menos.": {
+  "en": "Classify your customers as Premium, Regular or Occasional. The system stores the right price for each type and product, so no one overcharges or undercharges.",
+  "pt": "Classifique seus clientes em Premium, Regular e Ocasional. O sistema guarda o preço certo de cada tipo por produto, para que ninguém cobre a mais nem a menos."
+ },
+ "Los gastos de ruta, separados del resto.": {
+  "en": "Route expenses, kept separate.",
+  "pt": "As despesas de rota, separadas do resto."
+ },
+ "Filtra por fecha y tipo para ver cuánto te cuesta repartir y cuánto suma todo lo demás.": {
+  "en": "Filter by date and type to see what delivery costs you and what everything else adds up to.",
+  "pt": "Filtre por data e tipo para ver quanto custa entregar e quanto soma todo o resto."
+ },
+ "Todo lo que mueve tu purificadora.": {
+  "en": "Everything that moves your plant.",
+  "pt": "Tudo o que move a sua purificadora."
+ },
+ "Empieza con un módulo y agrega los demás cuando los necesites.": {
+  "en": "Start with one module and add the rest when you need them.",
+  "pt": "Comece com um módulo e adicione os outros quando precisar."
+ },
+ "Rutas": {
+  "en": "Routes",
+  "pt": "Rotas"
+ },
+ "Reparto y ventas en la calle": {
+  "en": "Delivery and sales on the road",
+  "pt": "Entrega e vendas na rua"
+ },
+ "Producción": {
+  "en": "Production",
+  "pt": "Produção"
+ },
+ "Lo que se llenó cada día": {
+  "en": "What was filled each day",
+  "pt": "O que foi envasado a cada dia"
+ },
+ "Inventario": {
+  "en": "Inventory",
+  "pt": "Estoque"
+ },
+ "Producto terminado en planta": {
+  "en": "Finished product at the plant",
+  "pt": "Produto acabado na fábrica"
+ },
+ "Materias primas": {
+  "en": "Raw materials",
+  "pt": "Matérias-primas"
+ },
+ "Insumos para producir": {
+  "en": "Supplies for production",
+  "pt": "Insumos para produzir"
+ },
+ "Productos": {
+  "en": "Products",
+  "pt": "Produtos"
+ },
+ "Catálogo y precios por cliente": {
+  "en": "Catalog and pricing by customer",
+  "pt": "Catálogo e preços por cliente"
+ },
+ "Créditos": {
+  "en": "Credit",
+  "pt": "Crédito"
+ },
+ "Saldos y cobros pendientes": {
+  "en": "Balances and pending collections",
+  "pt": "Saldos e cobranças pendentes"
+ },
+ "Gastos": {
+  "en": "Expenses",
+  "pt": "Despesas"
+ },
+ "Rutas y otros gastos": {
+  "en": "Routes and other expenses",
+  "pt": "Rotas e outras despesas"
+ },
+ "Proyecciones": {
+  "en": "Projections",
+  "pt": "Projeções"
+ },
+ "Estimaciones de tu negocio": {
+  "en": "Estimates for your business",
+  "pt": "Estimativas do seu negócio"
+ },
+ "Donaciones": {
+  "en": "Donations",
+  "pt": "Doações"
+ },
+ "Unidades donadas y su costo": {
+  "en": "Donated units and their cost",
+  "pt": "Unidades doadas e seu custo"
+ },
+ "Mira AquaControl funcionando.": {
+  "en": "See AquaControl at work.",
+  "pt": "Veja o AquaControl funcionando."
+ },
+ "Te mostramos el sistema y vemos juntos cómo quedaría en tu purificadora.": {
+  "en": "We show you the system and work out together how it would fit your plant.",
+  "pt": "Mostramos o sistema e vemos juntos como ficaria na sua purificadora."
+ },
+ "Funciones destacadas": {
+  "en": "Key features",
+  "pt": "Funções em destaque"
+ },
+ "Hola, quiero ver una demostración de AquaControl para mi purificadora.": {
+  "en": "Hi, I would like to see a demo of AquaControl for my water purification plant.",
+  "pt": "Olá, gostaria de ver uma demonstração do AquaControl para a minha purificadora."
  }
 }

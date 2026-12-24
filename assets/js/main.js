@@ -12,6 +12,11 @@
   };
   var current = (document.documentElement.lang || 'es').slice(0, 2);
   if (!LANGS[current]) current = 'es';
+  // Cada página declara sus versiones con hreflang; el selector lleva a la misma página en otro idioma.
+  document.querySelectorAll('link[rel="alternate"][hreflang]').forEach(function (l) {
+    var k = l.getAttribute('hreflang');
+    if (LANGS[k]) LANGS[k].path = new URL(l.href).pathname;
+  });
   var T = LANGS[current];
 
   function readLang() { try { return localStorage.getItem('nadrika-lang'); } catch (e) { return null; } }
