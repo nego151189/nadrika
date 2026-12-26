@@ -1,3 +1,4 @@
 tools/nadrika-audit/target/
 .DS_Store
 *.zip
+__pycache__/

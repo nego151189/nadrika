@@ -466,3 +466,20 @@ p { text-wrap: pretty; }
   .show:nth-child(even) .show-img { order: 0; }
   .show-img { height: 400px; }
 }
+
+/* Guías: portada de una sola columna */
+.guide h1 { max-width: 20ch !important; }
+.guide .lead { margin-bottom: 1.25rem; }
+.guide .hero-actions { margin: 2rem 0; }
+.section-head .lead + .lead { margin-top: 1rem; }
+.plans tbody th { width: 16%; }
+.plans td.us { white-space: nowrap; }
+@media (max-width: 720px) {
+  .plans { min-width: 0; }
+  .plans thead { display: none; }
+  .plans tr, .plans tbody th, .plans td { display: block; width: auto; }
+  .plans tbody th, .plans td { border: 0; padding: 0.3rem 1.2rem; }
+  .plans tbody th { padding-top: 1.2rem; font-size: 1.05rem; }
+  .plans tr { padding-bottom: 1.2rem; border-bottom: 1px solid var(--line); }
+  .plans tr:last-child { border-bottom: 0; }
+}

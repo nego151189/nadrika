@@ -127,7 +127,7 @@
       "@type": "FAQPage",
       "mainEntity": [
         { "@type": "Question", "name": "¿Qué es un sistema a medida y cuándo lo necesita mi empresa?", "acceptedAnswer": { "@type": "Answer", "text": "Un sistema a medida es software diseñado para los procesos exactos de tu empresa. Conviene cuando las hojas de Excel, los cuadernos o un software genérico ya no alcanzan para controlar ventas, inventario, créditos o rutas, y el crecimiento exige datos confiables en tiempo real." } },
-        { "@type": "Question", "name": "¿Nadrika cobra mensualidades?", "acceptedAnswer": { "@type": "Answer", "text": "Nadrika prioriza el pago único en lugar de suscripciones, con proyectos desde Q1,200, IVA incluido, según el alcance. Incluye 60 días de soporte desde la puesta en producción. La infraestructura en la nube y el soporte adicional se detallan por separado en cada propuesta." } },
+        { "@type": "Question", "name": "¿Nadrika cobra mensualidades?", "acceptedAnswer": { "@type": "Answer", "text": "El desarrollo se paga una sola vez, desde Q1,200 con IVA incluido, e incluye 60 días de soporte para corregir errores. La nube, los respaldos y el soporte continuo cuestan Q375 al mes. En el plan Plataforma, esa parte se define en la propuesta." } },
         {"@type": "Question", "name": "¿Pueden integrar factura electrónica (FEL)?", "acceptedAnswer": {"@type": "Answer", "text": "Sí. Nadrika no emite facturas FEL directamente, pero puede integrar tu sistema con un certificador autorizado por la SAT. La integración se cotiza aparte, según el certificador que uses."}},
         { "@type": "Question", "name": "¿Los sistemas funcionan en el celular?", "acceptedAnswer": { "@type": "Answer", "text": "Sí. Todas las plataformas de Nadrika son Progressive Web Apps: se instalan en Android, iPhone y computadora desde el navegador, sin pasar por tiendas de aplicaciones." } },
         { "@type": "Question", "name": "¿Qué tan seguros están los datos de mi empresa?", "acceptedAnswer": { "@type": "Answer", "text": "Cada empresa opera en un espacio aislado. El acceso se controla por roles (administrador, operador, vendedor) con reglas de seguridad a nivel de documento en Firebase, y toda la comunicación viaja cifrada por HTTPS." } },
@@ -139,7 +139,7 @@
 }
 </script>
 
-<link rel="stylesheet" href="/assets/css/site.css?v=20261223c">
+<link rel="stylesheet" href="/assets/css/site.css?v=20261226a">
 </head>
 <body>
 
@@ -192,7 +192,7 @@
         </div>
         <dl class="proof rise rise-5">
           <div><dt>4 plataformas</dt><dd>en producción con clientes reales</dd></div>
-          <div><dt>Desde Q1,200</dt><dd>pago único, sin suscripciones</dd></div>
+          <div><dt>Desde Q1,200</dt><dd>pago único por el desarrollo</dd></div>
           <div><dt>Instalable</dt><dd>en Android, iPhone y computadora</dd></div>
         </dl>
       </div>
@@ -279,7 +279,7 @@
       </form>
 
       <dl class="answers">
-        <div><dt>¿Cuánto cuesta?</dt><dd>Desde Q1,200 en un pago único, con IVA incluido. La nube y el soporte adicional se detallan aparte en tu propuesta.</dd></div>
+        <div><dt>¿Cuánto cuesta?</dt><dd>Desde Q1,200 en un pago único, con IVA incluido. La nube, los respaldos y el soporte continuo cuestan Q375 al mes.</dd></div>
         <div><dt>¿Cómo sé que avanza?</dt><dd>Construimos por fases con entregas que puedes probar, no solo informes.</dd></div>
         <div><dt>¿Quién me responde?</dt><dd>Un solo responsable, desde la primera reunión hasta la puesta en marcha.</dd></div>
         <div><dt>¿Qué pasa con mis datos?</dt><dd>La migración al sistema nuevo está incluida desde el plan Proceso. Cada persona ve solo lo que su rol permite.</dd></div>
@@ -301,7 +301,7 @@
         <div class="principle"><h3>Arquitectura antes que interfaz</h3><p>Primero definimos la estructura de datos y los permisos. Después diseñamos la experiencia sobre una base que no se rompe.</p></div>
         <div class="principle"><h3>Escalabilidad desde el día uno</h3><p>Cada componente está pensado para crecer en usuarios, sucursales y volumen sin reescribir el sistema.</p></div>
         <div class="principle"><h3>Multiempresa nativo</h3><p>Una sola instancia atiende a varias empresas, cada una en su propio espacio aislado y seguro.</p></div>
-        <div class="principle"><h3>Infraestructura serverless</h3><p>Sin servidores que mantener. El sistema escala solo y el costo de nube sigue al uso real.</p></div>
+        <div class="principle"><h3>Infraestructura serverless</h3><p>Sin servidores que mantener. El sistema crece con tu operación sin que tengas que comprar equipo.</p></div>
         <div class="principle"><h3>Diseño modular</h3><p>Activamos solo los módulos que tu operación necesita y agregamos nuevos sin tocar el núcleo.</p></div>
         <div class="principle"><h3>Pensado para el celular</h3><p>Tu equipo trabaja desde el teléfono en ruta, en piso de venta o en la oficina, con la misma información.</p></div>
       </div>
@@ -314,7 +314,7 @@
       <div class="section-head">
         <span class="eyebrow">Plataformas</span>
         <h2 class="h2" id="plat-title">Plataformas desarrolladas y en producción.</h2>
-        <p class="lead">Cuatro soluciones verticales funcionando hoy con empresas reales. Las capturas son de los sistemas en uso.</p>
+        <p class="lead">Cuatro soluciones verticales funcionando hoy con empresas reales. Por privacidad de los clientes, hay capturas con datos de ejemplo.</p>
       </div>
 
       <div class="platforms">
@@ -400,7 +400,8 @@
               <li>Planillas, puestos y pagos</li>
               <li>Entregas con ubicación</li>
             </ul>
-            <a class="link-arrow" href="https://wa.me/50241741369?text=Hola%2C%20quiero%20acceso%20a%20las%20pruebas%20de%20Distribuidora%20SaaS" target="_blank" rel="noopener" data-track="acceso_distribuidora">Solicitar acceso a la demo <svg width="16" height="16" aria-hidden="true"><use href="#i-right"/></svg></a>
+            <div class="link-row"><a class="link-arrow" href="/sistema-para-distribuidoras/">Conocer el sistema para distribuidoras <svg width="16" height="16" aria-hidden="true"><use href="#i-right"/></svg></a>
+            <a class="link-arrow" href="https://wa.me/50241741369?text=Hola%2C%20quiero%20acceso%20a%20las%20pruebas%20de%20Distribuidora%20SaaS" target="_blank" rel="noopener" data-track="acceso_distribuidora">Solicitar acceso a la demo <svg width="16" height="16" aria-hidden="true"><use href="#i-right"/></svg></a></div>
           </div>
           <div class="platform-media">
             <div class="carousel" data-carousel aria-roledescription="carrusel" aria-label="Capturas de Distribuidora SaaS">
@@ -520,7 +521,8 @@
         </article>
       </div>
       <p class="price-all"><strong>Todos incluyen</strong> instalación en celular y computadora, y 60 días de soporte desde la puesta en producción. Si lo solicitas, el código queda a nombre de tu empresa.</p>
-      <p class="price-note">Precios iniciales en quetzales, con IVA incluido. El precio final se define por escrito según el alcance, antes de empezar. La nube, la integración con factura electrónica (FEL) y el soporte adicional se detallan aparte.</p>
+      <p class="price-note">Precios iniciales en quetzales, con IVA incluido. El precio final se define por escrito según el alcance, antes de empezar. La nube, los respaldos y el soporte continuo cuestan Q375 al mes; en Plataforma se definen en la propuesta. La integración con factura electrónica (FEL) se cotiza aparte.</p>
+      <p class="price-note"><a class="link-arrow" href="/cuanto-cuesta-un-sistema-a-medida-en-guatemala/">Qué hace subir o bajar el precio <svg width="16" height="16" aria-hidden="true"><use href="#i-right"/></svg></a></p>
     </div>
   </section>
 
@@ -541,7 +543,7 @@
             <tr><th scope="row">Qué entrega</th><td class="us">Plataforma operativa con arquitectura propia</td><td>Sitio web o app de presentación</td><td>Código para una necesidad puntual</td><td>Software estándar que se configura</td></tr>
             <tr><th scope="row">Arquitectura multiempresa y por roles</th><td class="us">Desde el primer día</td><td>Poco común</td><td>Depende de la persona</td><td>Sí, con implementación extensa</td></tr>
             <tr><th scope="row">Adaptado a procesos locales</th><td class="us">Quetzales, crédito, rutas y planillas</td><td>Parcial</td><td>Parcial</td><td>Requiere consultoría adicional</td></tr>
-            <tr><th scope="row">Modelo de cobro</th><td class="us">Pago único, sin suscripción obligatoria</td><td>Por proyecto</td><td>Por hora o proyecto</td><td>Licencias recurrentes</td></tr>
+            <tr><th scope="row">Modelo de cobro</th><td class="us">Pago único por el desarrollo, más Q375 al mes de nube y soporte</td><td>Por proyecto</td><td>Por hora o proyecto</td><td>Licencias recurrentes</td></tr>
             <tr><th scope="row">Uso desde el celular</th><td class="us">PWA instalable en todas las plataformas</td><td>Variable</td><td>Variable</td><td>Módulos móviles aparte</td></tr>
           </tbody>
         </table>
@@ -599,7 +601,7 @@
         </details>
         <details>
           <summary>¿Nadrika cobra mensualidades?</summary>
-          <p>Nadrika prioriza el pago único en lugar de suscripciones, con proyectos desde Q1,200, IVA incluido, según el alcance. Incluye 60 días de soporte desde la puesta en producción. La infraestructura en la nube y el soporte adicional se detallan por separado en cada propuesta.</p>
+          <p>El desarrollo se paga una sola vez, desde Q1,200 con IVA incluido, e incluye 60 días de soporte para corregir errores. La nube, los respaldos y el soporte continuo cuestan Q375 al mes. En el plan Plataforma, esa parte se define en la propuesta.</p>
         </details>
         <details>
           <summary>¿Pueden integrar factura electrónica (FEL)?</summary>
@@ -656,6 +658,8 @@
           <li><a href="#plataformas">Plataformas</a></li>
           <li><a href="#precios">Precios</a></li>
           <li><a href="/sistema-para-purificadoras-de-agua/">Sistema para purificadoras</a></li>
+          <li><a href="/sistema-para-distribuidoras/">Sistema para distribuidoras</a></li>
+          <li><a href="/cuanto-cuesta-un-sistema-a-medida-en-guatemala/">Cuánto cuesta un sistema</a></li>
           <li><a href="#arquitectura">Arquitectura</a></li>
           <li><a href="#preguntas">Preguntas frecuentes</a></li>
         </ul>
@@ -681,6 +685,6 @@
   </div>
 </footer>
 
-<script src="/assets/js/main.js?v=20261223c" defer></script>
+<script src="/assets/js/main.js?v=20261226a" defer></script>
 </body>
 </html>

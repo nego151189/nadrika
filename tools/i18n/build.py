@@ -20,6 +20,16 @@ PAGES = [
         "en": "/en/water-purification-plant-software/",
         "pt": "/pt/sistema-para-purificadoras-de-agua/",
     },
+    {
+        "es": "/sistema-para-distribuidoras/",
+        "en": "/en/distribution-management-software/",
+        "pt": "/pt/sistema-para-distribuidoras/",
+    },
+    {
+        "es": "/cuanto-cuesta-un-sistema-a-medida-en-guatemala/",
+        "en": "/en/custom-software-cost-guatemala/",
+        "pt": "/pt/quanto-custa-um-sistema-sob-medida-na-guatemala/",
+    },
 ]
 SHARED = [
     r'<svg width="0" height="0".*?</svg>\n\n',
@@ -28,7 +38,7 @@ SHARED = [
 ]
 LETTER = re.compile(r"[A-Za-zÀ-ÿ]")
 META = {"description", "og:title", "og:description", "og:image:alt", "twitter:title", "twitter:description"}
-LD_KEYS = {"name", "slogan", "description", "text", "knowsAbout"}
+LD_KEYS = {"name", "headline", "slogan", "description", "text", "knowsAbout"}
 
 
 def file_of(path):

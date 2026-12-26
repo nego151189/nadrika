@@ -1,1575 +1,2183 @@
 {
- "Desarrollo de Software a Medida en Guatemala | Nadrika": {
-  "en": "Custom Software & SaaS Development Company | Nadrika",
-  "pt": "Desenvolvimento de Software Sob Medida e SaaS | Nadrika"
- },
- "Nadrika diseña y desarrolla sistemas a medida y plataformas SaaS para empresas en Guatemala y LATAM: ventas, inventario, logística y fintech.": {
-  "en": "Nadrika designs and builds custom software and SaaS platforms for growing companies worldwide: sales, inventory, logistics and fintech.",
-  "pt": "A Nadrika projeta e desenvolve sistemas sob medida e plataformas SaaS para empresas de qualquer país: vendas, estoque, logística e fintech."
- },
- "Nadrika | Software a medida y plataformas SaaS en Guatemala": {
-  "en": "Nadrika | Custom software and SaaS platforms",
-  "pt": "Nadrika | Software sob medida e plataformas SaaS"
- },
- "Arquitectura que escala. Tecnología que trasciende. Sistemas a medida para empresas que piensan en grande.": {
-  "en": "Architecture that scales. Technology that endures. Custom systems for companies that think big.",
-  "pt": "Arquitetura que escala. Tecnologia que transcende. Sistemas sob medida para empresas que pensam grande."
- },
- "Nadrika, arquitectura SaaS para empresas en LATAM": {
-  "en": "Nadrika, SaaS architecture for growing companies",
-  "pt": "Nadrika, arquitetura SaaS para empresas em crescimento"
- },
- "Sistemas a medida para empresas que piensan en grande: ventas, inventario, logística y fintech.": {
-  "en": "Custom systems for companies that think big: sales, inventory, logistics and fintech.",
-  "pt": "Sistemas sob medida para empresas que pensam grande: vendas, estoque, logística e fintech."
- },
- "Nadrika": null,
- "Arquitectura que escala. Tecnología que trasciende.": {
-  "en": "Architecture that scales. Technology that endures.",
-  "pt": "Arquitetura que escala. Tecnologia que transcende."
- },
- "Boutique tecnológica en Guatemala especializada en arquitectura y desarrollo de software a medida y plataformas SaaS multiempresa para empresas en LATAM.": {
-  "en": "Boutique technology firm based in Guatemala, specialized in the architecture and development of custom software and multi-tenant SaaS platforms for companies worldwide.",
-  "pt": "Boutique de tecnologia na Guatemala especializada em arquitetura e desenvolvimento de software sob medida e plataformas SaaS multiempresa para empresas de qualquer país."
- },
- "Guatemala": null,
- "Todo el mundo": {
-  "en": "Worldwide",
-  "pt": "Todo o mundo"
- },
- "Desarrollo de software a medida": {
-  "en": "Custom software development",
-  "pt": "Desenvolvimento de software sob medida"
- },
- "Plataformas SaaS": {
-  "en": "SaaS platforms",
-  "pt": "Plataformas SaaS"
- },
- "Arquitectura multi-tenant": {
-  "en": "Multi-tenant architecture",
-  "pt": "Arquitetura multi-tenant"
- },
- "Progressive Web Apps": null,
- "Firebase": null,
- "React": null,
- "Fintech": null,
- "Sistemas de inventario y logística": {
-  "en": "Inventory and logistics systems",
-  "pt": "Sistemas de estoque e logística"
- },
- "Servicios de desarrollo": {
-  "en": "Development services",
-  "pt": "Serviços de desenvolvimento"
- },
- "Plataformas SaaS multiempresa": {
-  "en": "Multi-tenant SaaS platforms",
-  "pt": "Plataformas SaaS multiempresa"
- },
- "Dashboards y reportes empresariales": {
-  "en": "Business dashboards and reports",
-  "pt": "Dashboards e relatórios empresariais"
- },
- "MVP Fintech": {
-  "en": "Fintech MVP",
-  "pt": "MVP Fintech"
- },
- "Sistemas logísticos y de distribución": {
-  "en": "Logistics and distribution systems",
-  "pt": "Sistemas de logística e distribuição"
- },
- "Plataformas desarrolladas por Nadrika": {
-  "en": "Platforms built by Nadrika",
-  "pt": "Plataformas desenvolvidas pela Nadrika"
- },
- "AquaControl": null,
- "Sistema de gestión para purificadoras de agua: rutas, ventas al contado y crédito, producción, inventario y gastos.": {
-  "en": "Management system for water purification companies: routes, cash and credit sales, production, inventory and expenses.",
-  "pt": "Sistema de gestão para purificadoras de água: rotas, vendas à vista e a prazo, produção, estoque e despesas."
- },
- "Nadrika Salones": {
-  "en": "Nadrika Salons",
-  "pt": "Nadrika Salões"
- },
- "Sistema para salones de belleza: agenda de citas, comandas, inventario, gastos y comisiones por estilista.": {
-  "en": "System for beauty salons: appointments, service tickets, inventory, expenses and commissions per stylist.",
-  "pt": "Sistema para salões de beleza: agenda, comandas, estoque, despesas e comissões por profissional."
- },
- "Distribuidora SaaS": {
-  "en": "Distribution SaaS",
-  "pt": "Distribuidora SaaS"
- },
- "Software para distribuidoras y mayoristas: ventas, inventario, créditos, entregas, planillas y reportes.": {
-  "en": "Software for distributors and wholesalers: sales, inventory, credit, deliveries, payroll and reports.",
-  "pt": "Software para distribuidoras e atacadistas: vendas, estoque, crédito, entregas, folha de pagamento e relatórios."
- },
- "WalletApp": null,
- "Billetera digital en Quetzales con envíos P2P, verificación por PIN y panel de cumplimiento.": {
-  "en": "Digital wallet in Guatemalan quetzales with P2P transfers, PIN verification and a compliance dashboard.",
-  "pt": "Carteira digital em quetzais com transferências P2P, verificação por PIN e painel de conformidade."
- },
- "¿Qué es un sistema a medida y cuándo lo necesita mi empresa?": {
-  "en": "What is custom software and when does my company need it?",
-  "pt": "O que é um sistema sob medida e quando minha empresa precisa dele?"
- },
- "Un sistema a medida es software diseñado para los procesos exactos de tu empresa. Conviene cuando las hojas de Excel, los cuadernos o un software genérico ya no alcanzan para controlar ventas, inventario, créditos o rutas, y el crecimiento exige datos confiables en tiempo real.": {
-  "en": "Custom software is built around the exact processes of your company. It makes sense when spreadsheets, notebooks or off-the-shelf software can no longer keep track of sales, inventory, credit or routes, and growth demands reliable real-time data.",
-  "pt": "Um sistema sob medida é um software criado para os processos exatos da sua empresa. Vale a pena quando planilhas, cadernos ou um software genérico já não bastam para controlar vendas, estoque, crédito ou rotas, e o crescimento exige dados confiáveis em tempo real."
- },
- "¿Nadrika cobra mensualidades?": {
-  "en": "Does Nadrika charge monthly fees?",
-  "pt": "A Nadrika cobra mensalidades?"
- },
- "Nadrika prioriza el pago único en lugar de suscripciones, con proyectos desde Q1,200, IVA incluido, según el alcance. Incluye 60 días de soporte desde la puesta en producción. La infraestructura en la nube y el soporte adicional se detallan por separado en cada propuesta.": {
-  "en": "Nadrika favors one-time payment over subscriptions, with projects from GTQ 1,200, VAT included, depending on scope. It includes 60 days of support from go-live. Cloud infrastructure and additional support are itemized separately in each proposal.",
-  "pt": "A Nadrika prioriza o pagamento único em vez de assinaturas, com projetos a partir de GTQ 1.200, com IVA incluído, conforme o escopo. Inclui 60 dias de suporte a partir da entrada em produção. A infraestrutura em nuvem e o suporte adicional são detalhados separadamente em cada proposta."
- },
- "¿Pueden integrar factura electrónica (FEL)?": {
-  "en": "Can you integrate electronic invoicing (FEL)?",
-  "pt": "Vocês podem integrar a fatura eletrônica (FEL)?"
- },
- "Sí. Nadrika no emite facturas FEL directamente, pero puede integrar tu sistema con un certificador autorizado por la SAT. La integración se cotiza aparte, según el certificador que uses.": {
-  "en": "Yes. Nadrika does not issue FEL invoices (Guatemala's electronic invoicing) directly, but it can integrate your system with a certifier authorized by the tax authority (SAT). The integration is quoted separately, depending on the certifier you use.",
-  "pt": "Sim. A Nadrika não emite faturas FEL (a fatura eletrônica da Guatemala) diretamente, mas pode integrar seu sistema a um certificador autorizado pela autoridade fiscal (SAT). A integração é orçada à parte, conforme o certificador que você usa."
- },
- "¿Los sistemas funcionan en el celular?": {
-  "en": "Do the systems work on mobile phones?",
-  "pt": "Os sistemas funcionam no celular?"
- },
- "Sí. Todas las plataformas de Nadrika son Progressive Web Apps: se instalan en Android, iPhone y computadora desde el navegador, sin pasar por tiendas de aplicaciones.": {
-  "en": "Yes. All Nadrika platforms are Progressive Web Apps: they install on Android, iPhone and desktop straight from the browser, with no app stores involved.",
-  "pt": "Sim. Todas as plataformas da Nadrika são Progressive Web Apps: são instaladas no Android, iPhone e computador pelo navegador, sem passar por lojas de aplicativos."
- },
- "¿Qué tan seguros están los datos de mi empresa?": {
-  "en": "How secure is my company's data?",
-  "pt": "Os dados da minha empresa estão seguros?"
- },
- "Cada empresa opera en un espacio aislado. El acceso se controla por roles (administrador, operador, vendedor) con reglas de seguridad a nivel de documento en Firebase, y toda la comunicación viaja cifrada por HTTPS.": {
-  "en": "Each company operates in an isolated space. Access is controlled by role (administrator, operator, salesperson) with document-level security rules in Firebase, and all communication is encrypted over HTTPS.",
-  "pt": "Cada empresa opera em um espaço isolado. O acesso é controlado por função (administrador, operador, vendedor) com regras de segurança em nível de documento no Firebase, e toda a comunicação é criptografada por HTTPS."
- },
- "¿Trabajan con empresas fuera de Guatemala?": {
-  "en": "Do you work with companies outside Guatemala?",
-  "pt": "Vocês trabalham com empresas fora da Guatemala?"
- },
- "Sí. Nadrika tiene su base en Guatemala y puede atender de forma remota a empresas de cualquier país.": {
-  "en": "Yes. Nadrika is based in Guatemala and can work remotely with companies in any country.",
-  "pt": "Sim. A Nadrika tem sede na Guatemala e pode atender remotamente empresas de qualquer país."
- },
- "¿Cómo empiezo un proyecto con Nadrika?": {
-  "en": "How do I start a project with Nadrika?",
-  "pt": "Como começo um projeto com a Nadrika?"
- },
- "Agenda una consultoría estratégica por WhatsApp al +502 4174-1369 o escribe a projects@nadrika.com. En la consultoría revisamos tus procesos, definimos el alcance y entregamos una propuesta por fases.": {
-  "en": "Book a strategy consultation on WhatsApp at +502 4174-1369 or write to projects@nadrika.com. In the consultation we review your processes, define the scope and deliver a phased proposal.",
-  "pt": "Agende uma consultoria estratégica pelo WhatsApp +502 4174-1369 ou escreva para projects@nadrika.com. Na consultoria analisamos seus processos, definimos o escopo e entregamos uma proposta por fases."
- },
- "Saltar al contenido": {
-  "en": "Skip to content",
-  "pt": "Ir para o conteúdo"
- },
- "Soluciones": {
-  "en": "Solutions",
-  "pt": "Soluções"
- },
- "Plataformas": {
-  "en": "Platforms",
-  "pt": "Plataformas"
- },
- "Precios": {
-  "en": "Pricing",
-  "pt": "Preços"
- },
- "Por qué Nadrika": {
-  "en": "Why Nadrika",
-  "pt": "Por que a Nadrika"
- },
- "Proceso": {
-  "en": "Process",
-  "pt": "Processo"
- },
- "Preguntas": {
-  "en": "FAQ",
-  "pt": "Perguntas"
- },
- "ES": null,
- "EN": null,
- "PT": null,
- "Agendar": {
-  "en": "Book",
-  "pt": "Agendar"
- },
- "consultoría": {
-  "en": "a consultation",
-  "pt": "consultoria"
- },
- "Principal": {
-  "en": "Main",
-  "pt": "Principal"
- },
- "Nadrika, inicio": {
-  "en": "Nadrika, home",
-  "pt": "Nadrika, início"
- },
- "Idioma": {
-  "en": "Language",
-  "pt": "Idioma"
- },
- "Abrir menú": {
-  "en": "Open menu",
-  "pt": "Abrir menu"
- },
- "Hola, me interesa agendar una consultoría con Nadrika": {
-  "en": "Hi, I would like to book a consultation with Nadrika",
-  "pt": "Olá, gostaria de agendar uma consultoria com a Nadrika"
- },
- "Software a medida · Guatemala y el mundo": {
-  "en": "Custom software · Guatemala and worldwide",
-  "pt": "Software sob medida · Guatemala e o mundo"
- },
- "Software a medida para empresas que piensan": {
-  "en": "Custom software for companies that think",
-  "pt": "Software sob medida para empresas que pensam"
- },
- "en grande.": {
-  "en": "big.",
-  "pt": "grande."
- },
- "Entendemos cómo trabaja tu empresa y construimos el sistema que ordena tus ventas, tu inventario y tu operación.": {
-  "en": "We learn how your company works and build the system that organizes your sales, inventory and operations.",
-  "pt": "Entendemos como sua empresa trabalha e construímos o sistema que organiza suas vendas, seu estoque e sua operação."
- },
- "Armar mi proyecto": {
-  "en": "Plan my project",
-  "pt": "Montar meu projeto"
- },
- "Hablar por WhatsApp": {
-  "en": "Chat on WhatsApp",
-  "pt": "Falar pelo WhatsApp"
- },
- "4 plataformas": {
-  "en": "4 platforms",
-  "pt": "4 plataformas"
- },
- "en producción con clientes reales": {
-  "en": "in production with real clients",
-  "pt": "em produção com clientes reais"
- },
- "Desde Q1,200": {
-  "en": "From GTQ 1,200",
-  "pt": "A partir de GTQ 1.200"
- },
- "pago único, sin suscripciones": {
-  "en": "one-time payment, no subscriptions",
-  "pt": "pagamento único, sem assinaturas"
- },
- "Instalable": {
-  "en": "Installable",
-  "pt": "Instalável"
- },
- "en Android, iPhone y computadora": {
-  "en": "on Android, iPhone and desktop",
-  "pt": "no Android, iPhone e computador"
- },
- "AquaControl: dashboard ejecutivo con ventas, producción e inventario del día": {
-  "en": "AquaControl: executive dashboard with the day's sales, production and inventory",
-  "pt": "AquaControl: dashboard executivo com vendas, produção e estoque do dia"
- },
- "Distribuidora: dashboard con ventas, créditos y gráfica de tendencia": {
-  "en": "Distribution: dashboard with sales, credit and trend chart",
-  "pt": "Distribuidora: dashboard com vendas, crédito e gráfico de tendência"
- },
- "Hola, me interesa una consultoría estratégica con Nadrika": {
-  "en": "Hi, I am interested in a strategy consultation with Nadrika",
-  "pt": "Olá, tenho interesse em uma consultoria estratégica com a Nadrika"
- },
- "Cuéntanos qué necesitas ordenar.": {
-  "en": "Tell us what you need to fix.",
-  "pt": "Conte o que você precisa organizar."
- },
- "Tres preguntas, menos de un minuto. Verás qué incluiría tu sistema y podrás enviárnoslo por WhatsApp.": {
-  "en": "Three questions, under a minute. You will see what your system would include and can send it to us on WhatsApp.",
-  "pt": "Três perguntas, menos de um minuto. Você verá o que seu sistema incluiria e poderá nos enviar pelo WhatsApp."
- },
- "¿Qué quieres mejorar?": {
-  "en": "What do you want to improve?",
-  "pt": "O que você quer melhorar?"
- },
- "Elige todas las que apliquen.": {
-  "en": "Choose all that apply.",
-  "pt": "Escolha todas as que se aplicam."
- },
- "Ventas e inventario": {
-  "en": "Sales and inventory",
-  "pt": "Vendas e estoque"
- },
- "Vender, cobrar y saber qué hay en existencia": {
-  "en": "Sell, collect and know what is in stock",
-  "pt": "Vender, cobrar e saber o que há em estoque"
- },
- "Rutas y entregas": {
-  "en": "Routes and deliveries",
-  "pt": "Rotas e entregas"
- },
- "Repartir, producir y dar seguimiento": {
-  "en": "Deliver, produce and follow up",
-  "pt": "Entregar, produzir e acompanhar"
- },
- "Citas y servicios": {
-  "en": "Appointments and services",
-  "pt": "Agenda e serviços"
- },
- "Agendar, atender y pagar comisiones": {
-  "en": "Schedule, serve and pay commissions",
-  "pt": "Agendar, atender e pagar comissões"
- },
- "Pagos y crédito": {
-  "en": "Payments and credit",
-  "pt": "Pagamentos e crédito"
- },
- "Mover dinero con control y límites": {
-  "en": "Move money with controls and limits",
-  "pt": "Movimentar dinheiro com controle e limites"
- },
- "Reportes para dirección": {
-  "en": "Management reports",
-  "pt": "Relatórios para a gestão"
- },
- "Ver el negocio completo en una pantalla": {
-  "en": "See the whole business on one screen",
-  "pt": "Ver o negócio inteiro em uma tela"
- },
- "WhatsApp con IA": {
-  "en": "WhatsApp with AI",
-  "pt": "WhatsApp com IA"
- },
- "Responder y vender sin estar pegado al teléfono": {
-  "en": "Reply and sell without being glued to the phone",
-  "pt": "Responder e vender sem ficar preso ao telefone"
- },
- "¿Cómo lo manejan hoy?": {
-  "en": "How do you handle it today?",
-  "pt": "Como vocês fazem hoje?"
- },
- "Excel o cuadernos": {
-  "en": "Spreadsheets or notebooks",
-  "pt": "Planilhas ou cadernos"
- },
- "Un sistema que se quedó corto": {
-  "en": "A system we have outgrown",
-  "pt": "Um sistema que ficou limitado"
- },
- "Varios sistemas separados": {
-  "en": "Several separate systems",
-  "pt": "Vários sistemas separados"
- },
- "Empezamos de cero": {
-  "en": "We are starting from scratch",
-  "pt": "Começamos do zero"
- },
- "¿Para cuándo lo necesitas?": {
-  "en": "When do you need it?",
-  "pt": "Para quando você precisa?"
- },
- "Lo antes posible": {
-  "en": "As soon as possible",
-  "pt": "O quanto antes"
- },
- "En 1 a 3 meses": {
-  "en": "In 1 to 3 months",
-  "pt": "Em 1 a 3 meses"
- },
- "Más adelante": {
-  "en": "Later on",
-  "pt": "Mais adiante"
- },
- "Solo estoy explorando": {
-  "en": "Just exploring",
-  "pt": "Só estou pesquisando"
- },
- "Tu sistema incluiría": {
-  "en": "Your system would include",
-  "pt": "Seu sistema incluiria"
- },
- "Ventas al contado y crédito, cuentas por cobrar, precios por tipo de cliente, existencias por presentación y alertas de stock.": {
-  "en": "Cash and credit sales, accounts receivable, pricing by customer type, stock by package size and low-stock alerts.",
-  "pt": "Vendas à vista e a prazo, contas a receber, preços por tipo de cliente, estoque por apresentação e alertas de reposição."
- },
- "Rutas de reparto, entregas con seguimiento, producción y control de materia prima para distribuidoras, mayoristas y plantas.": {
-  "en": "Delivery routes, tracked deliveries, production and raw material control for distributors, wholesalers and plants.",
-  "pt": "Rotas de entrega, entregas com acompanhamento, produção e controle de matéria-prima para distribuidoras, atacadistas e fábricas."
- },
- "Citas por bloque, atención sin cita, comandas con propinas y liquidación de comisiones para negocios de servicios.": {
-  "en": "Time-slot appointments, walk-ins, service tickets with tips and commission payouts for service businesses.",
-  "pt": "Agendamento por horário, atendimento sem hora marcada, comandas com gorjetas e cálculo de comissões para negócios de serviços."
- },
- "Billetera digital con envíos entre usuarios, límites configurables, verificación por PIN y panel de cumplimiento.": {
-  "en": "Digital wallet with transfers between users, configurable limits, PIN verification and a compliance dashboard.",
-  "pt": "Carteira digital com transferências entre usuários, limites configuráveis, verificação por PIN e painel de conformidade."
- },
- "Indicadores en tiempo real para gerencia, reportes exportables a Excel y PDF, planillas y control de gastos mensual.": {
-  "en": "Real-time indicators for management, reports exportable to Excel and PDF, payroll and monthly expense control.",
-  "pt": "Indicadores em tempo real para a gestão, relatórios exportáveis para Excel e PDF, folha de pagamento e controle mensal de despesas."
- },
- "Atención y ventas automatizadas por WhatsApp, integradas con tu catálogo, tus clientes y tus pedidos.": {
-  "en": "Automated service and sales on WhatsApp, integrated with your catalog, customers and orders.",
-  "pt": "Atendimento e vendas automatizados pelo WhatsApp, integrados ao seu catálogo, clientes e pedidos."
- },
- "Elige al menos un área para ver tu propuesta inicial.": {
-  "en": "Choose at least one area to see your starting plan.",
-  "pt": "Escolha pelo menos uma área para ver sua proposta inicial."
- },
- "Desde el plan Proceso, pasamos tus datos al sistema para que no empieces de cero.": {
-  "en": "From the Process plan up, we move your data into the system so you don't start from scratch.",
-  "pt": "A partir do plano Processo, passamos seus dados para o sistema para você não começar do zero."
- },
- "Revisamos qué conservar y qué reemplazar antes de programar.": {
-  "en": "We review what to keep and what to replace before writing code.",
-  "pt": "Analisamos o que manter e o que substituir antes de programar."
- },
- "Definimos una sola fuente de datos para toda la empresa.": {
-  "en": "We define a single source of data for the whole company.",
-  "pt": "Definimos uma única fonte de dados para toda a empresa."
- },
- "Definimos contigo la primera versión, solo con lo esencial.": {
-  "en": "We define the first version with you, with only the essentials.",
-  "pt": "Definimos com você a primeira versão, só com o essencial."
- },
- "Ya funciona en": {
-  "en": "Already running in",
-  "pt": "Já funciona em"
- },
- "Salones de Belleza": {
-  "en": "Beauty Salons",
-  "pt": "Salões de Beleza"
- },
- "En desarrollo": {
-  "en": "In development",
-  "pt": "Em desenvolvimento"
- },
- "Nadrika AI Sales": null,
- "Enviar por WhatsApp": {
-  "en": "Send on WhatsApp",
-  "pt": "Enviar pelo WhatsApp"
- },
- "Desde Q1,200 · 60 días de soporte incluidos": {
-  "en": "From GTQ 1,200 · 60 days of support included",
-  "pt": "A partir de GTQ 1.200 · 60 dias de suporte incluídos"
- },
- "Se abre WhatsApp con tu resumen escrito. Tú decides si lo envías.": {
-  "en": "WhatsApp opens with your summary written. You decide whether to send it.",
-  "pt": "O WhatsApp abre com seu resumo escrito. Você decide se envia."
- },
- "Hola, quiero cotizar un sistema a medida con Nadrika.": {
-  "en": "Hi, I would like a quote for a custom system from Nadrika.",
-  "pt": "Olá, gostaria de um orçamento para um sistema sob medida com a Nadrika."
- },
- "Quiero mejorar:": {
-  "en": "I want to improve:",
-  "pt": "Quero melhorar:"
- },
- "Hoy lo manejamos con:": {
-  "en": "How we handle it today:",
-  "pt": "Como fazemos hoje:"
- },
- "Lo necesito:": {
-  "en": "When I need it:",
-  "pt": "Preciso para:"
- },
- "¿Cuánto cuesta?": {
-  "en": "How much does it cost?",
-  "pt": "Quanto custa?"
- },
- "Desde Q1,200 en un pago único, con IVA incluido. La nube y el soporte adicional se detallan aparte en tu propuesta.": {
-  "en": "From GTQ 1,200 (Guatemalan quetzales) as a one-time payment, VAT included. Cloud and additional support are itemized separately in your proposal.",
-  "pt": "A partir de GTQ 1.200 (quetzais guatemaltecos) em pagamento único, com IVA incluído. A nuvem e o suporte adicional são detalhados à parte na sua proposta."
- },
- "¿Cómo sé que avanza?": {
-  "en": "How do I know it is moving forward?",
-  "pt": "Como sei que está avançando?"
- },
- "Construimos por fases con entregas que puedes probar, no solo informes.": {
-  "en": "We build in phases with deliveries you can try, not just status reports.",
-  "pt": "Construímos por fases com entregas que você pode testar, não só relatórios."
- },
- "¿Quién me responde?": {
-  "en": "Who is accountable to me?",
-  "pt": "Com quem eu falo?"
- },
- "Un solo responsable, desde la primera reunión hasta la puesta en marcha.": {
-  "en": "One point of contact, from the first meeting to launch.",
-  "pt": "Um só responsável, da primeira reunião até a entrada em operação."
- },
- "¿Qué pasa con mis datos?": {
-  "en": "What happens to my data?",
-  "pt": "O que acontece com meus dados?"
- },
- "La migración al sistema nuevo está incluida desde el plan Proceso. Cada persona ve solo lo que su rol permite.": {
-  "en": "Migration to the new system is included from the Process plan up. Each person sees only what their role allows.",
-  "pt": "A migração para o novo sistema está incluída a partir do plano Processo. Cada pessoa vê apenas o que sua função permite."
- },
- "¿El código es mío?": {
-  "en": "Do I own the code?",
-  "pt": "O código é meu?"
- },
- "Si lo solicitas, el código queda a nombre de tu empresa, con su documentación.": {
-  "en": "On request, the code is transferred to your company, with its documentation.",
-  "pt": "Se você solicitar, o código fica em nome da sua empresa, com a documentação."
- },
- "¿Y después de la entrega?": {
-  "en": "What about after delivery?",
-  "pt": "E depois da entrega?"
- },
- "Incluye 60 días de soporte desde que el sistema entra en producción. Cubre la corrección de errores; las funciones nuevas se cotizan aparte.": {
-  "en": "It includes 60 days of support from the day the system goes live. It covers bug fixes; new features are quoted separately.",
-  "pt": "Inclui 60 dias de suporte a partir da entrada do sistema em produção. Cobre a correção de erros; novas funções são orçadas à parte."
- },
- "Filosofía": {
-  "en": "Philosophy",
-  "pt": "Filosofia"
- },
- "No desarrollamos aplicaciones.": {
-  "en": "We don't build apps.",
-  "pt": "Não desenvolvemos aplicativos."
- },
- "Diseñamos infraestructura.": {
-  "en": "We design infrastructure.",
-  "pt": "Projetamos infraestrutura."
- },
- "Una plataforma debe nacer con visión de escalabilidad, seguridad y monetización. Cada decisión técnica es una decisión de negocio.": {
-  "en": "A platform must be born with scalability, security and monetization in mind. Every technical decision is a business decision.",
-  "pt": "Uma plataforma deve nascer com visão de escalabilidade, segurança e monetização. Cada decisão técnica é uma decisão de negócio."
- },
- "Arquitectura antes que interfaz": {
-  "en": "Architecture before interface",
-  "pt": "Arquitetura antes da interface"
- },
- "Primero definimos la estructura de datos y los permisos. Después diseñamos la experiencia sobre una base que no se rompe.": {
-  "en": "First we define the data structure and permissions. Then we design the experience on a foundation that holds.",
-  "pt": "Primeiro definimos a estrutura de dados e as permissões. Depois projetamos a experiência sobre uma base sólida."
- },
- "Escalabilidad desde el día uno": {
-  "en": "Scalability from day one",
-  "pt": "Escalabilidade desde o primeiro dia"
- },
- "Cada componente está pensado para crecer en usuarios, sucursales y volumen sin reescribir el sistema.": {
-  "en": "Every component is designed to grow in users, branches and volume without rewriting the system.",
-  "pt": "Cada componente é pensado para crescer em usuários, filiais e volume sem reescrever o sistema."
- },
- "Multiempresa nativo": {
-  "en": "Natively multi-tenant",
-  "pt": "Multiempresa por natureza"
- },
- "Una sola instancia atiende a varias empresas, cada una en su propio espacio aislado y seguro.": {
-  "en": "A single instance serves several companies, each in its own isolated, secure space.",
-  "pt": "Uma única instância atende várias empresas, cada uma em seu próprio espaço isolado e seguro."
- },
- "Infraestructura serverless": {
-  "en": "Serverless infrastructure",
-  "pt": "Infraestrutura serverless"
- },
- "Sin servidores que mantener. El sistema escala solo y el costo de nube sigue al uso real.": {
-  "en": "No servers to maintain. The system scales on its own and cloud costs follow actual use.",
-  "pt": "Sem servidores para manter. O sistema escala sozinho e o custo de nuvem acompanha o uso real."
- },
- "Diseño modular": {
-  "en": "Modular design",
-  "pt": "Design modular"
- },
- "Activamos solo los módulos que tu operación necesita y agregamos nuevos sin tocar el núcleo.": {
-  "en": "We enable only the modules your operation needs and add new ones without touching the core.",
-  "pt": "Ativamos apenas os módulos de que sua operação precisa e adicionamos novos sem mexer no núcleo."
- },
- "Pensado para el celular": {
-  "en": "Designed for mobile",
-  "pt": "Pensado para o celular"
- },
- "Tu equipo trabaja desde el teléfono en ruta, en piso de venta o en la oficina, con la misma información.": {
-  "en": "Your team works from their phones on the road, on the sales floor or in the office, with the same information.",
-  "pt": "Sua equipe trabalha pelo celular na rua, na loja ou no escritório, com as mesmas informações."
- },
- "Plataformas desarrolladas y en producción.": {
-  "en": "Platforms built and in production.",
-  "pt": "Plataformas desenvolvidas e em produção."
- },
- "Cuatro soluciones verticales funcionando hoy con empresas reales. Las capturas son de los sistemas en uso.": {
-  "en": "Four vertical solutions running today with real companies. The screenshots come from the live systems, in Spanish.",
-  "pt": "Quatro soluções verticais funcionando hoje com empresas reais. As capturas são dos sistemas em uso, em espanhol."
- },
- "En producción": {
-  "en": "In production",
-  "pt": "Em produção"
- },
- "Multiempresa": {
-  "en": "Multi-tenant",
-  "pt": "Multiempresa"
- },
- "PWA": null,
- "Sistema de gestión para purificadoras de agua": {
-  "en": "Management system for water purification companies",
-  "pt": "Sistema de gestão para purificadoras de água"
- },
- "Reemplaza los cuadernos con una plataforma que controla rutas, ventas, créditos, producción, gastos y comisiones desde cualquier dispositivo.": {
-  "en": "Replaces notebooks with a platform that controls routes, sales, credit, production, expenses and commissions from any device.",
-  "pt": "Substitui os cadernos por uma plataforma que controla rotas, vendas, crédito, produção, despesas e comissões em qualquer dispositivo."
- },
- "Dashboard ejecutivo en tiempo real": {
-  "en": "Real-time executive dashboard",
-  "pt": "Dashboard executivo em tempo real"
- },
- "Ventas al contado y crédito con cobros": {
-  "en": "Cash and credit sales with collections",
-  "pt": "Vendas à vista e a prazo com cobrança"
- },
- "Producción, inventario y materia prima": {
-  "en": "Production, inventory and raw materials",
-  "pt": "Produção, estoque e matéria-prima"
- },
- "Gastos, donaciones y rutas de reparto": {
-  "en": "Expenses, donations and delivery routes",
-  "pt": "Despesas, doações e rotas de entrega"
- },
- "Precios por tipo de cliente A, B y C": {
-  "en": "Pricing by customer type A, B and C",
-  "pt": "Preços por tipo de cliente A, B e C"
- },
- "Multisucursal": {
-  "en": "Multi-branch",
-  "pt": "Várias filiais"
- },
- "Conocer AquaControl": {
-  "en": "Discover AquaControl",
-  "pt": "Conhecer o AquaControl"
- },
- "Solicitar acceso a la demo": {
-  "en": "Request demo access",
-  "pt": "Solicitar acesso à demonstração"
- },
- "Vitaleza · producción": {
-  "en": "Vitaleza · production",
-  "pt": "Vitaleza · produção"
- },
- "carrusel": {
-  "en": "carousel",
-  "pt": "carrossel"
- },
- "Capturas de AquaControl": {
-  "en": "AquaControl screenshots",
-  "pt": "Capturas do AquaControl"
- },
- "AquaControl: menú de módulos de la plataforma": {
-  "en": "AquaControl: platform module menu",
-  "pt": "AquaControl: menu de módulos da plataforma"
- },
- "AquaControl: catálogo de productos y precios": {
-  "en": "AquaControl: product catalog and prices",
-  "pt": "AquaControl: catálogo de produtos e preços"
- },
- "AquaControl: registro de donaciones": {
-  "en": "AquaControl: donation records",
-  "pt": "AquaControl: registro de doações"
- },
- "AquaControl: control de gastos": {
-  "en": "AquaControl: expense control",
-  "pt": "AquaControl: controle de despesas"
- },
- "Captura anterior": {
-  "en": "Previous screenshot",
-  "pt": "Captura anterior"
- },
- "Captura siguiente": {
-  "en": "Next screenshot",
-  "pt": "Próxima captura"
- },
- "Hola, quiero acceso a las pruebas de AquaControl": {
-  "en": "Hi, I would like access to the AquaControl demo",
-  "pt": "Olá, gostaria de acesso à demonstração do AquaControl"
- },
- "Servicios": {
-  "en": "Services",
-  "pt": "Serviços"
- },
- "Sistema de administración para salones y spas": {
-  "en": "Management system for salons and spas",
-  "pt": "Sistema de gestão para salões e spas"
- },
- "Agenda, comandas, cobros, comisiones y paquetes prepagados centralizados y disponibles en cualquier dispositivo.": {
-  "en": "Appointments, service tickets, payments, commissions and prepaid packages, centralized and available on any device.",
-  "pt": "Agenda, comandas, pagamentos, comissões e pacotes pré-pagos centralizados e disponíveis em qualquer dispositivo."
- },
- "Ingresos del día, semana y mes": {
-  "en": "Daily, weekly and monthly revenue",
-  "pt": "Receita do dia, da semana e do mês"
- },
- "Citas por bloques y atención sin cita": {
-  "en": "Time-slot appointments and walk-ins",
-  "pt": "Agenda por horário e atendimento sem hora marcada"
- },
- "Comandas con subtotales y propinas": {
-  "en": "Service tickets with subtotals and tips",
-  "pt": "Comandas com subtotais e gorjetas"
- },
- "Inventario por categoría y stock": {
-  "en": "Inventory by category and stock level",
-  "pt": "Estoque por categoria e quantidade"
- },
- "Gastos mensuales con promedios": {
-  "en": "Monthly expenses with averages",
-  "pt": "Despesas mensais com médias"
- },
- "Comisiones por estilista": {
-  "en": "Commissions per stylist",
-  "pt": "Comissões por profissional"
- },
- "Elua Salón · producción": {
-  "en": "Elua Salón · production",
-  "pt": "Elua Salón · produção"
- },
- "Capturas de Salones de Belleza": {
-  "en": "Beauty Salons screenshots",
-  "pt": "Capturas do Salões de Beleza"
- },
- "Salones: dashboard ejecutivo con ingresos del día": {
-  "en": "Salons: executive dashboard with the day's revenue",
-  "pt": "Salões: dashboard executivo com a receita do dia"
- },
- "Salones: agenda de citas": {
-  "en": "Salons: appointment calendar",
-  "pt": "Salões: agenda de atendimentos"
- },
- "Salones: comandas con estado y propinas": {
-  "en": "Salons: service tickets with status and tips",
-  "pt": "Salões: comandas com status e gorjetas"
- },
- "Salones: inventario de productos": {
-  "en": "Salons: product inventory",
-  "pt": "Salões: estoque de produtos"
- },
- "Salones: gastos del mes": {
-  "en": "Salons: monthly expenses",
-  "pt": "Salões: despesas do mês"
- },
- "Hola, quiero acceso a las pruebas de Salones de Belleza": {
-  "en": "Hi, I would like access to the Beauty Salons demo",
-  "pt": "Olá, gostaria de acesso à demonstração do Salões de Beleza"
- },
- "Software para distribuidoras y mayoristas": {
-  "en": "Software for distributors and wholesalers",
-  "pt": "Software para distribuidoras e atacadistas"
- },
- "Ventas, inventario, créditos, entregas con GPS, planillas y reportes exportables, instalable directo en el celular del equipo.": {
-  "en": "Sales, inventory, credit, GPS deliveries, payroll and exportable reports, installable directly on your team's phones.",
-  "pt": "Vendas, estoque, crédito, entregas com GPS, folha de pagamento e relatórios exportáveis, instalável direto no celular da equipe."
- },
- "Ventas, créditos y tendencia": {
-  "en": "Sales, credit and trends",
-  "pt": "Vendas, crédito e tendência"
- },
- "Inventario con presentaciones y alertas": {
-  "en": "Inventory by package size with alerts",
-  "pt": "Estoque por apresentação com alertas"
- },
- "Detalle de crédito por cliente": {
-  "en": "Credit detail per customer",
-  "pt": "Detalhe de crédito por cliente"
- },
- "Reportes a Excel y PDF": {
-  "en": "Excel and PDF reports",
-  "pt": "Relatórios em Excel e PDF"
- },
- "Planillas, puestos y pagos": {
-  "en": "Payroll, positions and payments",
-  "pt": "Folha de pagamento, cargos e pagamentos"
- },
- "Entregas con ubicación": {
-  "en": "Deliveries with location",
-  "pt": "Entregas com localização"
- },
- "Distribuidora · producción": {
-  "en": "Distribution · production",
-  "pt": "Distribuidora · produção"
- },
- "Capturas de Distribuidora SaaS": {
-  "en": "Distribution SaaS screenshots",
-  "pt": "Capturas do Distribuidora SaaS"
- },
- "Distribuidora: inventario por presentación": {
-  "en": "Distribution: inventory by package size",
-  "pt": "Distribuidora: estoque por apresentação"
- },
- "Distribuidora: registro de ventas": {
-  "en": "Distribution: sales records",
-  "pt": "Distribuidora: registro de vendas"
- },
- "Distribuidora: reportes exportables": {
-  "en": "Distribution: exportable reports",
-  "pt": "Distribuidora: relatórios exportáveis"
- },
- "Distribuidora: planillas y pagos": {
-  "en": "Distribution: payroll and payments",
-  "pt": "Distribuidora: folha de pagamento e pagamentos"
- },
- "Hola, quiero acceso a las pruebas de Distribuidora SaaS": {
-  "en": "Hi, I would like access to the Distribution SaaS demo",
-  "pt": "Olá, gostaria de acesso à demonstração do Distribuidora SaaS"
- },
- "Quetzales": {
-  "en": "Quetzales",
-  "pt": "Quetzais"
- },
- "Billetera digital para el mercado guatemalteco": {
-  "en": "Digital wallet for the Guatemalan market",
-  "pt": "Carteira digital para o mercado guatemalteco"
- },
- "Envíos P2P instantáneos en Quetzales con verificación por PIN, notificaciones en tiempo real y controles de cumplimiento regulatorio integrados.": {
-  "en": "Instant P2P transfers in quetzales with PIN verification, real-time notifications and built-in regulatory compliance controls.",
-  "pt": "Transferências P2P instantâneas em quetzais com verificação por PIN, notificações em tempo real e controles de conformidade regulatória integrados."
- },
- "Saldo en tiempo real con límites visibles": {
-  "en": "Real-time balance with visible limits",
-  "pt": "Saldo em tempo real com limites visíveis"
- },
- "Envíos instantáneos sin comisión": {
-  "en": "Instant transfers with no fees",
-  "pt": "Transferências instantâneas sem taxa"
- },
- "PIN cifrado y verificación de correo": {
-  "en": "Encrypted PIN and email verification",
-  "pt": "PIN criptografado e verificação de e-mail"
- },
- "Panel de usuarios, saldos y transacciones": {
-  "en": "Dashboard for users, balances and transactions",
-  "pt": "Painel de usuários, saldos e transações"
- },
- "Límites regulatorios por usuario": {
-  "en": "Regulatory limits per user",
-  "pt": "Limites regulatórios por usuário"
- },
- "Disponible 24/7": {
-  "en": "Available 24/7",
-  "pt": "Disponível 24/7"
- },
- "WalletApp · producción": {
-  "en": "WalletApp · production",
-  "pt": "WalletApp · produção"
- },
- "IA · WhatsApp": {
-  "en": "AI · WhatsApp",
-  "pt": "IA · WhatsApp"
- },
- "Un vendedor con inteligencia artificial que atiende tu WhatsApp Business: responde, recomienda productos de tu catálogo, toma el pedido y lo deja registrado para pago contra entrega. Cada negocio conecta su propio número.": {
-  "en": "An AI salesperson for your WhatsApp Business: it replies, recommends products from your catalog, takes the order and records it for cash on delivery. Each business connects its own number.",
-  "pt": "Um vendedor com inteligência artificial para o seu WhatsApp Business: responde, recomenda produtos do seu catálogo, recebe o pedido e o deixa registrado para pagamento na entrega. Cada negócio conecta o próprio número."
- },
- "Unirme a la lista de espera": {
-  "en": "Join the waiting list",
-  "pt": "Entrar na lista de espera"
- },
- "Capturas de WalletApp": {
-  "en": "WalletApp screenshots",
-  "pt": "Capturas do WalletApp"
- },
- "WalletApp: inicio con saldo disponible": {
-  "en": "WalletApp: home with available balance",
-  "pt": "WalletApp: início com saldo disponível"
- },
- "WalletApp: billetera y límites": {
-  "en": "WalletApp: wallet and limits",
-  "pt": "WalletApp: carteira e limites"
- },
- "WalletApp: perfil de usuario": {
-  "en": "WalletApp: user profile",
-  "pt": "WalletApp: perfil do usuário"
- },
- "WalletApp: panel administrativo de transacciones": {
-  "en": "WalletApp: transaction admin panel",
-  "pt": "WalletApp: painel administrativo de transações"
- },
- "WalletApp: panel administrativo de usuarios": {
-  "en": "WalletApp: user admin panel",
-  "pt": "WalletApp: painel administrativo de usuários"
- },
- "Hola, quiero acceso a las pruebas de WalletApp": {
-  "en": "Hi, I would like access to the WalletApp demo",
-  "pt": "Olá, gostaria de acesso à demonstração do WalletApp"
- },
- "Hola, quiero unirme a la lista de espera de Nadrika AI Sales": {
-  "en": "Hi, I would like to join the Nadrika AI Sales waiting list",
-  "pt": "Olá, gostaria de entrar na lista de espera do Nadrika AI Sales"
- },
- "Precios claros desde el inicio.": {
-  "en": "Clear pricing from the start.",
-  "pt": "Preços claros desde o início."
- },
- "Un pago único por el desarrollo. Empieza con lo que necesitas hoy y agrega módulos cuando crezcas.": {
-  "en": "One payment for development. Start with what you need today and add modules as you grow.",
-  "pt": "Um pagamento único pelo desenvolvimento. Comece com o que você precisa hoje e adicione módulos quando crescer."
- },
- "Inicial": {
-  "en": "Starter",
-  "pt": "Inicial"
- },
- "Un módulo para dejar el cuaderno.": {
-  "en": "One module to replace the notebook.",
-  "pt": "Um módulo para deixar o caderno."
- },
- "Desde": {
-  "en": "From",
-  "pt": "A partir de"
- },
- "Q1,200": {
-  "en": "GTQ 1,200",
-  "pt": "GTQ 1.200"
- },
- "Un módulo: ventas, inventario, citas o gastos": {
-  "en": "One module: sales, inventory, appointments or expenses",
-  "pt": "Um módulo: vendas, estoque, agenda ou despesas"
- },
- "Hasta 5 usuarios y 1 administrador": {
-  "en": "Up to 5 users and 1 administrator",
-  "pt": "Até 5 usuários e 1 administrador"
- },
- "Cotizar": {
-  "en": "Get a quote",
-  "pt": "Pedir orçamento"
- },
- "Un proceso completo, de principio a fin.": {
-  "en": "One complete process, end to end.",
-  "pt": "Um processo completo, do início ao fim."
- },
- "Q6,300": {
-  "en": "GTQ 6,300",
-  "pt": "GTQ 6.300"
- },
- "Varios módulos conectados entre sí": {
-  "en": "Several connected modules",
-  "pt": "Vários módulos conectados entre si"
- },
- "Permisos según el rol de cada persona": {
-  "en": "Permissions based on each person's role",
-  "pt": "Permissões conforme a função de cada pessoa"
- },
- "Reportes del proceso": {
-  "en": "Process reports",
-  "pt": "Relatórios do processo"
- },
- "Migración de tus datos actuales": {
-  "en": "Migration of your current data",
-  "pt": "Migração dos seus dados atuais"
- },
- "Empresa": {
-  "en": "Business",
-  "pt": "Empresa"
- },
- "El sistema de toda tu operación.": {
-  "en": "The system for your whole operation.",
-  "pt": "O sistema de toda a sua operação."
- },
- "Q10,800": {
-  "en": "GTQ 10,800",
-  "pt": "GTQ 10.800"
- },
- "Ventas, inventario, créditos y entregas": {
-  "en": "Sales, inventory, credit and deliveries",
-  "pt": "Vendas, estoque, crédito e entregas"
- },
- "Dashboard para dirección": {
-  "en": "Management dashboard",
-  "pt": "Dashboard para a gestão"
- },
- "Plataforma": {
-  "en": "Platform",
-  "pt": "Plataforma"
- },
- "Para varias sucursales, empresas o clientes.": {
-  "en": "For multiple branches, companies or clients.",
-  "pt": "Para várias filiais, empresas ou clientes."
- },
- "Q54,000": {
-  "en": "GTQ 54,000",
-  "pt": "GTQ 54.000"
- },
- "Arquitectura multiempresa": {
-  "en": "Multi-tenant architecture",
-  "pt": "Arquitetura multiempresa"
- },
- "Módulos que se activan por cliente": {
-  "en": "Modules enabled per client",
-  "pt": "Módulos ativados por cliente"
- },
- "Panel de administración general": {
-  "en": "Global administration panel",
-  "pt": "Painel de administração geral"
- },
- "Todos incluyen": {
-  "en": "All plans include",
-  "pt": "Todos incluem"
- },
- "instalación en celular y computadora, y 60 días de soporte desde la puesta en producción. Si lo solicitas, el código queda a nombre de tu empresa.": {
-  "en": "installation on mobile and desktop, and 60 days of support from go-live. On request, the code is transferred to your company.",
-  "pt": "instalação no celular e no computador e 60 dias de suporte a partir da entrada em produção. Se você solicitar, o código fica em nome da sua empresa."
- },
- "Precios iniciales en quetzales, con IVA incluido. El precio final se define por escrito según el alcance, antes de empezar. La nube, la integración con factura electrónica (FEL) y el soporte adicional se detallan aparte.": {
-  "en": "Starting prices in Guatemalan quetzales (GTQ), VAT included. The final price is set in writing according to scope, before we start. Cloud, integration with Guatemalan electronic invoicing (FEL) and additional support are itemized separately.",
-  "pt": "Preços iniciais em quetzais guatemaltecos (GTQ), com IVA incluído. O preço final é definido por escrito conforme o escopo, antes de começar. A nuvem, a integração com a fatura eletrônica da Guatemala (FEL) e o suporte adicional são detalhados à parte."
- },
- "Hola, me interesa el plan Inicial de Nadrika.": {
-  "en": "Hi, I am interested in the Nadrika Starter plan.",
-  "pt": "Olá, tenho interesse no plano Inicial da Nadrika."
- },
- "Hola, me interesa el plan Proceso de Nadrika.": {
-  "en": "Hi, I am interested in the Nadrika Process plan.",
-  "pt": "Olá, tenho interesse no plano Processo da Nadrika."
- },
- "Hola, me interesa el plan Empresa de Nadrika.": {
-  "en": "Hi, I am interested in the Nadrika Business plan.",
-  "pt": "Olá, tenho interesse no plano Empresa da Nadrika."
- },
- "Hola, me interesa el plan Plataforma de Nadrika.": {
-  "en": "Hi, I am interested in the Nadrika Platform plan.",
-  "pt": "Olá, tenho interesse no plano Plataforma da Nadrika."
- },
- "La firma que construye la infraestructura detrás de las empresas que crecen.": {
-  "en": "The firm that builds the infrastructure behind growing companies.",
-  "pt": "A empresa que constrói a infraestrutura por trás das empresas que crescem."
- },
- "No somos una agencia de sitios web ni un freelancer aislado. Trabajamos con un número limitado de empresas para entregar plataformas que duran.": {
-  "en": "We are not a web design agency or a lone freelancer. We work with a limited number of companies to deliver platforms that last.",
-  "pt": "Não somos uma agência de sites nem um freelancer isolado. Trabalhamos com um número limitado de empresas para entregar plataformas que duram."
- },
- "Criterio": {
-  "en": "Criterion",
-  "pt": "Critério"
- },
- "Agencia web": {
-  "en": "Web agency",
-  "pt": "Agência web"
- },
- "Freelancer": null,
- "ERP corporativo": {
-  "en": "Corporate ERP",
-  "pt": "ERP corporativo"
- },
- "Qué entrega": {
-  "en": "What you get",
-  "pt": "O que entrega"
- },
- "Plataforma operativa con arquitectura propia": {
-  "en": "Working platform with its own architecture",
-  "pt": "Plataforma operacional com arquitetura própria"
- },
- "Sitio web o app de presentación": {
-  "en": "Website or showcase app",
-  "pt": "Site ou aplicativo de apresentação"
- },
- "Código para una necesidad puntual": {
-  "en": "Code for a specific need",
-  "pt": "Código para uma necessidade pontual"
- },
- "Software estándar que se configura": {
-  "en": "Standard software that gets configured",
-  "pt": "Software padrão que é configurado"
- },
- "Arquitectura multiempresa y por roles": {
-  "en": "Multi-tenant, role-based architecture",
-  "pt": "Arquitetura multiempresa e por função"
- },
- "Desde el primer día": {
-  "en": "From day one",
-  "pt": "Desde o primeiro dia"
- },
- "Poco común": {
-  "en": "Uncommon",
-  "pt": "Pouco comum"
- },
- "Depende de la persona": {
-  "en": "Depends on the person",
-  "pt": "Depende da pessoa"
- },
- "Sí, con implementación extensa": {
-  "en": "Yes, with a lengthy implementation",
-  "pt": "Sim, com implementação extensa"
- },
- "Adaptado a procesos locales": {
-  "en": "Adapted to local processes",
-  "pt": "Adaptado a processos locais"
- },
- "Quetzales, crédito, rutas y planillas": {
-  "en": "Local currency, credit, routes and payroll",
-  "pt": "Moeda local, crédito, rotas e folha de pagamento"
- },
- "Parcial": {
-  "en": "Partial",
-  "pt": "Parcial"
- },
- "Requiere consultoría adicional": {
-  "en": "Requires additional consulting",
-  "pt": "Exige consultoria adicional"
- },
- "Modelo de cobro": {
-  "en": "Pricing model",
-  "pt": "Modelo de cobrança"
- },
- "Pago único, sin suscripción obligatoria": {
-  "en": "One-time payment, no mandatory subscription",
-  "pt": "Pagamento único, sem assinatura obrigatória"
- },
- "Por proyecto": {
-  "en": "Per project",
-  "pt": "Por projeto"
- },
- "Por hora o proyecto": {
-  "en": "Hourly or per project",
-  "pt": "Por hora ou projeto"
- },
- "Licencias recurrentes": {
-  "en": "Recurring licenses",
-  "pt": "Licenças recorrentes"
- },
- "Uso desde el celular": {
-  "en": "Mobile use",
-  "pt": "Uso no celular"
- },
- "PWA instalable en todas las plataformas": {
-  "en": "Installable PWA on every platform",
-  "pt": "PWA instalável em todas as plataformas"
- },
- "Variable": {
-  "en": "Varies",
-  "pt": "Variável"
- },
- "Módulos móviles aparte": {
-  "en": "Separate mobile modules",
-  "pt": "Módulos móveis à parte"
- },
- "Comparación de opciones de desarrollo": {
-  "en": "Comparison of development options",
-  "pt": "Comparação de opções de desenvolvimento"
- },
- "Arquitectura tecnológica": {
-  "en": "Technology architecture",
-  "pt": "Arquitetura tecnológica"
- },
- "Infraestructura moderna,": {
-  "en": "Modern infrastructure,",
-  "pt": "Infraestrutura moderna,"
- },
- "diseñada para crecer.": {
-  "en": "designed to grow.",
-  "pt": "projetada para crescer."
- },
- "Cada herramienta del stack se eligió por robustez y costo de operación, no por moda.": {
-  "en": "Every tool in the stack was chosen for robustness and operating cost, not for fashion.",
-  "pt": "Cada ferramenta da stack foi escolhida pela robustez e pelo custo de operação, não por moda."
- },
- "REACT 18": null,
- "Interfaces rápidas y modulares": {
-  "en": "Fast, modular interfaces",
-  "pt": "Interfaces rápidas e modulares"
- },
- "Componentes reutilizables y renderizado concurrente para pantallas fluidas aun con mucha información.": {
-  "en": "Reusable components and concurrent rendering for smooth screens even with large amounts of data.",
-  "pt": "Componentes reutilizáveis e renderização concorrente para telas fluidas mesmo com muita informação."
- },
- "FIREBASE": null,
- "Backend serverless de Google Cloud": {
-  "en": "Serverless backend on Google Cloud",
-  "pt": "Backend serverless do Google Cloud"
- },
- "Autenticación, base de datos y hosting administrados. Sin servidores propios que parchear.": {
-  "en": "Managed authentication, database and hosting. No servers of your own to patch.",
-  "pt": "Autenticação, banco de dados e hospedagem gerenciados. Sem servidores próprios para atualizar."
- },
- "FIRESTORE": null,
- "Datos en tiempo real y sin conexión": {
-  "en": "Real-time and offline data",
-  "pt": "Dados em tempo real e offline"
- },
- "Índices compuestos y datos desnormalizados para lecturas rápidas. La app sigue funcionando sin internet y sincroniza al volver la señal.": {
-  "en": "Composite indexes and denormalized data for fast reads. The app keeps working without internet and syncs when the signal returns.",
-  "pt": "Índices compostos e dados desnormalizados para leituras rápidas. O aplicativo continua funcionando sem internet e sincroniza quando o sinal volta."
- },
- "SECURITY RULES": null,
- "Seguridad por roles": {
-  "en": "Role-based security",
-  "pt": "Segurança por função"
- },
- "Reglas a nivel de documento: cada usuario ve solo lo que su rol y su empresa permiten. Cero confianza por defecto.": {
-  "en": "Document-level rules: each user sees only what their role and company allow. Zero trust by default.",
-  "pt": "Regras em nível de documento: cada usuário vê apenas o que sua função e sua empresa permitem. Confiança zero por padrão."
- },
- "MODULAR": null,
- "Módulos que se activan por empresa": {
-  "en": "Modules enabled per company",
-  "pt": "Módulos ativados por empresa"
- },
- "Rutas, gastos, reportes o facturación se encienden según el plan de cada cliente sin desplegar otra versión.": {
-  "en": "Routes, expenses, reports or billing are switched on according to each client's plan without deploying another version.",
-  "pt": "Rotas, despesas, relatórios ou faturamento são ativados conforme o plano de cada cliente, sem publicar outra versão."
- },
- "Una app para todos los dispositivos": {
-  "en": "One app for every device",
-  "pt": "Um aplicativo para todos os dispositivos"
- },
- "Se instala desde el navegador en Android, iPhone y computadora, con actualizaciones automáticas y sin tiendas de aplicaciones.": {
-  "en": "Installs from the browser on Android, iPhone and desktop, with automatic updates and no app stores.",
-  "pt": "Instala-se pelo navegador no Android, iPhone e computador, com atualizações automáticas e sem lojas de aplicativos."
- },
- "Cinco etapas, un solo responsable.": {
-  "en": "Five stages, one point of responsibility.",
-  "pt": "Cinco etapas, um só responsável."
- },
- "Estrategia": {
-  "en": "Strategy",
-  "pt": "Estratégia"
- },
- "Entendemos tu operación y definimos objetivos de negocio y alcance.": {
-  "en": "We learn your operation and define business goals and scope.",
-  "pt": "Entendemos sua operação e definimos objetivos de negócio e escopo."
- },
- "Arquitectura": {
-  "en": "Architecture",
-  "pt": "Arquitetura"
- },
- "Diseñamos datos, roles, módulos y seguridad antes de programar.": {
-  "en": "We design data, roles, modules and security before writing code.",
-  "pt": "Projetamos dados, funções, módulos e segurança antes de programar."
- },
- "Desarrollo": {
-  "en": "Development",
-  "pt": "Desenvolvimento"
- },
- "Construimos por fases con entregas que puedes probar.": {
-  "en": "We build in phases, with deliveries you can try.",
-  "pt": "Construímos por fases, com entregas que você pode testar."
- },
- "Implementación": {
-  "en": "Launch",
-  "pt": "Implantação"
- },
- "Puesta en producción, migración de datos según el plan y capacitación del equipo.": {
-  "en": "Go-live, data migration depending on the plan, and team training.",
-  "pt": "Entrada em produção, migração de dados conforme o plano e treinamento da equipe."
- },
- "Escalamiento": {
-  "en": "Scaling",
-  "pt": "Expansão"
- },
- "Nuevos módulos, sucursales y empresas sobre la misma base.": {
-  "en": "New modules, branches and companies on the same foundation.",
-  "pt": "Novos módulos, filiais e empresas sobre a mesma base."
- },
- "Preguntas frecuentes": {
-  "en": "Frequently asked questions",
-  "pt": "Perguntas frequentes"
- },
- "Lo que nos preguntan antes de empezar.": {
-  "en": "What people ask us before starting.",
-  "pt": "O que nos perguntam antes de começar."
- },
- "Consultoría privada": {
-  "en": "Private consultation",
-  "pt": "Consultoria privada"
- },
- "Si tu empresa necesita una plataforma real,": {
-  "en": "If your company needs a real platform,",
-  "pt": "Se a sua empresa precisa de uma plataforma de verdade,"
- },
- "hablemos.": {
-  "en": "let's talk.",
-  "pt": "vamos conversar."
- },
- "Consultoría estratégica sin compromiso. Evaluamos tu proyecto y definimos el camino técnico.": {
-  "en": "Strategy consultation with no commitment. We assess your project and define the technical path.",
-  "pt": "Consultoria estratégica sem compromisso. Avaliamos seu projeto e definimos o caminho técnico."
- },
- "Agendar consultoría privada": {
-  "en": "Book a private consultation",
-  "pt": "Agendar consultoria privada"
- },
- "Escribir por correo": {
-  "en": "Write by email",
-  "pt": "Escrever por e-mail"
- },
- "WhatsApp": null,
- "· Correo": {
-  "en": "· Email",
-  "pt": "· E-mail"
- },
- "projects@nadrika.com": null,
- "Boutique tecnológica especializada en arquitectura SaaS y software a medida. De Guatemala para el mundo.": {
-  "en": "Boutique technology firm specialized in SaaS architecture and custom software. Based in Guatemala, working worldwide.",
-  "pt": "Boutique de tecnologia especializada em arquitetura SaaS e software sob medida. Da Guatemala para o mundo."
- },
- "Explorar": {
-  "en": "Explore",
-  "pt": "Explorar"
- },
- "Sistema para purificadoras": {
-  "en": "Water purification software",
-  "pt": "Sistema para purificadoras"
- },
- "Contacto": {
-  "en": "Contact",
-  "pt": "Contato"
- },
- "WhatsApp +502 4174-1369": null,
- "Guatemala, Centroamérica": {
-  "en": "Guatemala, Central America",
-  "pt": "Guatemala, América Central"
- },
- "© 2026 Nadrika. Todos los derechos reservados.": {
-  "en": "© 2026 Nadrika. All rights reserved.",
-  "pt": "© 2026 Nadrika. Todos os direitos reservados."
- },
- "Español": null,
- "English": null,
- "Português": null,
- "Hecho en Guatemala": {
-  "en": "Made in Guatemala",
-  "pt": "Feito na Guatemala"
- },
- "Hola, me interesa una consultoría privada con Nadrika": {
-  "en": "Hi, I am interested in a private consultation with Nadrika",
-  "pt": "Olá, tenho interesse em uma consultoria privada com a Nadrika"
- },
- "Consultoría Nadrika": {
-  "en": "Nadrika consultation",
-  "pt": "Consultoria Nadrika"
- },
- "Sistema para Purificadoras de Agua | AquaControl": {
-  "en": "Software for Water Purification Plants | AquaControl",
-  "pt": "Sistema para Purificadoras de Água | AquaControl"
- },
- "Sistema para purificadoras de agua: controla rutas, ventas al contado y crédito, producción, inventario y gastos desde el celular. Desde Q1,200.": {
-  "en": "Software for water purification plants: manage routes, cash and credit sales, production, inventory and expenses from your phone. From GTQ 1,200.",
-  "pt": "Sistema para purificadoras de água: controle rotas, vendas à vista e a prazo, produção, estoque e despesas pelo celular. A partir de GTQ 1.200."
- },
- "Rutas, ventas, créditos, producción y gastos de tu purificadora en un solo sistema, desde el celular.": {
-  "en": "Routes, sales, credit, production and expenses for your purification plant in one system, on your phone.",
-  "pt": "Rotas, vendas, crédito, produção e despesas da sua purificadora em um só sistema, pelo celular."
- },
- "Inicio": {
-  "en": "Home",
-  "pt": "Início"
- },
- "¿Cuánto cuesta AquaControl?": {
-  "en": "How much does AquaControl cost?",
-  "pt": "Quanto custa o AquaControl?"
- },
- "Desde Q1,200 en un pago único, con IVA incluido y licencia de uso permanente. El precio final depende de los módulos y usuarios que necesites. La nube se detalla aparte en tu propuesta.": {
-  "en": "From GTQ 1,200 (Guatemalan quetzales) as a one-time payment, VAT included, with a permanent license. The final price depends on the modules and users you need. Cloud costs are itemized separately in your proposal.",
-  "pt": "A partir de GTQ 1.200 (quetzais guatemaltecos) em pagamento único, com IVA incluído e licença de uso permanente. O preço final depende dos módulos e usuários de que você precisa. A nuvem é detalhada à parte na sua proposta."
- },
- "¿Tengo que comprar equipo especial?": {
-  "en": "Do I need to buy special equipment?",
-  "pt": "Preciso comprar equipamento especial?"
- },
- "No. AquaControl funciona en el navegador del celular o la computadora que ya usas, y se puede instalar como una aplicación.": {
-  "en": "No. AquaControl runs in the browser of the phone or computer you already use, and can be installed as an app.",
-  "pt": "Não. O AquaControl funciona no navegador do celular ou computador que você já usa e pode ser instalado como aplicativo."
- },
- "¿Pueden pasar mis datos del cuaderno o de Excel?": {
-  "en": "Can you move my data from the notebook or Excel?",
-  "pt": "Vocês podem passar meus dados do caderno ou do Excel?"
- },
- "Sí. La migración de tus clientes, productos y saldos está incluida desde el plan Proceso.": {
-  "en": "Yes. Migration of your customers, products and balances is included from the Process plan up.",
-  "pt": "Sim. A migração dos seus clientes, produtos e saldos está incluída a partir do plano Processo."
- },
- "¿Sirve si tengo más de una sucursal?": {
-  "en": "Does it work if I have more than one branch?",
-  "pt": "Serve se eu tiver mais de uma filial?"
- },
- "Sí. Puedes manejar varias sucursales desde un solo lugar.": {
-  "en": "Yes. You can manage several branches from one place.",
-  "pt": "Sim. Você pode administrar várias filiais em um só lugar."
- },
- "¿Puede emitir factura electrónica (FEL)?": {
-  "en": "Can it issue electronic invoices (FEL)?",
-  "pt": "Pode emitir fatura eletrônica (FEL)?"
- },
- "AquaControl no emite FEL directamente, pero podemos integrarlo con un certificador autorizado por la SAT. Se cotiza aparte.": {
-  "en": "AquaControl does not issue FEL (Guatemala's electronic invoices) directly, but we can integrate it with a certifier authorized by the tax authority (SAT). It is quoted separately.",
-  "pt": "O AquaControl não emite FEL (a fatura eletrônica da Guatemala) diretamente, mas podemos integrá-lo a um certificador autorizado pela autoridade fiscal (SAT). É orçado à parte."
- },
- "¿Se puede adaptar a mi purificadora?": {
-  "en": "Can it be adapted to my plant?",
-  "pt": "Pode ser adaptado à minha purificadora?"
- },
- "Sí. Partimos del sistema que ya funciona y ajustamos productos, precios, rutas y módulos a tu operación.": {
-  "en": "Yes. We start from the system that already works and adjust products, prices, routes and modules to your operation.",
-  "pt": "Sim. Partimos do sistema que já funciona e ajustamos produtos, preços, rotas e módulos à sua operação."
- },
- "/ AquaControl": {
-  "en": "/ AquaControl",
-  "pt": "/ AquaControl"
- },
- "El sistema para purificadoras de agua que reemplaza el cuaderno.": {
-  "en": "The water purification plant software that replaces the notebook.",
-  "pt": "O sistema para purificadoras de água que substitui o caderno."
- },
- "Controla rutas, ventas, créditos, producción y gastos de tu purificadora desde el celular o la computadora.": {
-  "en": "Manage your plant's routes, sales, credit, production and expenses from your phone or computer.",
-  "pt": "Controle rotas, vendas, crédito, produção e despesas da sua purificadora pelo celular ou computador."
- },
- "Pedir una demostración": {
-  "en": "Request a demo",
-  "pt": "Pedir uma demonstração"
- },
- "Ver precios": {
-  "en": "See pricing",
-  "pt": "Ver preços"
- },
- "en una purificadora real": {
-  "en": "at a real purification plant",
-  "pt": "em uma purificadora real"
- },
- "Al cerrar el día, estas respuestas ya están listas.": {
-  "en": "When the day ends, these answers are ready.",
-  "pt": "Ao fechar o dia, estas respostas já estão prontas."
- },
- "¿Cuánto vendió cada ruta?": {
-  "en": "How much did each route sell?",
-  "pt": "Quanto cada rota vendeu?"
- },
- "Cada venta queda registrada al contado o al crédito, desde el celular y durante el reparto.": {
-  "en": "Every sale is recorded as cash or credit, from the phone, during delivery.",
-  "pt": "Cada venda fica registrada à vista ou a prazo, pelo celular e durante a entrega."
- },
- "¿Quién te debe y cuánto?": {
-  "en": "Who owes you, and how much?",
-  "pt": "Quem deve a você e quanto?"
- },
- "El saldo de cada cliente y los cobros pendientes están siempre a la vista, sin buscar en el cuaderno.": {
-  "en": "Each customer's balance and pending collections are always in view, with no searching through the notebook.",
-  "pt": "O saldo de cada cliente e as cobranças pendentes estão sempre à vista, sem procurar no caderno."
- },
- "¿Cuánto se produjo y cuánto queda?": {
-  "en": "How much was produced, and how much is left?",
-  "pt": "Quanto foi produzido e quanto resta?"
- },
- "La producción del día, el producto terminado en planta y la materia prima están en el mismo sistema.": {
-  "en": "The day's production, finished product at the plant and raw materials are in the same system.",
-  "pt": "A produção do dia, o produto acabado na fábrica e a matéria-prima estão no mesmo sistema."
- },
- "¿Cuánto gastaste?": {
-  "en": "How much did you spend?",
-  "pt": "Quanto você gastou?"
- },
- "Registra los gastos por tipo y fecha, y separa los de las rutas de todos los demás.": {
-  "en": "Record expenses by type and date, and keep route costs apart from everything else.",
-  "pt": "Registre as despesas por tipo e data e separe as das rotas de todas as outras."
- },
- "Un precio para cada tipo de cliente.": {
-  "en": "A price for each type of customer.",
-  "pt": "Um preço para cada tipo de cliente."
- },
- "Clasifica a tus clientes en Premium, Regular y Ocasional. El sistema guarda el precio que le toca a cada uno por producto, para que nadie cobre de más ni de menos.": {
-  "en": "Classify your customers as Premium, Regular or Occasional. The system stores the right price for each type and product, so no one overcharges or undercharges.",
-  "pt": "Classifique seus clientes em Premium, Regular e Ocasional. O sistema guarda o preço certo de cada tipo por produto, para que ninguém cobre a mais nem a menos."
- },
- "Los gastos de ruta, separados del resto.": {
-  "en": "Route expenses, kept separate.",
-  "pt": "As despesas de rota, separadas do resto."
- },
- "Filtra por fecha y tipo para ver cuánto te cuesta repartir y cuánto suma todo lo demás.": {
-  "en": "Filter by date and type to see what delivery costs you and what everything else adds up to.",
-  "pt": "Filtre por data e tipo para ver quanto custa entregar e quanto soma todo o resto."
- },
- "Todo lo que mueve tu purificadora.": {
-  "en": "Everything that moves your plant.",
-  "pt": "Tudo o que move a sua purificadora."
- },
- "Empieza con un módulo y agrega los demás cuando los necesites.": {
-  "en": "Start with one module and add the rest when you need them.",
-  "pt": "Comece com um módulo e adicione os outros quando precisar."
- },
- "Rutas": {
-  "en": "Routes",
-  "pt": "Rotas"
- },
- "Reparto y ventas en la calle": {
-  "en": "Delivery and sales on the road",
-  "pt": "Entrega e vendas na rua"
- },
- "Producción": {
-  "en": "Production",
-  "pt": "Produção"
- },
- "Lo que se llenó cada día": {
-  "en": "What was filled each day",
-  "pt": "O que foi envasado a cada dia"
- },
- "Inventario": {
-  "en": "Inventory",
-  "pt": "Estoque"
- },
- "Producto terminado en planta": {
-  "en": "Finished product at the plant",
-  "pt": "Produto acabado na fábrica"
- },
- "Materias primas": {
-  "en": "Raw materials",
-  "pt": "Matérias-primas"
- },
- "Insumos para producir": {
-  "en": "Supplies for production",
-  "pt": "Insumos para produzir"
- },
- "Productos": {
-  "en": "Products",
-  "pt": "Produtos"
- },
- "Catálogo y precios por cliente": {
-  "en": "Catalog and pricing by customer",
-  "pt": "Catálogo e preços por cliente"
- },
- "Créditos": {
-  "en": "Credit",
-  "pt": "Crédito"
- },
- "Saldos y cobros pendientes": {
-  "en": "Balances and pending collections",
-  "pt": "Saldos e cobranças pendentes"
- },
- "Gastos": {
-  "en": "Expenses",
-  "pt": "Despesas"
- },
- "Rutas y otros gastos": {
-  "en": "Routes and other expenses",
-  "pt": "Rotas e outras despesas"
- },
- "Proyecciones": {
-  "en": "Projections",
-  "pt": "Projeções"
- },
- "Estimaciones de tu negocio": {
-  "en": "Estimates for your business",
-  "pt": "Estimativas do seu negócio"
- },
- "Donaciones": {
-  "en": "Donations",
-  "pt": "Doações"
- },
- "Unidades donadas y su costo": {
-  "en": "Donated units and their cost",
-  "pt": "Unidades doadas e seu custo"
- },
- "Mira AquaControl funcionando.": {
-  "en": "See AquaControl at work.",
-  "pt": "Veja o AquaControl funcionando."
- },
- "Te mostramos el sistema y vemos juntos cómo quedaría en tu purificadora.": {
-  "en": "We show you the system and work out together how it would fit your plant.",
-  "pt": "Mostramos o sistema e vemos juntos como ficaria na sua purificadora."
- },
- "Funciones destacadas": {
-  "en": "Key features",
-  "pt": "Funções em destaque"
- },
- "Hola, quiero ver una demostración de AquaControl para mi purificadora.": {
-  "en": "Hi, I would like to see a demo of AquaControl for my water purification plant.",
-  "pt": "Olá, gostaria de ver uma demonstração do AquaControl para a minha purificadora."
- }
+  "Desarrollo de Software a Medida en Guatemala | Nadrika": {
+    "en": "Custom Software & SaaS Development Company | Nadrika",
+    "pt": "Desenvolvimento de Software Sob Medida e SaaS | Nadrika"
+  },
+  "Nadrika diseña y desarrolla sistemas a medida y plataformas SaaS para empresas en Guatemala y LATAM: ventas, inventario, logística y fintech.": {
+    "en": "Nadrika designs and builds custom software and SaaS platforms for growing companies worldwide: sales, inventory, logistics and fintech.",
+    "pt": "A Nadrika projeta e desenvolve sistemas sob medida e plataformas SaaS para empresas de qualquer país: vendas, estoque, logística e fintech."
+  },
+  "Nadrika | Software a medida y plataformas SaaS en Guatemala": {
+    "en": "Nadrika | Custom software and SaaS platforms",
+    "pt": "Nadrika | Software sob medida e plataformas SaaS"
+  },
+  "Arquitectura que escala. Tecnología que trasciende. Sistemas a medida para empresas que piensan en grande.": {
+    "en": "Architecture that scales. Technology that endures. Custom systems for companies that think big.",
+    "pt": "Arquitetura que escala. Tecnologia que transcende. Sistemas sob medida para empresas que pensam grande."
+  },
+  "Nadrika, arquitectura SaaS para empresas en LATAM": {
+    "en": "Nadrika, SaaS architecture for growing companies",
+    "pt": "Nadrika, arquitetura SaaS para empresas em crescimento"
+  },
+  "Sistemas a medida para empresas que piensan en grande: ventas, inventario, logística y fintech.": {
+    "en": "Custom systems for companies that think big: sales, inventory, logistics and fintech.",
+    "pt": "Sistemas sob medida para empresas que pensam grande: vendas, estoque, logística e fintech."
+  },
+  "Nadrika": null,
+  "Arquitectura que escala. Tecnología que trasciende.": {
+    "en": "Architecture that scales. Technology that endures.",
+    "pt": "Arquitetura que escala. Tecnologia que transcende."
+  },
+  "Boutique tecnológica en Guatemala especializada en arquitectura y desarrollo de software a medida y plataformas SaaS multiempresa para empresas en LATAM.": {
+    "en": "Boutique technology firm based in Guatemala, specialized in the architecture and development of custom software and multi-tenant SaaS platforms for companies worldwide.",
+    "pt": "Boutique de tecnologia na Guatemala especializada em arquitetura e desenvolvimento de software sob medida e plataformas SaaS multiempresa para empresas de qualquer país."
+  },
+  "Guatemala": null,
+  "Todo el mundo": {
+    "en": "Worldwide",
+    "pt": "Todo o mundo"
+  },
+  "Desarrollo de software a medida": {
+    "en": "Custom software development",
+    "pt": "Desenvolvimento de software sob medida"
+  },
+  "Plataformas SaaS": {
+    "en": "SaaS platforms",
+    "pt": "Plataformas SaaS"
+  },
+  "Arquitectura multi-tenant": {
+    "en": "Multi-tenant architecture",
+    "pt": "Arquitetura multi-tenant"
+  },
+  "Progressive Web Apps": null,
+  "Firebase": null,
+  "React": null,
+  "Fintech": null,
+  "Sistemas de inventario y logística": {
+    "en": "Inventory and logistics systems",
+    "pt": "Sistemas de estoque e logística"
+  },
+  "Servicios de desarrollo": {
+    "en": "Development services",
+    "pt": "Serviços de desenvolvimento"
+  },
+  "Plataformas SaaS multiempresa": {
+    "en": "Multi-tenant SaaS platforms",
+    "pt": "Plataformas SaaS multiempresa"
+  },
+  "Dashboards y reportes empresariales": {
+    "en": "Business dashboards and reports",
+    "pt": "Dashboards e relatórios empresariais"
+  },
+  "MVP Fintech": {
+    "en": "Fintech MVP",
+    "pt": "MVP Fintech"
+  },
+  "Sistemas logísticos y de distribución": {
+    "en": "Logistics and distribution systems",
+    "pt": "Sistemas de logística e distribuição"
+  },
+  "Plataformas desarrolladas por Nadrika": {
+    "en": "Platforms built by Nadrika",
+    "pt": "Plataformas desenvolvidas pela Nadrika"
+  },
+  "AquaControl": null,
+  "Sistema de gestión para purificadoras de agua: rutas, ventas al contado y crédito, producción, inventario y gastos.": {
+    "en": "Management system for water purification companies: routes, cash and credit sales, production, inventory and expenses.",
+    "pt": "Sistema de gestão para purificadoras de água: rotas, vendas à vista e a prazo, produção, estoque e despesas."
+  },
+  "Nadrika Salones": {
+    "en": "Nadrika Salons",
+    "pt": "Nadrika Salões"
+  },
+  "Sistema para salones de belleza: agenda de citas, comandas, inventario, gastos y comisiones por estilista.": {
+    "en": "System for beauty salons: appointments, service tickets, inventory, expenses and commissions per stylist.",
+    "pt": "Sistema para salões de beleza: agenda, comandas, estoque, despesas e comissões por profissional."
+  },
+  "Distribuidora SaaS": {
+    "en": "Distribution SaaS",
+    "pt": "Distribuidora SaaS"
+  },
+  "Software para distribuidoras y mayoristas: ventas, inventario, créditos, entregas, planillas y reportes.": {
+    "en": "Software for distributors and wholesalers: sales, inventory, credit, deliveries, payroll and reports.",
+    "pt": "Software para distribuidoras e atacadistas: vendas, estoque, crédito, entregas, folha de pagamento e relatórios."
+  },
+  "WalletApp": null,
+  "Billetera digital en Quetzales con envíos P2P, verificación por PIN y panel de cumplimiento.": {
+    "en": "Digital wallet in Guatemalan quetzales with P2P transfers, PIN verification and a compliance dashboard.",
+    "pt": "Carteira digital em quetzais com transferências P2P, verificação por PIN e painel de conformidade."
+  },
+  "¿Qué es un sistema a medida y cuándo lo necesita mi empresa?": {
+    "en": "What is custom software and when does my company need it?",
+    "pt": "O que é um sistema sob medida e quando minha empresa precisa dele?"
+  },
+  "Un sistema a medida es software diseñado para los procesos exactos de tu empresa. Conviene cuando las hojas de Excel, los cuadernos o un software genérico ya no alcanzan para controlar ventas, inventario, créditos o rutas, y el crecimiento exige datos confiables en tiempo real.": {
+    "en": "Custom software is built around the exact processes of your company. It makes sense when spreadsheets, notebooks or off-the-shelf software can no longer keep track of sales, inventory, credit or routes, and growth demands reliable real-time data.",
+    "pt": "Um sistema sob medida é um software criado para os processos exatos da sua empresa. Vale a pena quando planilhas, cadernos ou um software genérico já não bastam para controlar vendas, estoque, crédito ou rotas, e o crescimento exige dados confiáveis em tempo real."
+  },
+  "¿Nadrika cobra mensualidades?": {
+    "en": "Does Nadrika charge monthly fees?",
+    "pt": "A Nadrika cobra mensalidades?"
+  },
+  "Nadrika prioriza el pago único en lugar de suscripciones, con proyectos desde Q1,200, IVA incluido, según el alcance. Incluye 60 días de soporte desde la puesta en producción. La infraestructura en la nube y el soporte adicional se detallan por separado en cada propuesta.": {
+    "en": "Nadrika favors one-time payment over subscriptions, with projects from GTQ 1,200, VAT included, depending on scope. It includes 60 days of support from go-live. Cloud infrastructure and additional support are itemized separately in each proposal.",
+    "pt": "A Nadrika prioriza o pagamento único em vez de assinaturas, com projetos a partir de GTQ 1.200, com IVA incluído, conforme o escopo. Inclui 60 dias de suporte a partir da entrada em produção. A infraestrutura em nuvem e o suporte adicional são detalhados separadamente em cada proposta."
+  },
+  "¿Pueden integrar factura electrónica (FEL)?": {
+    "en": "Can you integrate electronic invoicing (FEL)?",
+    "pt": "Vocês podem integrar a fatura eletrônica (FEL)?"
+  },
+  "Sí. Nadrika no emite facturas FEL directamente, pero puede integrar tu sistema con un certificador autorizado por la SAT. La integración se cotiza aparte, según el certificador que uses.": {
+    "en": "Yes. Nadrika does not issue FEL invoices (Guatemala's electronic invoicing) directly, but it can integrate your system with a certifier authorized by the tax authority (SAT). The integration is quoted separately, depending on the certifier you use.",
+    "pt": "Sim. A Nadrika não emite faturas FEL (a fatura eletrônica da Guatemala) diretamente, mas pode integrar seu sistema a um certificador autorizado pela autoridade fiscal (SAT). A integração é orçada à parte, conforme o certificador que você usa."
+  },
+  "¿Los sistemas funcionan en el celular?": {
+    "en": "Do the systems work on mobile phones?",
+    "pt": "Os sistemas funcionam no celular?"
+  },
+  "Sí. Todas las plataformas de Nadrika son Progressive Web Apps: se instalan en Android, iPhone y computadora desde el navegador, sin pasar por tiendas de aplicaciones.": {
+    "en": "Yes. All Nadrika platforms are Progressive Web Apps: they install on Android, iPhone and desktop straight from the browser, with no app stores involved.",
+    "pt": "Sim. Todas as plataformas da Nadrika são Progressive Web Apps: são instaladas no Android, iPhone e computador pelo navegador, sem passar por lojas de aplicativos."
+  },
+  "¿Qué tan seguros están los datos de mi empresa?": {
+    "en": "How secure is my company's data?",
+    "pt": "Os dados da minha empresa estão seguros?"
+  },
+  "Cada empresa opera en un espacio aislado. El acceso se controla por roles (administrador, operador, vendedor) con reglas de seguridad a nivel de documento en Firebase, y toda la comunicación viaja cifrada por HTTPS.": {
+    "en": "Each company operates in an isolated space. Access is controlled by role (administrator, operator, salesperson) with document-level security rules in Firebase, and all communication is encrypted over HTTPS.",
+    "pt": "Cada empresa opera em um espaço isolado. O acesso é controlado por função (administrador, operador, vendedor) com regras de segurança em nível de documento no Firebase, e toda a comunicação é criptografada por HTTPS."
+  },
+  "¿Trabajan con empresas fuera de Guatemala?": {
+    "en": "Do you work with companies outside Guatemala?",
+    "pt": "Vocês trabalham com empresas fora da Guatemala?"
+  },
+  "Sí. Nadrika tiene su base en Guatemala y puede atender de forma remota a empresas de cualquier país.": {
+    "en": "Yes. Nadrika is based in Guatemala and can work remotely with companies in any country.",
+    "pt": "Sim. A Nadrika tem sede na Guatemala e pode atender remotamente empresas de qualquer país."
+  },
+  "¿Cómo empiezo un proyecto con Nadrika?": {
+    "en": "How do I start a project with Nadrika?",
+    "pt": "Como começo um projeto com a Nadrika?"
+  },
+  "Agenda una consultoría estratégica por WhatsApp al +502 4174-1369 o escribe a projects@nadrika.com. En la consultoría revisamos tus procesos, definimos el alcance y entregamos una propuesta por fases.": {
+    "en": "Book a strategy consultation on WhatsApp at +502 4174-1369 or write to projects@nadrika.com. In the consultation we review your processes, define the scope and deliver a phased proposal.",
+    "pt": "Agende uma consultoria estratégica pelo WhatsApp +502 4174-1369 ou escreva para projects@nadrika.com. Na consultoria analisamos seus processos, definimos o escopo e entregamos uma proposta por fases."
+  },
+  "Saltar al contenido": {
+    "en": "Skip to content",
+    "pt": "Ir para o conteúdo"
+  },
+  "Soluciones": {
+    "en": "Solutions",
+    "pt": "Soluções"
+  },
+  "Plataformas": {
+    "en": "Platforms",
+    "pt": "Plataformas"
+  },
+  "Precios": {
+    "en": "Pricing",
+    "pt": "Preços"
+  },
+  "Por qué Nadrika": {
+    "en": "Why Nadrika",
+    "pt": "Por que a Nadrika"
+  },
+  "Proceso": {
+    "en": "Process",
+    "pt": "Processo"
+  },
+  "Preguntas": {
+    "en": "FAQ",
+    "pt": "Perguntas"
+  },
+  "ES": null,
+  "EN": null,
+  "PT": null,
+  "Agendar": {
+    "en": "Book",
+    "pt": "Agendar"
+  },
+  "consultoría": {
+    "en": "a consultation",
+    "pt": "consultoria"
+  },
+  "Principal": {
+    "en": "Main",
+    "pt": "Principal"
+  },
+  "Nadrika, inicio": {
+    "en": "Nadrika, home",
+    "pt": "Nadrika, início"
+  },
+  "Idioma": {
+    "en": "Language",
+    "pt": "Idioma"
+  },
+  "Abrir menú": {
+    "en": "Open menu",
+    "pt": "Abrir menu"
+  },
+  "Hola, me interesa agendar una consultoría con Nadrika": {
+    "en": "Hi, I would like to book a consultation with Nadrika",
+    "pt": "Olá, gostaria de agendar uma consultoria com a Nadrika"
+  },
+  "Software a medida · Guatemala y el mundo": {
+    "en": "Custom software · Guatemala and worldwide",
+    "pt": "Software sob medida · Guatemala e o mundo"
+  },
+  "Software a medida para empresas que piensan": {
+    "en": "Custom software for companies that think",
+    "pt": "Software sob medida para empresas que pensam"
+  },
+  "en grande.": {
+    "en": "big.",
+    "pt": "grande."
+  },
+  "Entendemos cómo trabaja tu empresa y construimos el sistema que ordena tus ventas, tu inventario y tu operación.": {
+    "en": "We learn how your company works and build the system that organizes your sales, inventory and operations.",
+    "pt": "Entendemos como sua empresa trabalha e construímos o sistema que organiza suas vendas, seu estoque e sua operação."
+  },
+  "Armar mi proyecto": {
+    "en": "Plan my project",
+    "pt": "Montar meu projeto"
+  },
+  "Hablar por WhatsApp": {
+    "en": "Chat on WhatsApp",
+    "pt": "Falar pelo WhatsApp"
+  },
+  "4 plataformas": {
+    "en": "4 platforms",
+    "pt": "4 plataformas"
+  },
+  "en producción con clientes reales": {
+    "en": "in production with real clients",
+    "pt": "em produção com clientes reais"
+  },
+  "Desde Q1,200": {
+    "en": "From GTQ 1,200",
+    "pt": "A partir de GTQ 1.200"
+  },
+  "pago único, sin suscripciones": {
+    "en": "one-time payment, no subscriptions",
+    "pt": "pagamento único, sem assinaturas"
+  },
+  "Instalable": {
+    "en": "Installable",
+    "pt": "Instalável"
+  },
+  "en Android, iPhone y computadora": {
+    "en": "on Android, iPhone and desktop",
+    "pt": "no Android, iPhone e computador"
+  },
+  "AquaControl: dashboard ejecutivo con ventas, producción e inventario del día": {
+    "en": "AquaControl: executive dashboard with the day's sales, production and inventory",
+    "pt": "AquaControl: dashboard executivo com vendas, produção e estoque do dia"
+  },
+  "Distribuidora: dashboard con ventas, créditos y gráfica de tendencia": {
+    "en": "Distribution: dashboard with sales, credit and trend chart",
+    "pt": "Distribuidora: dashboard com vendas, crédito e gráfico de tendência"
+  },
+  "Hola, me interesa una consultoría estratégica con Nadrika": {
+    "en": "Hi, I am interested in a strategy consultation with Nadrika",
+    "pt": "Olá, tenho interesse em uma consultoria estratégica com a Nadrika"
+  },
+  "Cuéntanos qué necesitas ordenar.": {
+    "en": "Tell us what you need to fix.",
+    "pt": "Conte o que você precisa organizar."
+  },
+  "Tres preguntas, menos de un minuto. Verás qué incluiría tu sistema y podrás enviárnoslo por WhatsApp.": {
+    "en": "Three questions, under a minute. You will see what your system would include and can send it to us on WhatsApp.",
+    "pt": "Três perguntas, menos de um minuto. Você verá o que seu sistema incluiria e poderá nos enviar pelo WhatsApp."
+  },
+  "¿Qué quieres mejorar?": {
+    "en": "What do you want to improve?",
+    "pt": "O que você quer melhorar?"
+  },
+  "Elige todas las que apliquen.": {
+    "en": "Choose all that apply.",
+    "pt": "Escolha todas as que se aplicam."
+  },
+  "Ventas e inventario": {
+    "en": "Sales and inventory",
+    "pt": "Vendas e estoque"
+  },
+  "Vender, cobrar y saber qué hay en existencia": {
+    "en": "Sell, collect and know what is in stock",
+    "pt": "Vender, cobrar e saber o que há em estoque"
+  },
+  "Rutas y entregas": {
+    "en": "Routes and deliveries",
+    "pt": "Rotas e entregas"
+  },
+  "Repartir, producir y dar seguimiento": {
+    "en": "Deliver, produce and follow up",
+    "pt": "Entregar, produzir e acompanhar"
+  },
+  "Citas y servicios": {
+    "en": "Appointments and services",
+    "pt": "Agenda e serviços"
+  },
+  "Agendar, atender y pagar comisiones": {
+    "en": "Schedule, serve and pay commissions",
+    "pt": "Agendar, atender e pagar comissões"
+  },
+  "Pagos y crédito": {
+    "en": "Payments and credit",
+    "pt": "Pagamentos e crédito"
+  },
+  "Mover dinero con control y límites": {
+    "en": "Move money with controls and limits",
+    "pt": "Movimentar dinheiro com controle e limites"
+  },
+  "Reportes para dirección": {
+    "en": "Management reports",
+    "pt": "Relatórios para a gestão"
+  },
+  "Ver el negocio completo en una pantalla": {
+    "en": "See the whole business on one screen",
+    "pt": "Ver o negócio inteiro em uma tela"
+  },
+  "WhatsApp con IA": {
+    "en": "WhatsApp with AI",
+    "pt": "WhatsApp com IA"
+  },
+  "Responder y vender sin estar pegado al teléfono": {
+    "en": "Reply and sell without being glued to the phone",
+    "pt": "Responder e vender sem ficar preso ao telefone"
+  },
+  "¿Cómo lo manejan hoy?": {
+    "en": "How do you handle it today?",
+    "pt": "Como vocês fazem hoje?"
+  },
+  "Excel o cuadernos": {
+    "en": "Spreadsheets or notebooks",
+    "pt": "Planilhas ou cadernos"
+  },
+  "Un sistema que se quedó corto": {
+    "en": "A system we have outgrown",
+    "pt": "Um sistema que ficou limitado"
+  },
+  "Varios sistemas separados": {
+    "en": "Several separate systems",
+    "pt": "Vários sistemas separados"
+  },
+  "Empezamos de cero": {
+    "en": "We are starting from scratch",
+    "pt": "Começamos do zero"
+  },
+  "¿Para cuándo lo necesitas?": {
+    "en": "When do you need it?",
+    "pt": "Para quando você precisa?"
+  },
+  "Lo antes posible": {
+    "en": "As soon as possible",
+    "pt": "O quanto antes"
+  },
+  "En 1 a 3 meses": {
+    "en": "In 1 to 3 months",
+    "pt": "Em 1 a 3 meses"
+  },
+  "Más adelante": {
+    "en": "Later on",
+    "pt": "Mais adiante"
+  },
+  "Solo estoy explorando": {
+    "en": "Just exploring",
+    "pt": "Só estou pesquisando"
+  },
+  "Tu sistema incluiría": {
+    "en": "Your system would include",
+    "pt": "Seu sistema incluiria"
+  },
+  "Ventas al contado y crédito, cuentas por cobrar, precios por tipo de cliente, existencias por presentación y alertas de stock.": {
+    "en": "Cash and credit sales, accounts receivable, pricing by customer type, stock by package size and low-stock alerts.",
+    "pt": "Vendas à vista e a prazo, contas a receber, preços por tipo de cliente, estoque por apresentação e alertas de reposição."
+  },
+  "Rutas de reparto, entregas con seguimiento, producción y control de materia prima para distribuidoras, mayoristas y plantas.": {
+    "en": "Delivery routes, tracked deliveries, production and raw material control for distributors, wholesalers and plants.",
+    "pt": "Rotas de entrega, entregas com acompanhamento, produção e controle de matéria-prima para distribuidoras, atacadistas e fábricas."
+  },
+  "Citas por bloque, atención sin cita, comandas con propinas y liquidación de comisiones para negocios de servicios.": {
+    "en": "Time-slot appointments, walk-ins, service tickets with tips and commission payouts for service businesses.",
+    "pt": "Agendamento por horário, atendimento sem hora marcada, comandas com gorjetas e cálculo de comissões para negócios de serviços."
+  },
+  "Billetera digital con envíos entre usuarios, límites configurables, verificación por PIN y panel de cumplimiento.": {
+    "en": "Digital wallet with transfers between users, configurable limits, PIN verification and a compliance dashboard.",
+    "pt": "Carteira digital com transferências entre usuários, limites configuráveis, verificação por PIN e painel de conformidade."
+  },
+  "Indicadores en tiempo real para gerencia, reportes exportables a Excel y PDF, planillas y control de gastos mensual.": {
+    "en": "Real-time indicators for management, reports exportable to Excel and PDF, payroll and monthly expense control.",
+    "pt": "Indicadores em tempo real para a gestão, relatórios exportáveis para Excel e PDF, folha de pagamento e controle mensal de despesas."
+  },
+  "Atención y ventas automatizadas por WhatsApp, integradas con tu catálogo, tus clientes y tus pedidos.": {
+    "en": "Automated service and sales on WhatsApp, integrated with your catalog, customers and orders.",
+    "pt": "Atendimento e vendas automatizados pelo WhatsApp, integrados ao seu catálogo, clientes e pedidos."
+  },
+  "Elige al menos un área para ver tu propuesta inicial.": {
+    "en": "Choose at least one area to see your starting plan.",
+    "pt": "Escolha pelo menos uma área para ver sua proposta inicial."
+  },
+  "Desde el plan Proceso, pasamos tus datos al sistema para que no empieces de cero.": {
+    "en": "From the Process plan up, we move your data into the system so you don't start from scratch.",
+    "pt": "A partir do plano Processo, passamos seus dados para o sistema para você não começar do zero."
+  },
+  "Revisamos qué conservar y qué reemplazar antes de programar.": {
+    "en": "We review what to keep and what to replace before writing code.",
+    "pt": "Analisamos o que manter e o que substituir antes de programar."
+  },
+  "Definimos una sola fuente de datos para toda la empresa.": {
+    "en": "We define a single source of data for the whole company.",
+    "pt": "Definimos uma única fonte de dados para toda a empresa."
+  },
+  "Definimos contigo la primera versión, solo con lo esencial.": {
+    "en": "We define the first version with you, with only the essentials.",
+    "pt": "Definimos com você a primeira versão, só com o essencial."
+  },
+  "Ya funciona en": {
+    "en": "Already running in",
+    "pt": "Já funciona em"
+  },
+  "Salones de Belleza": {
+    "en": "Beauty Salons",
+    "pt": "Salões de Beleza"
+  },
+  "En desarrollo": {
+    "en": "In development",
+    "pt": "Em desenvolvimento"
+  },
+  "Nadrika AI Sales": null,
+  "Enviar por WhatsApp": {
+    "en": "Send on WhatsApp",
+    "pt": "Enviar pelo WhatsApp"
+  },
+  "Desde Q1,200 · 60 días de soporte incluidos": {
+    "en": "From GTQ 1,200 · 60 days of support included",
+    "pt": "A partir de GTQ 1.200 · 60 dias de suporte incluídos"
+  },
+  "Se abre WhatsApp con tu resumen escrito. Tú decides si lo envías.": {
+    "en": "WhatsApp opens with your summary written. You decide whether to send it.",
+    "pt": "O WhatsApp abre com seu resumo escrito. Você decide se envia."
+  },
+  "Hola, quiero cotizar un sistema a medida con Nadrika.": {
+    "en": "Hi, I would like a quote for a custom system from Nadrika.",
+    "pt": "Olá, gostaria de um orçamento para um sistema sob medida com a Nadrika."
+  },
+  "Quiero mejorar:": {
+    "en": "I want to improve:",
+    "pt": "Quero melhorar:"
+  },
+  "Hoy lo manejamos con:": {
+    "en": "How we handle it today:",
+    "pt": "Como fazemos hoje:"
+  },
+  "Lo necesito:": {
+    "en": "When I need it:",
+    "pt": "Preciso para:"
+  },
+  "¿Cuánto cuesta?": {
+    "en": "How much does it cost?",
+    "pt": "Quanto custa?"
+  },
+  "Desde Q1,200 en un pago único, con IVA incluido. La nube y el soporte adicional se detallan aparte en tu propuesta.": {
+    "en": "From GTQ 1,200 (Guatemalan quetzales) as a one-time payment, VAT included. Cloud and additional support are itemized separately in your proposal.",
+    "pt": "A partir de GTQ 1.200 (quetzais guatemaltecos) em pagamento único, com IVA incluído. A nuvem e o suporte adicional são detalhados à parte na sua proposta."
+  },
+  "¿Cómo sé que avanza?": {
+    "en": "How do I know it is moving forward?",
+    "pt": "Como sei que está avançando?"
+  },
+  "Construimos por fases con entregas que puedes probar, no solo informes.": {
+    "en": "We build in phases with deliveries you can try, not just status reports.",
+    "pt": "Construímos por fases com entregas que você pode testar, não só relatórios."
+  },
+  "¿Quién me responde?": {
+    "en": "Who is accountable to me?",
+    "pt": "Com quem eu falo?"
+  },
+  "Un solo responsable, desde la primera reunión hasta la puesta en marcha.": {
+    "en": "One point of contact, from the first meeting to launch.",
+    "pt": "Um só responsável, da primeira reunião até a entrada em operação."
+  },
+  "¿Qué pasa con mis datos?": {
+    "en": "What happens to my data?",
+    "pt": "O que acontece com meus dados?"
+  },
+  "La migración al sistema nuevo está incluida desde el plan Proceso. Cada persona ve solo lo que su rol permite.": {
+    "en": "Migration to the new system is included from the Process plan up. Each person sees only what their role allows.",
+    "pt": "A migração para o novo sistema está incluída a partir do plano Processo. Cada pessoa vê apenas o que sua função permite."
+  },
+  "¿El código es mío?": {
+    "en": "Do I own the code?",
+    "pt": "O código é meu?"
+  },
+  "Si lo solicitas, el código queda a nombre de tu empresa, con su documentación.": {
+    "en": "On request, the code is transferred to your company, with its documentation.",
+    "pt": "Se você solicitar, o código fica em nome da sua empresa, com a documentação."
+  },
+  "¿Y después de la entrega?": {
+    "en": "What about after delivery?",
+    "pt": "E depois da entrega?"
+  },
+  "Incluye 60 días de soporte desde que el sistema entra en producción. Cubre la corrección de errores; las funciones nuevas se cotizan aparte.": {
+    "en": "It includes 60 days of support from the day the system goes live. It covers bug fixes; new features are quoted separately.",
+    "pt": "Inclui 60 dias de suporte a partir da entrada do sistema em produção. Cobre a correção de erros; novas funções são orçadas à parte."
+  },
+  "Filosofía": {
+    "en": "Philosophy",
+    "pt": "Filosofia"
+  },
+  "No desarrollamos aplicaciones.": {
+    "en": "We don't build apps.",
+    "pt": "Não desenvolvemos aplicativos."
+  },
+  "Diseñamos infraestructura.": {
+    "en": "We design infrastructure.",
+    "pt": "Projetamos infraestrutura."
+  },
+  "Una plataforma debe nacer con visión de escalabilidad, seguridad y monetización. Cada decisión técnica es una decisión de negocio.": {
+    "en": "A platform must be born with scalability, security and monetization in mind. Every technical decision is a business decision.",
+    "pt": "Uma plataforma deve nascer com visão de escalabilidade, segurança e monetização. Cada decisão técnica é uma decisão de negócio."
+  },
+  "Arquitectura antes que interfaz": {
+    "en": "Architecture before interface",
+    "pt": "Arquitetura antes da interface"
+  },
+  "Primero definimos la estructura de datos y los permisos. Después diseñamos la experiencia sobre una base que no se rompe.": {
+    "en": "First we define the data structure and permissions. Then we design the experience on a foundation that holds.",
+    "pt": "Primeiro definimos a estrutura de dados e as permissões. Depois projetamos a experiência sobre uma base sólida."
+  },
+  "Escalabilidad desde el día uno": {
+    "en": "Scalability from day one",
+    "pt": "Escalabilidade desde o primeiro dia"
+  },
+  "Cada componente está pensado para crecer en usuarios, sucursales y volumen sin reescribir el sistema.": {
+    "en": "Every component is designed to grow in users, branches and volume without rewriting the system.",
+    "pt": "Cada componente é pensado para crescer em usuários, filiais e volume sem reescrever o sistema."
+  },
+  "Multiempresa nativo": {
+    "en": "Natively multi-tenant",
+    "pt": "Multiempresa por natureza"
+  },
+  "Una sola instancia atiende a varias empresas, cada una en su propio espacio aislado y seguro.": {
+    "en": "A single instance serves several companies, each in its own isolated, secure space.",
+    "pt": "Uma única instância atende várias empresas, cada uma em seu próprio espaço isolado e seguro."
+  },
+  "Infraestructura serverless": {
+    "en": "Serverless infrastructure",
+    "pt": "Infraestrutura serverless"
+  },
+  "Sin servidores que mantener. El sistema escala solo y el costo de nube sigue al uso real.": {
+    "en": "No servers to maintain. The system scales on its own and cloud costs follow actual use.",
+    "pt": "Sem servidores para manter. O sistema escala sozinho e o custo de nuvem acompanha o uso real."
+  },
+  "Diseño modular": {
+    "en": "Modular design",
+    "pt": "Design modular"
+  },
+  "Activamos solo los módulos que tu operación necesita y agregamos nuevos sin tocar el núcleo.": {
+    "en": "We enable only the modules your operation needs and add new ones without touching the core.",
+    "pt": "Ativamos apenas os módulos de que sua operação precisa e adicionamos novos sem mexer no núcleo."
+  },
+  "Pensado para el celular": {
+    "en": "Designed for mobile",
+    "pt": "Pensado para o celular"
+  },
+  "Tu equipo trabaja desde el teléfono en ruta, en piso de venta o en la oficina, con la misma información.": {
+    "en": "Your team works from their phones on the road, on the sales floor or in the office, with the same information.",
+    "pt": "Sua equipe trabalha pelo celular na rua, na loja ou no escritório, com as mesmas informações."
+  },
+  "Plataformas desarrolladas y en producción.": {
+    "en": "Platforms built and in production.",
+    "pt": "Plataformas desenvolvidas e em produção."
+  },
+  "Cuatro soluciones verticales funcionando hoy con empresas reales. Las capturas son de los sistemas en uso.": {
+    "en": "Four vertical solutions running today with real companies. The screenshots come from the live systems, in Spanish.",
+    "pt": "Quatro soluções verticais funcionando hoje com empresas reais. As capturas são dos sistemas em uso, em espanhol."
+  },
+  "En producción": {
+    "en": "In production",
+    "pt": "Em produção"
+  },
+  "Multiempresa": {
+    "en": "Multi-tenant",
+    "pt": "Multiempresa"
+  },
+  "PWA": null,
+  "Sistema de gestión para purificadoras de agua": {
+    "en": "Management system for water purification companies",
+    "pt": "Sistema de gestão para purificadoras de água"
+  },
+  "Reemplaza los cuadernos con una plataforma que controla rutas, ventas, créditos, producción, gastos y comisiones desde cualquier dispositivo.": {
+    "en": "Replaces notebooks with a platform that controls routes, sales, credit, production, expenses and commissions from any device.",
+    "pt": "Substitui os cadernos por uma plataforma que controla rotas, vendas, crédito, produção, despesas e comissões em qualquer dispositivo."
+  },
+  "Dashboard ejecutivo en tiempo real": {
+    "en": "Real-time executive dashboard",
+    "pt": "Dashboard executivo em tempo real"
+  },
+  "Ventas al contado y crédito con cobros": {
+    "en": "Cash and credit sales with collections",
+    "pt": "Vendas à vista e a prazo com cobrança"
+  },
+  "Producción, inventario y materia prima": {
+    "en": "Production, inventory and raw materials",
+    "pt": "Produção, estoque e matéria-prima"
+  },
+  "Gastos, donaciones y rutas de reparto": {
+    "en": "Expenses, donations and delivery routes",
+    "pt": "Despesas, doações e rotas de entrega"
+  },
+  "Precios por tipo de cliente A, B y C": {
+    "en": "Pricing by customer type A, B and C",
+    "pt": "Preços por tipo de cliente A, B e C"
+  },
+  "Multisucursal": {
+    "en": "Multi-branch",
+    "pt": "Várias filiais"
+  },
+  "Conocer AquaControl": {
+    "en": "Discover AquaControl",
+    "pt": "Conhecer o AquaControl"
+  },
+  "Solicitar acceso a la demo": {
+    "en": "Request demo access",
+    "pt": "Solicitar acesso à demonstração"
+  },
+  "Vitaleza · producción": {
+    "en": "Vitaleza · production",
+    "pt": "Vitaleza · produção"
+  },
+  "carrusel": {
+    "en": "carousel",
+    "pt": "carrossel"
+  },
+  "Capturas de AquaControl": {
+    "en": "AquaControl screenshots",
+    "pt": "Capturas do AquaControl"
+  },
+  "AquaControl: menú de módulos de la plataforma": {
+    "en": "AquaControl: platform module menu",
+    "pt": "AquaControl: menu de módulos da plataforma"
+  },
+  "AquaControl: catálogo de productos y precios": {
+    "en": "AquaControl: product catalog and prices",
+    "pt": "AquaControl: catálogo de produtos e preços"
+  },
+  "AquaControl: registro de donaciones": {
+    "en": "AquaControl: donation records",
+    "pt": "AquaControl: registro de doações"
+  },
+  "AquaControl: control de gastos": {
+    "en": "AquaControl: expense control",
+    "pt": "AquaControl: controle de despesas"
+  },
+  "Captura anterior": {
+    "en": "Previous screenshot",
+    "pt": "Captura anterior"
+  },
+  "Captura siguiente": {
+    "en": "Next screenshot",
+    "pt": "Próxima captura"
+  },
+  "Hola, quiero acceso a las pruebas de AquaControl": {
+    "en": "Hi, I would like access to the AquaControl demo",
+    "pt": "Olá, gostaria de acesso à demonstração do AquaControl"
+  },
+  "Servicios": {
+    "en": "Services",
+    "pt": "Serviços"
+  },
+  "Sistema de administración para salones y spas": {
+    "en": "Management system for salons and spas",
+    "pt": "Sistema de gestão para salões e spas"
+  },
+  "Agenda, comandas, cobros, comisiones y paquetes prepagados centralizados y disponibles en cualquier dispositivo.": {
+    "en": "Appointments, service tickets, payments, commissions and prepaid packages, centralized and available on any device.",
+    "pt": "Agenda, comandas, pagamentos, comissões e pacotes pré-pagos centralizados e disponíveis em qualquer dispositivo."
+  },
+  "Ingresos del día, semana y mes": {
+    "en": "Daily, weekly and monthly revenue",
+    "pt": "Receita do dia, da semana e do mês"
+  },
+  "Citas por bloques y atención sin cita": {
+    "en": "Time-slot appointments and walk-ins",
+    "pt": "Agenda por horário e atendimento sem hora marcada"
+  },
+  "Comandas con subtotales y propinas": {
+    "en": "Service tickets with subtotals and tips",
+    "pt": "Comandas com subtotais e gorjetas"
+  },
+  "Inventario por categoría y stock": {
+    "en": "Inventory by category and stock level",
+    "pt": "Estoque por categoria e quantidade"
+  },
+  "Gastos mensuales con promedios": {
+    "en": "Monthly expenses with averages",
+    "pt": "Despesas mensais com médias"
+  },
+  "Comisiones por estilista": {
+    "en": "Commissions per stylist",
+    "pt": "Comissões por profissional"
+  },
+  "Elua Salón · producción": {
+    "en": "Elua Salón · production",
+    "pt": "Elua Salón · produção"
+  },
+  "Capturas de Salones de Belleza": {
+    "en": "Beauty Salons screenshots",
+    "pt": "Capturas do Salões de Beleza"
+  },
+  "Salones: dashboard ejecutivo con ingresos del día": {
+    "en": "Salons: executive dashboard with the day's revenue",
+    "pt": "Salões: dashboard executivo com a receita do dia"
+  },
+  "Salones: agenda de citas": {
+    "en": "Salons: appointment calendar",
+    "pt": "Salões: agenda de atendimentos"
+  },
+  "Salones: comandas con estado y propinas": {
+    "en": "Salons: service tickets with status and tips",
+    "pt": "Salões: comandas com status e gorjetas"
+  },
+  "Salones: inventario de productos": {
+    "en": "Salons: product inventory",
+    "pt": "Salões: estoque de produtos"
+  },
+  "Salones: gastos del mes": {
+    "en": "Salons: monthly expenses",
+    "pt": "Salões: despesas do mês"
+  },
+  "Hola, quiero acceso a las pruebas de Salones de Belleza": {
+    "en": "Hi, I would like access to the Beauty Salons demo",
+    "pt": "Olá, gostaria de acesso à demonstração do Salões de Beleza"
+  },
+  "Software para distribuidoras y mayoristas": {
+    "en": "Software for distributors and wholesalers",
+    "pt": "Software para distribuidoras e atacadistas"
+  },
+  "Ventas, inventario, créditos, entregas con GPS, planillas y reportes exportables, instalable directo en el celular del equipo.": {
+    "en": "Sales, inventory, credit, GPS deliveries, payroll and exportable reports, installable directly on your team's phones.",
+    "pt": "Vendas, estoque, crédito, entregas com GPS, folha de pagamento e relatórios exportáveis, instalável direto no celular da equipe."
+  },
+  "Ventas, créditos y tendencia": {
+    "en": "Sales, credit and trends",
+    "pt": "Vendas, crédito e tendência"
+  },
+  "Inventario con presentaciones y alertas": {
+    "en": "Inventory by package size with alerts",
+    "pt": "Estoque por apresentação com alertas"
+  },
+  "Detalle de crédito por cliente": {
+    "en": "Credit detail per customer",
+    "pt": "Detalhe de crédito por cliente"
+  },
+  "Reportes a Excel y PDF": {
+    "en": "Excel and PDF reports",
+    "pt": "Relatórios em Excel e PDF"
+  },
+  "Planillas, puestos y pagos": {
+    "en": "Payroll, positions and payments",
+    "pt": "Folha de pagamento, cargos e pagamentos"
+  },
+  "Entregas con ubicación": {
+    "en": "Deliveries with location",
+    "pt": "Entregas com localização"
+  },
+  "Distribuidora · producción": {
+    "en": "Distribution · production",
+    "pt": "Distribuidora · produção"
+  },
+  "Capturas de Distribuidora SaaS": {
+    "en": "Distribution SaaS screenshots",
+    "pt": "Capturas do Distribuidora SaaS"
+  },
+  "Distribuidora: inventario por presentación": {
+    "en": "Distribution: inventory by package size",
+    "pt": "Distribuidora: estoque por apresentação"
+  },
+  "Distribuidora: registro de ventas": {
+    "en": "Distribution: sales records",
+    "pt": "Distribuidora: registro de vendas"
+  },
+  "Distribuidora: reportes exportables": {
+    "en": "Distribution: exportable reports",
+    "pt": "Distribuidora: relatórios exportáveis"
+  },
+  "Distribuidora: planillas y pagos": {
+    "en": "Distribution: payroll and payments",
+    "pt": "Distribuidora: folha de pagamento e pagamentos"
+  },
+  "Hola, quiero acceso a las pruebas de Distribuidora SaaS": {
+    "en": "Hi, I would like access to the Distribution SaaS demo",
+    "pt": "Olá, gostaria de acesso à demonstração do Distribuidora SaaS"
+  },
+  "Quetzales": {
+    "en": "Quetzales",
+    "pt": "Quetzais"
+  },
+  "Billetera digital para el mercado guatemalteco": {
+    "en": "Digital wallet for the Guatemalan market",
+    "pt": "Carteira digital para o mercado guatemalteco"
+  },
+  "Envíos P2P instantáneos en Quetzales con verificación por PIN, notificaciones en tiempo real y controles de cumplimiento regulatorio integrados.": {
+    "en": "Instant P2P transfers in quetzales with PIN verification, real-time notifications and built-in regulatory compliance controls.",
+    "pt": "Transferências P2P instantâneas em quetzais com verificação por PIN, notificações em tempo real e controles de conformidade regulatória integrados."
+  },
+  "Saldo en tiempo real con límites visibles": {
+    "en": "Real-time balance with visible limits",
+    "pt": "Saldo em tempo real com limites visíveis"
+  },
+  "Envíos instantáneos sin comisión": {
+    "en": "Instant transfers with no fees",
+    "pt": "Transferências instantâneas sem taxa"
+  },
+  "PIN cifrado y verificación de correo": {
+    "en": "Encrypted PIN and email verification",
+    "pt": "PIN criptografado e verificação de e-mail"
+  },
+  "Panel de usuarios, saldos y transacciones": {
+    "en": "Dashboard for users, balances and transactions",
+    "pt": "Painel de usuários, saldos e transações"
+  },
+  "Límites regulatorios por usuario": {
+    "en": "Regulatory limits per user",
+    "pt": "Limites regulatórios por usuário"
+  },
+  "Disponible 24/7": {
+    "en": "Available 24/7",
+    "pt": "Disponível 24/7"
+  },
+  "WalletApp · producción": {
+    "en": "WalletApp · production",
+    "pt": "WalletApp · produção"
+  },
+  "IA · WhatsApp": {
+    "en": "AI · WhatsApp",
+    "pt": "IA · WhatsApp"
+  },
+  "Un vendedor con inteligencia artificial que atiende tu WhatsApp Business: responde, recomienda productos de tu catálogo, toma el pedido y lo deja registrado para pago contra entrega. Cada negocio conecta su propio número.": {
+    "en": "An AI salesperson for your WhatsApp Business: it replies, recommends products from your catalog, takes the order and records it for cash on delivery. Each business connects its own number.",
+    "pt": "Um vendedor com inteligência artificial para o seu WhatsApp Business: responde, recomenda produtos do seu catálogo, recebe o pedido e o deixa registrado para pagamento na entrega. Cada negócio conecta o próprio número."
+  },
+  "Unirme a la lista de espera": {
+    "en": "Join the waiting list",
+    "pt": "Entrar na lista de espera"
+  },
+  "Capturas de WalletApp": {
+    "en": "WalletApp screenshots",
+    "pt": "Capturas do WalletApp"
+  },
+  "WalletApp: inicio con saldo disponible": {
+    "en": "WalletApp: home with available balance",
+    "pt": "WalletApp: início com saldo disponível"
+  },
+  "WalletApp: billetera y límites": {
+    "en": "WalletApp: wallet and limits",
+    "pt": "WalletApp: carteira e limites"
+  },
+  "WalletApp: perfil de usuario": {
+    "en": "WalletApp: user profile",
+    "pt": "WalletApp: perfil do usuário"
+  },
+  "WalletApp: panel administrativo de transacciones": {
+    "en": "WalletApp: transaction admin panel",
+    "pt": "WalletApp: painel administrativo de transações"
+  },
+  "WalletApp: panel administrativo de usuarios": {
+    "en": "WalletApp: user admin panel",
+    "pt": "WalletApp: painel administrativo de usuários"
+  },
+  "Hola, quiero acceso a las pruebas de WalletApp": {
+    "en": "Hi, I would like access to the WalletApp demo",
+    "pt": "Olá, gostaria de acesso à demonstração do WalletApp"
+  },
+  "Hola, quiero unirme a la lista de espera de Nadrika AI Sales": {
+    "en": "Hi, I would like to join the Nadrika AI Sales waiting list",
+    "pt": "Olá, gostaria de entrar na lista de espera do Nadrika AI Sales"
+  },
+  "Precios claros desde el inicio.": {
+    "en": "Clear pricing from the start.",
+    "pt": "Preços claros desde o início."
+  },
+  "Un pago único por el desarrollo. Empieza con lo que necesitas hoy y agrega módulos cuando crezcas.": {
+    "en": "One payment for development. Start with what you need today and add modules as you grow.",
+    "pt": "Um pagamento único pelo desenvolvimento. Comece com o que você precisa hoje e adicione módulos quando crescer."
+  },
+  "Inicial": {
+    "en": "Starter",
+    "pt": "Inicial"
+  },
+  "Un módulo para dejar el cuaderno.": {
+    "en": "One module to replace the notebook.",
+    "pt": "Um módulo para deixar o caderno."
+  },
+  "Desde": {
+    "en": "From",
+    "pt": "A partir de"
+  },
+  "Q1,200": {
+    "en": "GTQ 1,200",
+    "pt": "GTQ 1.200"
+  },
+  "Un módulo: ventas, inventario, citas o gastos": {
+    "en": "One module: sales, inventory, appointments or expenses",
+    "pt": "Um módulo: vendas, estoque, agenda ou despesas"
+  },
+  "Hasta 5 usuarios y 1 administrador": {
+    "en": "Up to 5 users and 1 administrator",
+    "pt": "Até 5 usuários e 1 administrador"
+  },
+  "Cotizar": {
+    "en": "Get a quote",
+    "pt": "Pedir orçamento"
+  },
+  "Un proceso completo, de principio a fin.": {
+    "en": "One complete process, end to end.",
+    "pt": "Um processo completo, do início ao fim."
+  },
+  "Q6,300": {
+    "en": "GTQ 6,300",
+    "pt": "GTQ 6.300"
+  },
+  "Varios módulos conectados entre sí": {
+    "en": "Several connected modules",
+    "pt": "Vários módulos conectados entre si"
+  },
+  "Permisos según el rol de cada persona": {
+    "en": "Permissions based on each person's role",
+    "pt": "Permissões conforme a função de cada pessoa"
+  },
+  "Reportes del proceso": {
+    "en": "Process reports",
+    "pt": "Relatórios do processo"
+  },
+  "Migración de tus datos actuales": {
+    "en": "Migration of your current data",
+    "pt": "Migração dos seus dados atuais"
+  },
+  "Empresa": {
+    "en": "Business",
+    "pt": "Empresa"
+  },
+  "El sistema de toda tu operación.": {
+    "en": "The system for your whole operation.",
+    "pt": "O sistema de toda a sua operação."
+  },
+  "Q10,800": {
+    "en": "GTQ 10,800",
+    "pt": "GTQ 10.800"
+  },
+  "Ventas, inventario, créditos y entregas": {
+    "en": "Sales, inventory, credit and deliveries",
+    "pt": "Vendas, estoque, crédito e entregas"
+  },
+  "Dashboard para dirección": {
+    "en": "Management dashboard",
+    "pt": "Dashboard para a gestão"
+  },
+  "Plataforma": {
+    "en": "Platform",
+    "pt": "Plataforma"
+  },
+  "Para varias sucursales, empresas o clientes.": {
+    "en": "For multiple branches, companies or clients.",
+    "pt": "Para várias filiais, empresas ou clientes."
+  },
+  "Q54,000": {
+    "en": "GTQ 54,000",
+    "pt": "GTQ 54.000"
+  },
+  "Arquitectura multiempresa": {
+    "en": "Multi-tenant architecture",
+    "pt": "Arquitetura multiempresa"
+  },
+  "Módulos que se activan por cliente": {
+    "en": "Modules enabled per client",
+    "pt": "Módulos ativados por cliente"
+  },
+  "Panel de administración general": {
+    "en": "Global administration panel",
+    "pt": "Painel de administração geral"
+  },
+  "Todos incluyen": {
+    "en": "All plans include",
+    "pt": "Todos incluem"
+  },
+  "instalación en celular y computadora, y 60 días de soporte desde la puesta en producción. Si lo solicitas, el código queda a nombre de tu empresa.": {
+    "en": "installation on mobile and desktop, and 60 days of support from go-live. On request, the code is transferred to your company.",
+    "pt": "instalação no celular e no computador e 60 dias de suporte a partir da entrada em produção. Se você solicitar, o código fica em nome da sua empresa."
+  },
+  "Precios iniciales en quetzales, con IVA incluido. El precio final se define por escrito según el alcance, antes de empezar. La nube, la integración con factura electrónica (FEL) y el soporte adicional se detallan aparte.": {
+    "en": "Starting prices in Guatemalan quetzales (GTQ), VAT included. The final price is set in writing according to scope, before we start. Cloud, integration with Guatemalan electronic invoicing (FEL) and additional support are itemized separately.",
+    "pt": "Preços iniciais em quetzais guatemaltecos (GTQ), com IVA incluído. O preço final é definido por escrito conforme o escopo, antes de começar. A nuvem, a integração com a fatura eletrônica da Guatemala (FEL) e o suporte adicional são detalhados à parte."
+  },
+  "Hola, me interesa el plan Inicial de Nadrika.": {
+    "en": "Hi, I am interested in the Nadrika Starter plan.",
+    "pt": "Olá, tenho interesse no plano Inicial da Nadrika."
+  },
+  "Hola, me interesa el plan Proceso de Nadrika.": {
+    "en": "Hi, I am interested in the Nadrika Process plan.",
+    "pt": "Olá, tenho interesse no plano Processo da Nadrika."
+  },
+  "Hola, me interesa el plan Empresa de Nadrika.": {
+    "en": "Hi, I am interested in the Nadrika Business plan.",
+    "pt": "Olá, tenho interesse no plano Empresa da Nadrika."
+  },
+  "Hola, me interesa el plan Plataforma de Nadrika.": {
+    "en": "Hi, I am interested in the Nadrika Platform plan.",
+    "pt": "Olá, tenho interesse no plano Plataforma da Nadrika."
+  },
+  "La firma que construye la infraestructura detrás de las empresas que crecen.": {
+    "en": "The firm that builds the infrastructure behind growing companies.",
+    "pt": "A empresa que constrói a infraestrutura por trás das empresas que crescem."
+  },
+  "No somos una agencia de sitios web ni un freelancer aislado. Trabajamos con un número limitado de empresas para entregar plataformas que duran.": {
+    "en": "We are not a web design agency or a lone freelancer. We work with a limited number of companies to deliver platforms that last.",
+    "pt": "Não somos uma agência de sites nem um freelancer isolado. Trabalhamos com um número limitado de empresas para entregar plataformas que duram."
+  },
+  "Criterio": {
+    "en": "Criterion",
+    "pt": "Critério"
+  },
+  "Agencia web": {
+    "en": "Web agency",
+    "pt": "Agência web"
+  },
+  "Freelancer": null,
+  "ERP corporativo": {
+    "en": "Corporate ERP",
+    "pt": "ERP corporativo"
+  },
+  "Qué entrega": {
+    "en": "What you get",
+    "pt": "O que entrega"
+  },
+  "Plataforma operativa con arquitectura propia": {
+    "en": "Working platform with its own architecture",
+    "pt": "Plataforma operacional com arquitetura própria"
+  },
+  "Sitio web o app de presentación": {
+    "en": "Website or showcase app",
+    "pt": "Site ou aplicativo de apresentação"
+  },
+  "Código para una necesidad puntual": {
+    "en": "Code for a specific need",
+    "pt": "Código para uma necessidade pontual"
+  },
+  "Software estándar que se configura": {
+    "en": "Standard software that gets configured",
+    "pt": "Software padrão que é configurado"
+  },
+  "Arquitectura multiempresa y por roles": {
+    "en": "Multi-tenant, role-based architecture",
+    "pt": "Arquitetura multiempresa e por função"
+  },
+  "Desde el primer día": {
+    "en": "From day one",
+    "pt": "Desde o primeiro dia"
+  },
+  "Poco común": {
+    "en": "Uncommon",
+    "pt": "Pouco comum"
+  },
+  "Depende de la persona": {
+    "en": "Depends on the person",
+    "pt": "Depende da pessoa"
+  },
+  "Sí, con implementación extensa": {
+    "en": "Yes, with a lengthy implementation",
+    "pt": "Sim, com implementação extensa"
+  },
+  "Adaptado a procesos locales": {
+    "en": "Adapted to local processes",
+    "pt": "Adaptado a processos locais"
+  },
+  "Quetzales, crédito, rutas y planillas": {
+    "en": "Local currency, credit, routes and payroll",
+    "pt": "Moeda local, crédito, rotas e folha de pagamento"
+  },
+  "Parcial": {
+    "en": "Partial",
+    "pt": "Parcial"
+  },
+  "Requiere consultoría adicional": {
+    "en": "Requires additional consulting",
+    "pt": "Exige consultoria adicional"
+  },
+  "Modelo de cobro": {
+    "en": "Pricing model",
+    "pt": "Modelo de cobrança"
+  },
+  "Pago único, sin suscripción obligatoria": {
+    "en": "One-time payment, no mandatory subscription",
+    "pt": "Pagamento único, sem assinatura obrigatória"
+  },
+  "Por proyecto": {
+    "en": "Per project",
+    "pt": "Por projeto"
+  },
+  "Por hora o proyecto": {
+    "en": "Hourly or per project",
+    "pt": "Por hora ou projeto"
+  },
+  "Licencias recurrentes": {
+    "en": "Recurring licenses",
+    "pt": "Licenças recorrentes"
+  },
+  "Uso desde el celular": {
+    "en": "Mobile use",
+    "pt": "Uso no celular"
+  },
+  "PWA instalable en todas las plataformas": {
+    "en": "Installable PWA on every platform",
+    "pt": "PWA instalável em todas as plataformas"
+  },
+  "Variable": {
+    "en": "Varies",
+    "pt": "Variável"
+  },
+  "Módulos móviles aparte": {
+    "en": "Separate mobile modules",
+    "pt": "Módulos móveis à parte"
+  },
+  "Comparación de opciones de desarrollo": {
+    "en": "Comparison of development options",
+    "pt": "Comparação de opções de desenvolvimento"
+  },
+  "Arquitectura tecnológica": {
+    "en": "Technology architecture",
+    "pt": "Arquitetura tecnológica"
+  },
+  "Infraestructura moderna,": {
+    "en": "Modern infrastructure,",
+    "pt": "Infraestrutura moderna,"
+  },
+  "diseñada para crecer.": {
+    "en": "designed to grow.",
+    "pt": "projetada para crescer."
+  },
+  "Cada herramienta del stack se eligió por robustez y costo de operación, no por moda.": {
+    "en": "Every tool in the stack was chosen for robustness and operating cost, not for fashion.",
+    "pt": "Cada ferramenta da stack foi escolhida pela robustez e pelo custo de operação, não por moda."
+  },
+  "REACT 18": null,
+  "Interfaces rápidas y modulares": {
+    "en": "Fast, modular interfaces",
+    "pt": "Interfaces rápidas e modulares"
+  },
+  "Componentes reutilizables y renderizado concurrente para pantallas fluidas aun con mucha información.": {
+    "en": "Reusable components and concurrent rendering for smooth screens even with large amounts of data.",
+    "pt": "Componentes reutilizáveis e renderização concorrente para telas fluidas mesmo com muita informação."
+  },
+  "FIREBASE": null,
+  "Backend serverless de Google Cloud": {
+    "en": "Serverless backend on Google Cloud",
+    "pt": "Backend serverless do Google Cloud"
+  },
+  "Autenticación, base de datos y hosting administrados. Sin servidores propios que parchear.": {
+    "en": "Managed authentication, database and hosting. No servers of your own to patch.",
+    "pt": "Autenticação, banco de dados e hospedagem gerenciados. Sem servidores próprios para atualizar."
+  },
+  "FIRESTORE": null,
+  "Datos en tiempo real y sin conexión": {
+    "en": "Real-time and offline data",
+    "pt": "Dados em tempo real e offline"
+  },
+  "Índices compuestos y datos desnormalizados para lecturas rápidas. La app sigue funcionando sin internet y sincroniza al volver la señal.": {
+    "en": "Composite indexes and denormalized data for fast reads. The app keeps working without internet and syncs when the signal returns.",
+    "pt": "Índices compostos e dados desnormalizados para leituras rápidas. O aplicativo continua funcionando sem internet e sincroniza quando o sinal volta."
+  },
+  "SECURITY RULES": null,
+  "Seguridad por roles": {
+    "en": "Role-based security",
+    "pt": "Segurança por função"
+  },
+  "Reglas a nivel de documento: cada usuario ve solo lo que su rol y su empresa permiten. Cero confianza por defecto.": {
+    "en": "Document-level rules: each user sees only what their role and company allow. Zero trust by default.",
+    "pt": "Regras em nível de documento: cada usuário vê apenas o que sua função e sua empresa permitem. Confiança zero por padrão."
+  },
+  "MODULAR": null,
+  "Módulos que se activan por empresa": {
+    "en": "Modules enabled per company",
+    "pt": "Módulos ativados por empresa"
+  },
+  "Rutas, gastos, reportes o facturación se encienden según el plan de cada cliente sin desplegar otra versión.": {
+    "en": "Routes, expenses, reports or billing are switched on according to each client's plan without deploying another version.",
+    "pt": "Rotas, despesas, relatórios ou faturamento são ativados conforme o plano de cada cliente, sem publicar outra versão."
+  },
+  "Una app para todos los dispositivos": {
+    "en": "One app for every device",
+    "pt": "Um aplicativo para todos os dispositivos"
+  },
+  "Se instala desde el navegador en Android, iPhone y computadora, con actualizaciones automáticas y sin tiendas de aplicaciones.": {
+    "en": "Installs from the browser on Android, iPhone and desktop, with automatic updates and no app stores.",
+    "pt": "Instala-se pelo navegador no Android, iPhone e computador, com atualizações automáticas e sem lojas de aplicativos."
+  },
+  "Cinco etapas, un solo responsable.": {
+    "en": "Five stages, one point of responsibility.",
+    "pt": "Cinco etapas, um só responsável."
+  },
+  "Estrategia": {
+    "en": "Strategy",
+    "pt": "Estratégia"
+  },
+  "Entendemos tu operación y definimos objetivos de negocio y alcance.": {
+    "en": "We learn your operation and define business goals and scope.",
+    "pt": "Entendemos sua operação e definimos objetivos de negócio e escopo."
+  },
+  "Arquitectura": {
+    "en": "Architecture",
+    "pt": "Arquitetura"
+  },
+  "Diseñamos datos, roles, módulos y seguridad antes de programar.": {
+    "en": "We design data, roles, modules and security before writing code.",
+    "pt": "Projetamos dados, funções, módulos e segurança antes de programar."
+  },
+  "Desarrollo": {
+    "en": "Development",
+    "pt": "Desenvolvimento"
+  },
+  "Construimos por fases con entregas que puedes probar.": {
+    "en": "We build in phases, with deliveries you can try.",
+    "pt": "Construímos por fases, com entregas que você pode testar."
+  },
+  "Implementación": {
+    "en": "Launch",
+    "pt": "Implantação"
+  },
+  "Puesta en producción, migración de datos según el plan y capacitación del equipo.": {
+    "en": "Go-live, data migration depending on the plan, and team training.",
+    "pt": "Entrada em produção, migração de dados conforme o plano e treinamento da equipe."
+  },
+  "Escalamiento": {
+    "en": "Scaling",
+    "pt": "Expansão"
+  },
+  "Nuevos módulos, sucursales y empresas sobre la misma base.": {
+    "en": "New modules, branches and companies on the same foundation.",
+    "pt": "Novos módulos, filiais e empresas sobre a mesma base."
+  },
+  "Preguntas frecuentes": {
+    "en": "Frequently asked questions",
+    "pt": "Perguntas frequentes"
+  },
+  "Lo que nos preguntan antes de empezar.": {
+    "en": "What people ask us before starting.",
+    "pt": "O que nos perguntam antes de começar."
+  },
+  "Consultoría privada": {
+    "en": "Private consultation",
+    "pt": "Consultoria privada"
+  },
+  "Si tu empresa necesita una plataforma real,": {
+    "en": "If your company needs a real platform,",
+    "pt": "Se a sua empresa precisa de uma plataforma de verdade,"
+  },
+  "hablemos.": {
+    "en": "let's talk.",
+    "pt": "vamos conversar."
+  },
+  "Consultoría estratégica sin compromiso. Evaluamos tu proyecto y definimos el camino técnico.": {
+    "en": "Strategy consultation with no commitment. We assess your project and define the technical path.",
+    "pt": "Consultoria estratégica sem compromisso. Avaliamos seu projeto e definimos o caminho técnico."
+  },
+  "Agendar consultoría privada": {
+    "en": "Book a private consultation",
+    "pt": "Agendar consultoria privada"
+  },
+  "Escribir por correo": {
+    "en": "Write by email",
+    "pt": "Escrever por e-mail"
+  },
+  "WhatsApp": null,
+  "· Correo": {
+    "en": "· Email",
+    "pt": "· E-mail"
+  },
+  "projects@nadrika.com": null,
+  "Boutique tecnológica especializada en arquitectura SaaS y software a medida. De Guatemala para el mundo.": {
+    "en": "Boutique technology firm specialized in SaaS architecture and custom software. Based in Guatemala, working worldwide.",
+    "pt": "Boutique de tecnologia especializada em arquitetura SaaS e software sob medida. Da Guatemala para o mundo."
+  },
+  "Explorar": {
+    "en": "Explore",
+    "pt": "Explorar"
+  },
+  "Sistema para purificadoras": {
+    "en": "Water purification software",
+    "pt": "Sistema para purificadoras"
+  },
+  "Contacto": {
+    "en": "Contact",
+    "pt": "Contato"
+  },
+  "WhatsApp +502 4174-1369": null,
+  "Guatemala, Centroamérica": {
+    "en": "Guatemala, Central America",
+    "pt": "Guatemala, América Central"
+  },
+  "© 2026 Nadrika. Todos los derechos reservados.": {
+    "en": "© 2026 Nadrika. All rights reserved.",
+    "pt": "© 2026 Nadrika. Todos os direitos reservados."
+  },
+  "Español": null,
+  "English": null,
+  "Português": null,
+  "Hecho en Guatemala": {
+    "en": "Made in Guatemala",
+    "pt": "Feito na Guatemala"
+  },
+  "Hola, me interesa una consultoría privada con Nadrika": {
+    "en": "Hi, I am interested in a private consultation with Nadrika",
+    "pt": "Olá, tenho interesse em uma consultoria privada com a Nadrika"
+  },
+  "Consultoría Nadrika": {
+    "en": "Nadrika consultation",
+    "pt": "Consultoria Nadrika"
+  },
+  "Sistema para Purificadoras de Agua | AquaControl": {
+    "en": "Software for Water Purification Plants | AquaControl",
+    "pt": "Sistema para Purificadoras de Água | AquaControl"
+  },
+  "Sistema para purificadoras de agua: controla rutas, ventas al contado y crédito, producción, inventario y gastos desde el celular. Desde Q1,200.": {
+    "en": "Software for water purification plants: manage routes, cash and credit sales, production, inventory and expenses from your phone. From GTQ 1,200.",
+    "pt": "Sistema para purificadoras de água: controle rotas, vendas à vista e a prazo, produção, estoque e despesas pelo celular. A partir de GTQ 1.200."
+  },
+  "Rutas, ventas, créditos, producción y gastos de tu purificadora en un solo sistema, desde el celular.": {
+    "en": "Routes, sales, credit, production and expenses for your purification plant in one system, on your phone.",
+    "pt": "Rotas, vendas, crédito, produção e despesas da sua purificadora em um só sistema, pelo celular."
+  },
+  "Inicio": {
+    "en": "Home",
+    "pt": "Início"
+  },
+  "¿Cuánto cuesta AquaControl?": {
+    "en": "How much does AquaControl cost?",
+    "pt": "Quanto custa o AquaControl?"
+  },
+  "Desde Q1,200 en un pago único, con IVA incluido y licencia de uso permanente. El precio final depende de los módulos y usuarios que necesites. La nube se detalla aparte en tu propuesta.": {
+    "en": "From GTQ 1,200 (Guatemalan quetzales) as a one-time payment, VAT included, with a permanent license. The final price depends on the modules and users you need. Cloud costs are itemized separately in your proposal.",
+    "pt": "A partir de GTQ 1.200 (quetzais guatemaltecos) em pagamento único, com IVA incluído e licença de uso permanente. O preço final depende dos módulos e usuários de que você precisa. A nuvem é detalhada à parte na sua proposta."
+  },
+  "¿Tengo que comprar equipo especial?": {
+    "en": "Do I need to buy special equipment?",
+    "pt": "Preciso comprar equipamento especial?"
+  },
+  "No. AquaControl funciona en el navegador del celular o la computadora que ya usas, y se puede instalar como una aplicación.": {
+    "en": "No. AquaControl runs in the browser of the phone or computer you already use, and can be installed as an app.",
+    "pt": "Não. O AquaControl funciona no navegador do celular ou computador que você já usa e pode ser instalado como aplicativo."
+  },
+  "¿Pueden pasar mis datos del cuaderno o de Excel?": {
+    "en": "Can you move my data from the notebook or Excel?",
+    "pt": "Vocês podem passar meus dados do caderno ou do Excel?"
+  },
+  "Sí. La migración de tus clientes, productos y saldos está incluida desde el plan Proceso.": {
+    "en": "Yes. Migration of your customers, products and balances is included from the Process plan up.",
+    "pt": "Sim. A migração dos seus clientes, produtos e saldos está incluída a partir do plano Processo."
+  },
+  "¿Sirve si tengo más de una sucursal?": {
+    "en": "Does it work if I have more than one branch?",
+    "pt": "Serve se eu tiver mais de uma filial?"
+  },
+  "Sí. Puedes manejar varias sucursales desde un solo lugar.": {
+    "en": "Yes. You can manage several branches from one place.",
+    "pt": "Sim. Você pode administrar várias filiais em um só lugar."
+  },
+  "¿Puede emitir factura electrónica (FEL)?": {
+    "en": "Can it issue electronic invoices (FEL)?",
+    "pt": "Pode emitir fatura eletrônica (FEL)?"
+  },
+  "AquaControl no emite FEL directamente, pero podemos integrarlo con un certificador autorizado por la SAT. Se cotiza aparte.": {
+    "en": "AquaControl does not issue FEL (Guatemala's electronic invoices) directly, but we can integrate it with a certifier authorized by the tax authority (SAT). It is quoted separately.",
+    "pt": "O AquaControl não emite FEL (a fatura eletrônica da Guatemala) diretamente, mas podemos integrá-lo a um certificador autorizado pela autoridade fiscal (SAT). É orçado à parte."
+  },
+  "¿Se puede adaptar a mi purificadora?": {
+    "en": "Can it be adapted to my plant?",
+    "pt": "Pode ser adaptado à minha purificadora?"
+  },
+  "Sí. Partimos del sistema que ya funciona y ajustamos productos, precios, rutas y módulos a tu operación.": {
+    "en": "Yes. We start from the system that already works and adjust products, prices, routes and modules to your operation.",
+    "pt": "Sim. Partimos do sistema que já funciona e ajustamos produtos, preços, rotas e módulos à sua operação."
+  },
+  "/ AquaControl": {
+    "en": "/ AquaControl",
+    "pt": "/ AquaControl"
+  },
+  "El sistema para purificadoras de agua que reemplaza el cuaderno.": {
+    "en": "The water purification plant software that replaces the notebook.",
+    "pt": "O sistema para purificadoras de água que substitui o caderno."
+  },
+  "Controla rutas, ventas, créditos, producción y gastos de tu purificadora desde el celular o la computadora.": {
+    "en": "Manage your plant's routes, sales, credit, production and expenses from your phone or computer.",
+    "pt": "Controle rotas, vendas, crédito, produção e despesas da sua purificadora pelo celular ou computador."
+  },
+  "Pedir una demostración": {
+    "en": "Request a demo",
+    "pt": "Pedir uma demonstração"
+  },
+  "Ver precios": {
+    "en": "See pricing",
+    "pt": "Ver preços"
+  },
+  "en una purificadora real": {
+    "en": "at a real purification plant",
+    "pt": "em uma purificadora real"
+  },
+  "Al cerrar el día, estas respuestas ya están listas.": {
+    "en": "When the day ends, these answers are ready.",
+    "pt": "Ao fechar o dia, estas respostas já estão prontas."
+  },
+  "¿Cuánto vendió cada ruta?": {
+    "en": "How much did each route sell?",
+    "pt": "Quanto cada rota vendeu?"
+  },
+  "Cada venta queda registrada al contado o al crédito, desde el celular y durante el reparto.": {
+    "en": "Every sale is recorded as cash or credit, from the phone, during delivery.",
+    "pt": "Cada venda fica registrada à vista ou a prazo, pelo celular e durante a entrega."
+  },
+  "¿Quién te debe y cuánto?": {
+    "en": "Who owes you, and how much?",
+    "pt": "Quem deve a você e quanto?"
+  },
+  "El saldo de cada cliente y los cobros pendientes están siempre a la vista, sin buscar en el cuaderno.": {
+    "en": "Each customer's balance and pending collections are always in view, with no searching through the notebook.",
+    "pt": "O saldo de cada cliente e as cobranças pendentes estão sempre à vista, sem procurar no caderno."
+  },
+  "¿Cuánto se produjo y cuánto queda?": {
+    "en": "How much was produced, and how much is left?",
+    "pt": "Quanto foi produzido e quanto resta?"
+  },
+  "La producción del día, el producto terminado en planta y la materia prima están en el mismo sistema.": {
+    "en": "The day's production, finished product at the plant and raw materials are in the same system.",
+    "pt": "A produção do dia, o produto acabado na fábrica e a matéria-prima estão no mesmo sistema."
+  },
+  "¿Cuánto gastaste?": {
+    "en": "How much did you spend?",
+    "pt": "Quanto você gastou?"
+  },
+  "Registra los gastos por tipo y fecha, y separa los de las rutas de todos los demás.": {
+    "en": "Record expenses by type and date, and keep route costs apart from everything else.",
+    "pt": "Registre as despesas por tipo e data e separe as das rotas de todas as outras."
+  },
+  "Un precio para cada tipo de cliente.": {
+    "en": "A price for each type of customer.",
+    "pt": "Um preço para cada tipo de cliente."
+  },
+  "Clasifica a tus clientes en Premium, Regular y Ocasional. El sistema guarda el precio que le toca a cada uno por producto, para que nadie cobre de más ni de menos.": {
+    "en": "Classify your customers as Premium, Regular or Occasional. The system stores the right price for each type and product, so no one overcharges or undercharges.",
+    "pt": "Classifique seus clientes em Premium, Regular e Ocasional. O sistema guarda o preço certo de cada tipo por produto, para que ninguém cobre a mais nem a menos."
+  },
+  "Los gastos de ruta, separados del resto.": {
+    "en": "Route expenses, kept separate.",
+    "pt": "As despesas de rota, separadas do resto."
+  },
+  "Filtra por fecha y tipo para ver cuánto te cuesta repartir y cuánto suma todo lo demás.": {
+    "en": "Filter by date and type to see what delivery costs you and what everything else adds up to.",
+    "pt": "Filtre por data e tipo para ver quanto custa entregar e quanto soma todo o resto."
+  },
+  "Todo lo que mueve tu purificadora.": {
+    "en": "Everything that moves your plant.",
+    "pt": "Tudo o que move a sua purificadora."
+  },
+  "Empieza con un módulo y agrega los demás cuando los necesites.": {
+    "en": "Start with one module and add the rest when you need them.",
+    "pt": "Comece com um módulo e adicione os outros quando precisar."
+  },
+  "Rutas": {
+    "en": "Routes",
+    "pt": "Rotas"
+  },
+  "Reparto y ventas en la calle": {
+    "en": "Delivery and sales on the road",
+    "pt": "Entrega e vendas na rua"
+  },
+  "Producción": {
+    "en": "Production",
+    "pt": "Produção"
+  },
+  "Lo que se llenó cada día": {
+    "en": "What was filled each day",
+    "pt": "O que foi envasado a cada dia"
+  },
+  "Inventario": {
+    "en": "Inventory",
+    "pt": "Estoque"
+  },
+  "Producto terminado en planta": {
+    "en": "Finished product at the plant",
+    "pt": "Produto acabado na fábrica"
+  },
+  "Materias primas": {
+    "en": "Raw materials",
+    "pt": "Matérias-primas"
+  },
+  "Insumos para producir": {
+    "en": "Supplies for production",
+    "pt": "Insumos para produzir"
+  },
+  "Productos": {
+    "en": "Products",
+    "pt": "Produtos"
+  },
+  "Catálogo y precios por cliente": {
+    "en": "Catalog and pricing by customer",
+    "pt": "Catálogo e preços por cliente"
+  },
+  "Créditos": {
+    "en": "Credit",
+    "pt": "Crédito"
+  },
+  "Saldos y cobros pendientes": {
+    "en": "Balances and pending collections",
+    "pt": "Saldos e cobranças pendentes"
+  },
+  "Gastos": {
+    "en": "Expenses",
+    "pt": "Despesas"
+  },
+  "Rutas y otros gastos": {
+    "en": "Routes and other expenses",
+    "pt": "Rotas e outras despesas"
+  },
+  "Proyecciones": {
+    "en": "Projections",
+    "pt": "Projeções"
+  },
+  "Estimaciones de tu negocio": {
+    "en": "Estimates for your business",
+    "pt": "Estimativas do seu negócio"
+  },
+  "Donaciones": {
+    "en": "Donations",
+    "pt": "Doações"
+  },
+  "Unidades donadas y su costo": {
+    "en": "Donated units and their cost",
+    "pt": "Unidades doadas e seu custo"
+  },
+  "Mira AquaControl funcionando.": {
+    "en": "See AquaControl at work.",
+    "pt": "Veja o AquaControl funcionando."
+  },
+  "Te mostramos el sistema y vemos juntos cómo quedaría en tu purificadora.": {
+    "en": "We show you the system and work out together how it would fit your plant.",
+    "pt": "Mostramos o sistema e vemos juntos como ficaria na sua purificadora."
+  },
+  "Funciones destacadas": {
+    "en": "Key features",
+    "pt": "Funções em destaque"
+  },
+  "Hola, quiero ver una demostración de AquaControl para mi purificadora.": {
+    "en": "Hi, I would like to see a demo of AquaControl for my water purification plant.",
+    "pt": "Olá, gostaria de ver uma demonstração do AquaControl para a minha purificadora."
+  },
+  "El desarrollo se paga una sola vez, desde Q1,200 con IVA incluido, e incluye 60 días de soporte para corregir errores. La nube, los respaldos y el soporte continuo cuestan Q375 al mes. En el plan Plataforma, esa parte se define en la propuesta.": {
+    "en": "Development is paid once, from GTQ 1,200 with VAT included, and comes with 60 days of support to fix errors. Cloud, backups and ongoing support cost GTQ 375 per month. On the Platform plan, that part is defined in the proposal.",
+    "pt": "O desenvolvimento é pago uma única vez, a partir de GTQ 1.200 com IVA incluído, e inclui 60 dias de suporte para corrigir erros. A nuvem, os backups e o suporte contínuo custam GTQ 375 por mês. No plano Plataforma, essa parte é definida na proposta."
+  },
+  "pago único por el desarrollo": {
+    "en": "one-time payment for development",
+    "pt": "pagamento único pelo desenvolvimento"
+  },
+  "Desde Q1,200 en un pago único, con IVA incluido. La nube, los respaldos y el soporte continuo cuestan Q375 al mes.": {
+    "en": "From GTQ 1,200 (Guatemalan quetzales) as a one-time payment, VAT included. Cloud, backups and ongoing support cost GTQ 375 per month.",
+    "pt": "A partir de GTQ 1.200 (quetzais guatemaltecos) em pagamento único, com IVA incluído. A nuvem, os backups e o suporte contínuo custam GTQ 375 por mês."
+  },
+  "Sin servidores que mantener. El sistema crece con tu operación sin que tengas que comprar equipo.": {
+    "en": "No servers to maintain. The system grows with your operation without you having to buy equipment.",
+    "pt": "Sem servidores para manter. O sistema cresce com a sua operação sem que você precise comprar equipamentos."
+  },
+  "Cuatro soluciones verticales funcionando hoy con empresas reales. Por privacidad de los clientes, hay capturas con datos de ejemplo.": {
+    "en": "Four vertical solutions running today with real companies. To protect client privacy, some screenshots use sample data.",
+    "pt": "Quatro soluções verticais funcionando hoje com empresas reais. Para proteger a privacidade dos clientes, há capturas com dados de exemplo."
+  },
+  "Conocer el sistema para distribuidoras": {
+    "en": "See the distribution system",
+    "pt": "Conhecer o sistema para distribuidoras"
+  },
+  "Precios iniciales en quetzales, con IVA incluido. El precio final se define por escrito según el alcance, antes de empezar. La nube, los respaldos y el soporte continuo cuestan Q375 al mes; en Plataforma se definen en la propuesta. La integración con factura electrónica (FEL) se cotiza aparte.": {
+    "en": "Starting prices in Guatemalan quetzales (GTQ), VAT included. The final price is set in writing according to scope, before we start. Cloud, backups and ongoing support cost GTQ 375 per month; on Platform they are defined in the proposal. Integration with Guatemala's electronic invoicing (FEL) is quoted separately.",
+    "pt": "Preços iniciais em quetzais guatemaltecos (GTQ), com IVA incluído. O preço final é definido por escrito conforme o escopo, antes de começar. A nuvem, os backups e o suporte contínuo custam GTQ 375 por mês; no Plataforma, são definidos na proposta. A integração com a fatura eletrônica da Guatemala (FEL) é orçada à parte."
+  },
+  "Qué hace subir o bajar el precio": {
+    "en": "What raises or lowers the price",
+    "pt": "O que aumenta ou reduz o preço"
+  },
+  "Pago único por el desarrollo, más Q375 al mes de nube y soporte": {
+    "en": "One-time payment for development, plus GTQ 375 per month for cloud and support",
+    "pt": "Pagamento único pelo desenvolvimento, mais GTQ 375 por mês de nuvem e suporte"
+  },
+  "Sistema para distribuidoras": {
+    "en": "Distribution software",
+    "pt": "Sistema para distribuidoras"
+  },
+  "Cuánto cuesta un sistema": {
+    "en": "What a system costs",
+    "pt": "Quanto custa um sistema"
+  },
+  "Desde Q1,200 en un pago único, con IVA incluido y licencia de uso permanente. El precio final depende de los módulos y usuarios que necesites. La nube, los respaldos y el soporte continuo cuestan Q375 al mes.": {
+    "en": "From GTQ 1,200 (Guatemalan quetzales) as a one-time payment, VAT included, with a permanent license. The final price depends on the modules and users you need. Cloud, backups and ongoing support cost GTQ 375 per month.",
+    "pt": "A partir de GTQ 1.200 (quetzais guatemaltecos) em pagamento único, com IVA incluído e licença de uso permanente. O preço final depende dos módulos e usuários de que você precisa. A nuvem, os backups e o suporte contínuo custam GTQ 375 por mês."
+  },
+  "Sistema para Distribuidoras en Guatemala | Nadrika": {
+    "en": "Distribution Management Software | Nadrika",
+    "pt": "Sistema para Distribuidoras e Atacadistas | Nadrika"
+  },
+  "Sistema para distribuidoras y depósitos en Guatemala: ventas, inventario por presentación, créditos y entregas desde el celular. Desde Q10,800.": {
+    "en": "Software for distributors and wholesalers: sales, inventory by package size, credit and deliveries from your phone. From GTQ 10,800.",
+    "pt": "Sistema para distribuidoras e atacadistas: vendas, estoque por apresentação, crédito e entregas pelo celular. A partir de GTQ 10.800."
+  },
+  "Ventas, inventario, créditos y entregas de tu distribuidora en un solo sistema, desde el celular.": {
+    "en": "Your distribution company's sales, inventory, credit and deliveries in one system, from your phone.",
+    "pt": "Vendas, estoque, crédito e entregas da sua distribuidora em um só sistema, pelo celular."
+  },
+  "Sistema para distribuidoras y depósitos: ventas, inventario por presentación, créditos y entregas desde el celular.": {
+    "en": "Software for distributors and wholesalers: sales, inventory by package size, credit and deliveries from your phone.",
+    "pt": "Sistema para distribuidoras e atacadistas: vendas, estoque por apresentação, crédito e entregas pelo celular."
+  },
+  "Distribuidoras": {
+    "en": "Distribution",
+    "pt": "Distribuidoras"
+  },
+  "/ Distribuidoras": {
+    "en": "/ Distribution",
+    "pt": "/ Distribuidoras"
+  },
+  "El sistema para distribuidoras que cuadra ventas, bodega y créditos.": {
+    "en": "Distribution software that keeps sales, stock and credit in line.",
+    "pt": "O sistema para distribuidoras que concilia vendas, estoque e crédito."
+  },
+  "Registra cada venta, controla tu inventario y mira quién te debe, desde el celular o la computadora. Para distribuidoras, depósitos y mayoristas.": {
+    "en": "Record every sale, control your inventory and see who owes you, from your phone or computer. For distributors, warehouses and wholesalers.",
+    "pt": "Registre cada venda, controle seu estoque e veja quem deve a você, pelo celular ou computador. Para distribuidoras, depósitos e atacadistas."
+  },
+  "Ver precio": {
+    "en": "See price",
+    "pt": "Ver preço"
+  },
+  "Desde Q10,800": {
+    "en": "From GTQ 10,800",
+    "pt": "A partir de GTQ 10.800"
+  },
+  "pago único, con IVA incluido": {
+    "en": "one-time payment, VAT included",
+    "pt": "pagamento único, com IVA incluído"
+  },
+  "60 días": {
+    "en": "60 days",
+    "pt": "60 dias"
+  },
+  "de soporte desde que empiezas a usarlo": {
+    "en": "of support from the day you start using it",
+    "pt": "de suporte desde que você começa a usar"
+  },
+  "Lo que hoy preguntas por teléfono, lo ves en una pantalla.": {
+    "en": "What you ask by phone today, you see on one screen.",
+    "pt": "O que hoje você pergunta por telefone, vê em uma tela."
+  },
+  "¿Cuánto vendimos hoy?": {
+    "en": "How much did we sell today?",
+    "pt": "Quanto vendemos hoje?"
+  },
+  "Las ventas del día, los ingresos del mes y la tendencia aparecen al abrir el sistema.": {
+    "en": "Today's sales, this month's income and the trend appear as soon as you open the system.",
+    "pt": "As vendas do dia, a receita do mês e a tendência aparecem ao abrir o sistema."
+  },
+  "¿Qué se está terminando?": {
+    "en": "What is running out?",
+    "pt": "O que está acabando?"
+  },
+  "Cada producto tiene un mínimo. Cuando la existencia baja de ahí, el sistema lo marca.": {
+    "en": "Every product has a minimum. When stock falls below it, the system flags it.",
+    "pt": "Cada produto tem um mínimo. Quando o estoque fica abaixo dele, o sistema avisa."
+  },
+  "¿Quién nos debe?": {
+    "en": "Who owes us?",
+    "pt": "Quem nos deve?"
+  },
+  "Cada venta queda al contado o al crédito, y puedes revisar el detalle de crédito de cada cliente.": {
+    "en": "Every sale is recorded as cash or credit, and you can check each customer's credit details.",
+    "pt": "Cada venda fica registrada à vista ou a prazo, e você pode consultar o detalhe de crédito de cada cliente."
+  },
+  "¿Qué falta entregar?": {
+    "en": "What is left to deliver?",
+    "pt": "O que falta entregar?"
+  },
+  "Ves las entregas pendientes y las que ya van en ruta, con su ubicación.": {
+    "en": "See pending deliveries and the ones already on the way, with their location.",
+    "pt": "Veja as entregas pendentes e as que já estão em rota, com sua localização."
+  },
+  "Vende por unidad, docena o caja.": {
+    "en": "Sell by unit, dozen or case.",
+    "pt": "Venda por unidade, dúzia ou caixa."
+  },
+  "Cada producto guarda sus presentaciones con su propio precio. Tu vendedor elige la que corresponde y no tiene que calcularlo.": {
+    "en": "Each product stores its package sizes with their own price. Your salesperson picks the right one and has nothing to calculate.",
+    "pt": "Cada produto guarda suas apresentações com preço próprio. Seu vendedor escolhe a correta e não precisa calcular."
+  },
+  "Contado y crédito, sin mezclarse.": {
+    "en": "Cash and credit, never mixed up.",
+    "pt": "À vista e a prazo, sem misturar."
+  },
+  "Cada venta muestra fecha, cliente, total y forma de pago. Así sabes cuánto entró y cuánto falta por cobrar.": {
+    "en": "Every sale shows date, customer, total and payment method. You know how much came in and how much is still to be collected.",
+    "pt": "Cada venda mostra data, cliente, total e forma de pagamento. Assim você sabe quanto entrou e quanto falta receber."
+  },
+  "Reportes listos para tu contador.": {
+    "en": "Reports ready for your accountant.",
+    "pt": "Relatórios prontos para o seu contador."
+  },
+  "Elige las fechas, revisa las ventas por cliente o por producto y descárgalas en Excel o PDF.": {
+    "en": "Choose the dates, review sales by customer or product and download them in Excel or PDF.",
+    "pt": "Escolha as datas, revise as vendas por cliente ou produto e baixe em Excel ou PDF."
+  },
+  "Todo lo que mueve tu distribuidora.": {
+    "en": "Everything that moves your distribution business.",
+    "pt": "Tudo o que move a sua distribuidora."
+  },
+  "Empieza con lo que más te urge y agrega lo demás después.": {
+    "en": "Start with what is most urgent and add the rest later.",
+    "pt": "Comece pelo mais urgente e adicione o restante depois."
+  },
+  "Ventas": {
+    "en": "Sales",
+    "pt": "Vendas"
+  },
+  "Al contado y al crédito": {
+    "en": "Cash and credit",
+    "pt": "À vista e a prazo"
+  },
+  "Existencias, mínimos y categorías": {
+    "en": "Stock, minimums and categories",
+    "pt": "Quantidades, mínimos e categorias"
+  },
+  "Presentaciones": {
+    "en": "Package sizes",
+    "pt": "Apresentações"
+  },
+  "Precio por unidad, docena o caja": {
+    "en": "Price per unit, dozen or case",
+    "pt": "Preço por unidade, dúzia ou caixa"
+  },
+  "Detalle por cliente": {
+    "en": "Details by customer",
+    "pt": "Detalhe por cliente"
+  },
+  "Entregas": {
+    "en": "Deliveries",
+    "pt": "Entregas"
+  },
+  "Pendientes, en ruta y ubicación": {
+    "en": "Pending, on the way and location",
+    "pt": "Pendentes, em rota e localização"
+  },
+  "Planillas": {
+    "en": "Payroll",
+    "pt": "Folha de pagamento"
+  },
+  "Puestos, salarios y pagos": {
+    "en": "Positions, salaries and payments",
+    "pt": "Cargos, salários e pagamentos"
+  },
+  "Reportes": {
+    "en": "Reports",
+    "pt": "Relatórios"
+  },
+  "Excel y PDF": {
+    "en": "Excel and PDF",
+    "pt": "Excel e PDF"
+  },
+  "Panel de dirección": {
+    "en": "Management dashboard",
+    "pt": "Painel da direção"
+  },
+  "El negocio en una pantalla": {
+    "en": "The business on one screen",
+    "pt": "O negócio em uma tela"
+  },
+  "Permisos": {
+    "en": "Permissions",
+    "pt": "Permissões"
+  },
+  "Cada rol ve lo que le toca": {
+    "en": "Each role sees what it should",
+    "pt": "Cada função vê o que lhe cabe"
+  },
+  "Desde Q10,800, en un solo pago.": {
+    "en": "From GTQ 10,800, paid once.",
+    "pt": "A partir de GTQ 10.800, em um só pagamento."
+  },
+  "Es el plan Empresa: ventas, inventario, créditos, entregas, reportes y la migración de tus datos actuales.": {
+    "en": "This is the Business plan: sales, inventory, credit, deliveries, reports and migration of your current data.",
+    "pt": "É o plano Empresa: vendas, estoque, crédito, entregas, relatórios e a migração dos seus dados atuais."
+  },
+  "Qué incluye": {
+    "en": "What is included",
+    "pt": "O que inclui"
+  },
+  "IVA, instalación en celular y computadora, permisos por rol y 60 días de soporte para corregir errores.": {
+    "en": "VAT, installation on phone and computer, role-based permissions and 60 days of support to fix errors.",
+    "pt": "IVA, instalação em celular e computador, permissões por função e 60 dias de suporte para corrigir erros."
+  },
+  "Qué se paga cada mes": {
+    "en": "What you pay each month",
+    "pt": "O que se paga por mês"
+  },
+  "Q375 por la nube, los respaldos y el soporte continuo.": {
+    "en": "GTQ 375 for cloud, backups and ongoing support.",
+    "pt": "GTQ 375 pela nuvem, pelos backups e pelo suporte contínuo."
+  },
+  "Si quieres empezar con menos": {
+    "en": "If you want to start smaller",
+    "pt": "Se quiser começar com menos"
+  },
+  "Un solo módulo, como ventas o inventario, empieza en Q1,200 con hasta 5 usuarios y 1 administrador.": {
+    "en": "A single module, such as sales or inventory, starts at GTQ 1,200 with up to 5 users and 1 administrator.",
+    "pt": "Um só módulo, como vendas ou estoque, começa em GTQ 1.200 com até 5 usuários e 1 administrador."
+  },
+  "Qué se cotiza aparte": {
+    "en": "What is quoted separately",
+    "pt": "O que é orçado à parte"
+  },
+  "La integración con FEL y las funciones nuevas. Todo queda por escrito antes de empezar.": {
+    "en": "Integration with FEL (Guatemala's electronic invoicing) and new features. Everything is put in writing before we start.",
+    "pt": "A integração com a FEL (fatura eletrônica da Guatemala) e as funções novas. Tudo fica por escrito antes de começar."
+  },
+  "Mira qué hace subir o bajar el precio": {
+    "en": "See what raises or lowers the price",
+    "pt": "Veja o que aumenta ou reduz o preço"
+  },
+  "¿Cuánto cuesta un sistema para una distribuidora?": {
+    "en": "How much does distribution software cost?",
+    "pt": "Quanto custa um sistema para uma distribuidora?"
+  },
+  "El plan con ventas, inventario, créditos y entregas empieza en Q10,800, en un pago único con IVA incluido. Si solo necesitas un módulo, puedes empezar desde Q1,200. La nube, los respaldos y el soporte continuo cuestan Q375 al mes.": {
+    "en": "The plan with sales, inventory, credit and deliveries starts at GTQ 10,800 (Guatemalan quetzales), as a one-time payment with VAT included. If you only need one module, you can start from GTQ 1,200. Cloud, backups and ongoing support cost GTQ 375 per month.",
+    "pt": "O plano com vendas, estoque, crédito e entregas começa em GTQ 10.800 (quetzais guatemaltecos), em pagamento único com IVA incluído. Se você só precisa de um módulo, pode começar a partir de GTQ 1.200. A nuvem, os backups e o suporte contínuo custam GTQ 375 por mês."
+  },
+  "El sistema no emite FEL directamente. Podemos integrarlo con un certificador autorizado por la SAT, y esa integración se cotiza aparte.": {
+    "en": "The system does not issue FEL (Guatemala's electronic invoices) directly. We can integrate it with a certifier authorized by the tax authority (SAT), and that integration is quoted separately.",
+    "pt": "O sistema não emite FEL (a fatura eletrônica da Guatemala) diretamente. Podemos integrá-lo a um certificador autorizado pela autoridade fiscal (SAT), e essa integração é orçada à parte."
+  },
+  "¿Pueden pasar mis productos y saldos desde Excel?": {
+    "en": "Can you move my products and balances from Excel?",
+    "pt": "Vocês podem passar meus produtos e saldos do Excel?"
+  },
+  "Sí. La migración de tus datos actuales está incluida desde el plan Proceso, que empieza en Q6,300.": {
+    "en": "Yes. Migration of your current data is included from the Process plan up, which starts at GTQ 6,300.",
+    "pt": "Sim. A migração dos seus dados atuais está incluída a partir do plano Processo, que começa em GTQ 6.300."
+  },
+  "No. Funciona en el navegador del celular o la computadora, y se instala como una aplicación.": {
+    "en": "No. It works in the browser of your phone or computer and installs like an app.",
+    "pt": "Não. Funciona no navegador do celular ou do computador e se instala como um aplicativo."
+  },
+  "¿Todos mis empleados verían la misma información?": {
+    "en": "Would all my employees see the same information?",
+    "pt": "Todos os meus funcionários veriam a mesma informação?"
+  },
+  "No. Cada persona entra con su usuario y ve solo lo que su rol permite.": {
+    "en": "No. Each person signs in with their own user and sees only what their role allows.",
+    "pt": "Não. Cada pessoa entra com seu usuário e vê apenas o que sua função permite."
+  },
+  "¿Se adapta a mi distribuidora?": {
+    "en": "Can it be adapted to my company?",
+    "pt": "Ele se adapta à minha distribuidora?"
+  },
+  "Sí. Partimos del sistema que ya existe y ajustamos productos, presentaciones, precios y módulos a tu operación.": {
+    "en": "Yes. We start from the existing system and adjust products, package sizes, prices and modules to your operation.",
+    "pt": "Sim. Partimos do sistema que já existe e ajustamos produtos, apresentações, preços e módulos à sua operação."
+  },
+  "Míralo funcionando.": {
+    "en": "See it working.",
+    "pt": "Veja funcionando."
+  },
+  "Cuéntanos cómo vendes y repartes hoy. Te mostramos el sistema y qué habría que ajustar para tu distribuidora.": {
+    "en": "Tell us how you sell and deliver today. We will show you the system and what would need adjusting for your company.",
+    "pt": "Conte como você vende e entrega hoje. Mostramos o sistema e o que seria preciso ajustar para a sua distribuidora."
+  },
+  "Inventario de una distribuidora con precio por presentación y existencias": {
+    "en": "Distributor inventory with price by package size and stock",
+    "pt": "Estoque de uma distribuidora com preço por apresentação e quantidades"
+  },
+  "Panel de una distribuidora con ventas, ingresos, créditos y entregas pendientes": {
+    "en": "Distributor dashboard with sales, income, credit and pending deliveries",
+    "pt": "Painel de uma distribuidora com vendas, receita, crédito e entregas pendentes"
+  },
+  "Productos con precio por botella, docena y caja, existencia y mínimo": {
+    "en": "Products with price per bottle, dozen and case, stock and minimum",
+    "pt": "Produtos com preço por garrafa, dúzia e caixa, estoque e mínimo"
+  },
+  "Lista de ventas por cliente, marcadas al contado o al crédito": {
+    "en": "Sales list by customer, marked as cash or credit",
+    "pt": "Lista de vendas por cliente, marcadas à vista ou a prazo"
+  },
+  "Reporte de ventas por rango de fechas con descarga en Excel y PDF": {
+    "en": "Sales report by date range with Excel and PDF download",
+    "pt": "Relatório de vendas por período com download em Excel e PDF"
+  },
+  "Hola, quiero ver una demostración del sistema para distribuidoras.": {
+    "en": "Hi, I would like to see a demo of the distribution software.",
+    "pt": "Olá, gostaria de ver uma demonstração do sistema para distribuidoras."
+  },
+  "¿Cuánto Cuesta un Sistema a Medida en Guatemala? | Nadrika": {
+    "en": "Custom Software Cost in Guatemala: Real Prices | Nadrika",
+    "pt": "Quanto Custa um Sistema Sob Medida na Guatemala? | Nadrika"
+  },
+  "Un sistema a medida en Guatemala cuesta desde Q1,200 por un módulo con Nadrika. Mira precios por tipo de proyecto, qué incluyen y qué se paga aparte.": {
+    "en": "Custom software in Guatemala starts at GTQ 1,200 for one module with Nadrika. See prices by project type, what they include and what is paid separately.",
+    "pt": "Um sistema sob medida na Guatemala custa a partir de GTQ 1.200 por módulo com a Nadrika. Veja preços por tipo de projeto e o que é pago à parte."
+  },
+  "Precios reales por tipo de proyecto, qué incluyen, qué se paga aparte y cómo comparar cotizaciones.": {
+    "en": "Real prices by project type, what they include, what is paid separately and how to compare quotes.",
+    "pt": "Preços reais por tipo de projeto, o que incluem, o que é pago à parte e como comparar orçamentos."
+  },
+  "¿Cuánto cuesta un sistema a medida en Guatemala?": {
+    "en": "How much does custom software cost in Guatemala?",
+    "pt": "Quanto custa um sistema sob medida na Guatemala?"
+  },
+  "Cuánto cuesta un sistema a medida": {
+    "en": "Custom software cost",
+    "pt": "Quanto custa um sistema sob medida"
+  },
+  "/ Guía": {
+    "en": "/ Guide",
+    "pt": "/ Guia"
+  },
+  "Con Nadrika, desde Q1,200 por un módulo sencillo y desde Q10,800 por un sistema para toda la operación. Una plataforma para varias empresas empieza en Q54,000. El desarrollo es un pago único, con IVA incluido; la nube, los respaldos y el soporte continuo cuestan Q375 al mes.": {
+    "en": "With Nadrika, from GTQ 1,200 (Guatemalan quetzales) for a simple module and from GTQ 10,800 for a system covering the whole operation. A platform for several companies starts at GTQ 54,000. Development is a one-time payment, VAT included; cloud, backups and ongoing support cost GTQ 375 per month.",
+    "pt": "Com a Nadrika, a partir de GTQ 1.200 (quetzais guatemaltecos) por um módulo simples e a partir de GTQ 10.800 por um sistema para toda a operação. Uma plataforma para várias empresas começa em GTQ 54.000. O desenvolvimento é um pagamento único, com IVA incluído; a nuvem, os backups e o suporte contínuo custam GTQ 375 por mês."
+  },
+  "Son nuestros precios, no un promedio del país. Aquí ves qué incluye cada uno, qué lo hace subir y qué se paga aparte.": {
+    "en": "These are our prices, not a country average. Here you can see what each one includes, what raises it and what is paid separately.",
+    "pt": "São os nossos preços, não uma média do país. Aqui você vê o que cada um inclui, o que o aumenta e o que é pago à parte."
+  },
+  "Cotizar por WhatsApp": {
+    "en": "Get a quote on WhatsApp",
+    "pt": "Pedir orçamento pelo WhatsApp"
+  },
+  "Ver la tabla": {
+    "en": "See the table",
+    "pt": "Ver a tabela"
+  },
+  "Precios revisados el": {
+    "en": "Prices reviewed on",
+    "pt": "Preços revisados em"
+  },
+  "26 de diciembre de 2026": {
+    "en": "December 26, 2026",
+    "pt": "26 de dezembro de 2026"
+  },
+  "Precio según lo que necesitas ordenar.": {
+    "en": "Price according to what you need to organize.",
+    "pt": "Preço conforme o que você precisa organizar."
+  },
+  "Plan": {
+    "en": "Plan",
+    "pt": "Plano"
+  },
+  "Precio": {
+    "en": "Price",
+    "pt": "Preço"
+  },
+  "Para quién": {
+    "en": "Who it is for",
+    "pt": "Para quem"
+  },
+  "Un módulo: ventas, inventario, citas o gastos. Hasta 5 usuarios y 1 administrador.": {
+    "en": "One module: sales, inventory, appointments or expenses. Up to 5 users and 1 administrator.",
+    "pt": "Um módulo: vendas, estoque, agenda ou despesas. Até 5 usuários e 1 administrador."
+  },
+  "Un negocio que quiere dejar el cuaderno en una sola tarea": {
+    "en": "A business that wants to replace the notebook for a single task",
+    "pt": "Um negócio que quer deixar o caderno em uma só tarefa"
+  },
+  "Desde Q6,300": {
+    "en": "From GTQ 6,300",
+    "pt": "A partir de GTQ 6.300"
+  },
+  "Varios módulos conectados, permisos por rol, reportes y migración de datos.": {
+    "en": "Several connected modules, role-based permissions, reports and data migration.",
+    "pt": "Vários módulos conectados, permissões por função, relatórios e migração de dados."
+  },
+  "Una empresa que quiere ordenar un proceso de principio a fin": {
+    "en": "A company that wants to organize one process from start to finish",
+    "pt": "Uma empresa que quer organizar um processo do início ao fim"
+  },
+  "Ventas, inventario, créditos y entregas, panel para dirección, reportes y migración.": {
+    "en": "Sales, inventory, credit and deliveries, management dashboard, reports and migration.",
+    "pt": "Vendas, estoque, crédito e entregas, painel para a direção, relatórios e migração."
+  },
+  "Una distribuidora que maneja toda su operación en un sistema": {
+    "en": "A distributor running its whole operation in one system",
+    "pt": "Uma distribuidora que gerencia toda a sua operação em um sistema"
+  },
+  "Desde Q54,000": {
+    "en": "From GTQ 54,000",
+    "pt": "A partir de GTQ 54.000"
+  },
+  "Arquitectura multiempresa, módulos por cliente, administración general y migración.": {
+    "en": "Multi-tenant architecture, modules per client, general administration and migration.",
+    "pt": "Arquitetura multiempresa, módulos por cliente, administração geral e migração."
+  },
+  "Un grupo con varias empresas, o quien quiere vender su propio software": {
+    "en": "A group with several companies, or anyone who wants to sell their own software",
+    "pt": "Um grupo com várias empresas, ou quem quer vender o próprio software"
+  },
+  "Todos incluyen instalación en celular y computadora, y 60 días de soporte desde la puesta en producción. La nube, los respaldos y el soporte continuo cuestan Q375 al mes; en Plataforma se definen en la propuesta.": {
+    "en": "All plans include installation on phone and computer, and 60 days of support from go-live. Cloud, backups and ongoing support cost GTQ 375 per month; on Platform they are defined in the proposal.",
+    "pt": "Todos incluem instalação em celular e computador, e 60 dias de suporte a partir da entrada em produção. A nuvem, os backups e o suporte contínuo custam GTQ 375 por mês; no Plataforma, são definidos na proposta."
+  },
+  "Qué hace subir o bajar el precio.": {
+    "en": "What raises or lowers the price.",
+    "pt": "O que aumenta ou reduz o preço."
+  },
+  "Cuántos procesos conecta": {
+    "en": "How many processes it connects",
+    "pt": "Quantos processos ele conecta"
+  },
+  "Registrar ventas es un módulo. Si cada venta también descuenta inventario, crea un crédito y programa una entrega, hay más que construir y probar.": {
+    "en": "Recording sales is one module. If each sale also reduces inventory, creates a credit and schedules a delivery, there is more to build and test.",
+    "pt": "Registrar vendas é um módulo. Se cada venda também baixa o estoque, cria um crédito e agenda uma entrega, há mais para construir e testar."
+  },
+  "Quién lo usa": {
+    "en": "Who uses it",
+    "pt": "Quem usa"
+  },
+  "Con dueño, vendedores, bodega y contador hay que definir qué puede ver y cambiar cada uno.": {
+    "en": "With an owner, salespeople, warehouse staff and an accountant, we have to define what each one can see and change.",
+    "pt": "Com dono, vendedores, depósito e contador, é preciso definir o que cada um pode ver e alterar."
+  },
+  "Con qué se conecta": {
+    "en": "What it connects to",
+    "pt": "Com o que se conecta"
+  },
+  "Integrar un certificador de FEL u otro sistema agrega trabajo y se cotiza aparte.": {
+    "en": "Integrating a certifier for FEL (Guatemala's electronic invoicing) or another system adds work and is quoted separately.",
+    "pt": "Integrar um certificador de FEL (fatura eletrônica da Guatemala) ou outro sistema acrescenta trabalho e é orçado à parte."
+  },
+  "En qué estado están tus datos": {
+    "en": "The state of your data",
+    "pt": "Como estão os seus dados"
+  },
+  "Un Excel ordenado se migra más fácil que varios archivos con nombres repetidos y saldos sin cuadrar.": {
+    "en": "A tidy Excel file is easier to migrate than several files with repeated names and balances that do not match.",
+    "pt": "Um Excel organizado é mais fácil de migrar do que vários arquivos com nomes repetidos e saldos que não batem."
+  },
+  "Lo que debes preguntar antes de aceptar una cotización.": {
+    "en": "What to ask before accepting a quote.",
+    "pt": "O que perguntar antes de aceitar um orçamento."
+  },
+  "Sirve para comparar cualquier propuesta, incluida la nuestra.": {
+    "en": "Use it to compare any proposal, including ours.",
+    "pt": "Serve para comparar qualquer proposta, inclusive a nossa."
+  },
+  "¿Qué pagaré después de la entrega?": {
+    "en": "What will I pay after delivery?",
+    "pt": "O que vou pagar depois da entrega?"
+  },
+  "Pide el costo de la nube, del soporte y de las licencias. En Nadrika son Q375 al mes por nube, respaldos y soporte; en Plataforma se definen en la propuesta.": {
+    "en": "Ask for the cost of cloud, support and licenses. At Nadrika it is GTQ 375 per month for cloud, backups and support; on Platform it is defined in the proposal.",
+    "pt": "Peça o custo da nuvem, do suporte e das licenças. Na Nadrika são GTQ 375 por mês por nuvem, backups e suporte; no Plataforma, são definidos na proposta."
+  },
+  "¿Qué cubre el soporte y por cuánto tiempo?": {
+    "en": "What does support cover, and for how long?",
+    "pt": "O que o suporte cobre e por quanto tempo?"
+  },
+  "Corregir un error y agregar una función son cosas distintas. Nuestros 60 días cubren errores.": {
+    "en": "Fixing an error and adding a feature are different things. Our 60 days cover errors.",
+    "pt": "Corrigir um erro e adicionar uma função são coisas diferentes. Nossos 60 dias cobrem erros."
+  },
+  "¿De quién es el código?": {
+    "en": "Who owns the code?",
+    "pt": "De quem é o código?"
+  },
+  "Que quede por escrito. Con nosotros queda a nombre de tu empresa si lo solicitas.": {
+    "en": "Get it in writing. With us it is in your company's name if you ask for it.",
+    "pt": "Que fique por escrito. Conosco, fica em nome da sua empresa se você solicitar."
+  },
+  "¿Puedo probarlo antes del final?": {
+    "en": "Can I try it before the end?",
+    "pt": "Posso testar antes do final?"
+  },
+  "Pide entregas por fases. Es más barato corregir algo al inicio que cuando todo está terminado.": {
+    "en": "Ask for delivery in phases. Fixing something early is cheaper than when everything is finished.",
+    "pt": "Peça entregas por fases. É mais barato corrigir algo no início do que quando tudo está pronto."
+  },
+  "¿Te conviene? Haz esta cuenta.": {
+    "en": "Is it worth it? Do this math.",
+    "pt": "Vale a pena? Faça esta conta."
+  },
+  "Suma las horas que tu equipo dedica cada mes a copiar datos, cuadrar y buscar información. Multiplícalas por lo que te cuesta una hora de trabajo.": {
+    "en": "Add up the hours your team spends each month copying data, reconciling and looking for information. Multiply them by what an hour of work costs you.",
+    "pt": "Some as horas que sua equipe dedica por mês a copiar dados, conferir e procurar informação. Multiplique pelo custo de uma hora de trabalho."
+  },
+  "Ejemplo: tres personas que dedican 40 horas al mes cada una, a Q25 la hora, son Q3,000 mensuales. Si el sistema ahorra la mitad, son Q1,500. Al restar los Q375 mensuales quedan Q1,125, y un sistema de Q6,300 se pagaría en unos 6 meses.": {
+    "en": "Example: three people spending 40 hours a month each, at GTQ 25 an hour, is GTQ 3,000 per month. If the system saves half, that is GTQ 1,500. After the GTQ 375 monthly fee, GTQ 1,125 remains, and a GTQ 6,300 system would pay for itself in about 6 months.",
+    "pt": "Exemplo: três pessoas que dedicam 40 horas por mês cada uma, a GTQ 25 por hora, são GTQ 3.000 mensais. Se o sistema economiza a metade, são GTQ 1.500. Descontando os GTQ 375 mensais, restam GTQ 1.125, e um sistema de GTQ 6.300 se pagaria em cerca de 6 meses."
+  },
+  "Si un programa ya hecho resuelve lo que necesitas y te sale mejor, úsalo. Un sistema a medida conviene cuando tu forma de trabajar no cabe en uno genérico.": {
+    "en": "If ready-made software solves what you need and costs you less, use it. Custom software makes sense when the way you work does not fit a generic one.",
+    "pt": "Se um programa pronto resolve o que você precisa e sai melhor, use-o. Um sistema sob medida vale a pena quando a sua forma de trabalhar não cabe em um genérico."
+  },
+  "¿El precio incluye IVA?": {
+    "en": "Does the price include VAT?",
+    "pt": "O preço inclui IVA?"
+  },
+  "Sí. Los precios de los cuatro planes incluyen IVA.": {
+    "en": "Yes. Prices for the four plans include VAT.",
+    "pt": "Sim. Os preços dos quatro planos incluem IVA."
+  },
+  "¿Hay pagos mensuales?": {
+    "en": "Are there monthly payments?",
+    "pt": "Há pagamentos mensais?"
+  },
+  "El desarrollo se paga una sola vez. La nube, los respaldos y el soporte continuo cuestan Q375 al mes. En el plan Plataforma, esa parte se define en la propuesta.": {
+    "en": "Development is paid once. Cloud, backups and ongoing support cost GTQ 375 per month. On the Platform plan, that part is defined in the proposal.",
+    "pt": "O desenvolvimento é pago uma única vez. A nuvem, os backups e o suporte contínuo custam GTQ 375 por mês. No plano Plataforma, essa parte é definida na proposta."
+  },
+  "¿El código queda a mi nombre?": {
+    "en": "Is the code in my name?",
+    "pt": "O código fica em meu nome?"
+  },
+  "Sí, si lo solicitas. Se entrega con su documentación.": {
+    "en": "Yes, if you ask for it. It is delivered with its documentation.",
+    "pt": "Sim, se você solicitar. É entregue com sua documentação."
+  },
+  "¿Qué pasa si después necesito algo más?": {
+    "en": "What if I need something more later?",
+    "pt": "E se depois eu precisar de algo mais?"
+  },
+  "Se cotiza como una función nueva. Los 60 días de soporte cubren la corrección de errores, no los cambios de alcance.": {
+    "en": "It is quoted as a new feature. The 60 days of support cover fixing errors, not changes in scope.",
+    "pt": "É orçado como uma função nova. Os 60 dias de suporte cobrem a correção de erros, não mudanças de escopo."
+  },
+  "¿Puedo empezar con poco?": {
+    "en": "Can I start small?",
+    "pt": "Posso começar com pouco?"
+  },
+  "Sí. Puedes empezar con un módulo desde Q1,200 y agregar otros cuando los necesites.": {
+    "en": "Yes. You can start with one module from GTQ 1,200 and add others when you need them.",
+    "pt": "Sim. Você pode começar com um módulo a partir de GTQ 1.200 e adicionar outros quando precisar."
+  },
+  "Recibe un precio para tu caso.": {
+    "en": "Get a price for your case.",
+    "pt": "Receba um preço para o seu caso."
+  },
+  "Cuéntanos qué quieres ordenar y cómo lo haces hoy. También puedes ver un ejemplo: el": {
+    "en": "Tell us what you want to organize and how you do it today. You can also see an example: the",
+    "pt": "Conte o que você quer organizar e como faz hoje. Você também pode ver um exemplo: o"
+  },
+  "sistema para distribuidoras": {
+    "en": "distribution software",
+    "pt": "sistema para distribuidoras"
+  },
+  "Precios por tipo de sistema": {
+    "en": "Prices by type of system",
+    "pt": "Preços por tipo de sistema"
+  },
+  "Hola, quiero saber cuánto costaría un sistema para mi empresa.": {
+    "en": "Hi, I would like to know how much a system for my company would cost.",
+    "pt": "Olá, gostaria de saber quanto custaria um sistema para a minha empresa."
+  }
 }

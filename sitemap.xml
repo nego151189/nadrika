@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://nadrika.com/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://nadrika.com/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://nadrika.com/en/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://nadrika.com/pt/"/>
@@ -14,7 +14,7 @@
   </url>
   <url>
     <loc>https://nadrika.com/en/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://nadrika.com/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://nadrika.com/en/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://nadrika.com/pt/"/>
@@ -26,7 +26,7 @@
   </url>
   <url>
     <loc>https://nadrika.com/pt/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://nadrika.com/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://nadrika.com/en/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://nadrika.com/pt/"/>
@@ -38,7 +38,7 @@
   </url>
   <url>
     <loc>https://nadrika.com/sistema-para-purificadoras-de-agua/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://nadrika.com/sistema-para-purificadoras-de-agua/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://nadrika.com/en/water-purification-plant-software/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://nadrika.com/pt/sistema-para-purificadoras-de-agua/"/>
@@ -50,7 +50,7 @@
   </url>
   <url>
     <loc>https://nadrika.com/en/water-purification-plant-software/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://nadrika.com/sistema-para-purificadoras-de-agua/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://nadrika.com/en/water-purification-plant-software/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://nadrika.com/pt/sistema-para-purificadoras-de-agua/"/>
@@ -62,7 +62,7 @@
   </url>
   <url>
     <loc>https://nadrika.com/pt/sistema-para-purificadoras-de-agua/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://nadrika.com/sistema-para-purificadoras-de-agua/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://nadrika.com/en/water-purification-plant-software/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://nadrika.com/pt/sistema-para-purificadoras-de-agua/"/>
@@ -71,5 +71,65 @@
     <image:image><image:loc>https://nadrika.com/assets/img/aqua-3.webp</image:loc></image:image>
     <image:image><image:loc>https://nadrika.com/assets/img/aqua-2.webp</image:loc></image:image>
     <image:image><image:loc>https://nadrika.com/assets/img/aqua-6.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://nadrika.com/sistema-para-distribuidoras/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nadrika.com/sistema-para-distribuidoras/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nadrika.com/en/distribution-management-software/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://nadrika.com/pt/sistema-para-distribuidoras/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nadrika.com/en/distribution-management-software/"/>
+    <image:image><image:loc>https://nadrika.com/assets/img/dist-1.webp</image:loc></image:image>
+    <image:image><image:loc>https://nadrika.com/assets/img/dist-2.webp</image:loc></image:image>
+    <image:image><image:loc>https://nadrika.com/assets/img/dist-3.webp</image:loc></image:image>
+    <image:image><image:loc>https://nadrika.com/assets/img/dist-4.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://nadrika.com/en/distribution-management-software/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nadrika.com/sistema-para-distribuidoras/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nadrika.com/en/distribution-management-software/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://nadrika.com/pt/sistema-para-distribuidoras/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nadrika.com/en/distribution-management-software/"/>
+    <image:image><image:loc>https://nadrika.com/assets/img/dist-1.webp</image:loc></image:image>
+    <image:image><image:loc>https://nadrika.com/assets/img/dist-2.webp</image:loc></image:image>
+    <image:image><image:loc>https://nadrika.com/assets/img/dist-3.webp</image:loc></image:image>
+    <image:image><image:loc>https://nadrika.com/assets/img/dist-4.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://nadrika.com/pt/sistema-para-distribuidoras/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nadrika.com/sistema-para-distribuidoras/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nadrika.com/en/distribution-management-software/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://nadrika.com/pt/sistema-para-distribuidoras/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nadrika.com/en/distribution-management-software/"/>
+    <image:image><image:loc>https://nadrika.com/assets/img/dist-1.webp</image:loc></image:image>
+    <image:image><image:loc>https://nadrika.com/assets/img/dist-2.webp</image:loc></image:image>
+    <image:image><image:loc>https://nadrika.com/assets/img/dist-3.webp</image:loc></image:image>
+    <image:image><image:loc>https://nadrika.com/assets/img/dist-4.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://nadrika.com/cuanto-cuesta-un-sistema-a-medida-en-guatemala/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nadrika.com/cuanto-cuesta-un-sistema-a-medida-en-guatemala/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nadrika.com/en/custom-software-cost-guatemala/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://nadrika.com/pt/quanto-custa-um-sistema-sob-medida-na-guatemala/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nadrika.com/en/custom-software-cost-guatemala/"/>
+  </url>
+  <url>
+    <loc>https://nadrika.com/en/custom-software-cost-guatemala/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nadrika.com/cuanto-cuesta-un-sistema-a-medida-en-guatemala/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nadrika.com/en/custom-software-cost-guatemala/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://nadrika.com/pt/quanto-custa-um-sistema-sob-medida-na-guatemala/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nadrika.com/en/custom-software-cost-guatemala/"/>
+  </url>
+  <url>
+    <loc>https://nadrika.com/pt/quanto-custa-um-sistema-sob-medida-na-guatemala/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nadrika.com/cuanto-cuesta-un-sistema-a-medida-en-guatemala/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nadrika.com/en/custom-software-cost-guatemala/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://nadrika.com/pt/quanto-custa-um-sistema-sob-medida-na-guatemala/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nadrika.com/en/custom-software-cost-guatemala/"/>
   </url>
 </urlset>
