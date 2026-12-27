@@ -506,3 +506,6 @@ p { text-wrap: pretty; }
 .calc-out .btn { width: 100%; }
 .show .features { margin-block: 1.25rem; }
 @media (max-width: 820px) { .calc { grid-template-columns: 1fr; } }
+
+/* Precio en dólares destacado para visitas desde Estados Unidos */
+.price-note.is-region { margin: 0 0 2rem; padding: 1rem 1.25rem; max-width: none; font-size: 1rem; color: var(--fg); background: var(--accent-soft); border: 1px solid var(--accent-line); border-radius: 12px; }

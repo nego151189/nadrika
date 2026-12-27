@@ -62,6 +62,45 @@
     document.body.appendChild(bar);
   })();
 
+  /* ---------- Región ----------
+     Cloudflare informa el país de la visita en /cdn-cgi/trace. No se redirige a nadie:
+     a quien entra desde Estados Unidos se le acercan los precios en dólares, en el idioma de la página. */
+  var US = {
+    es: { path: '/software-a-medida-estados-unidos/', ask: '\u00bfTu negocio est\u00e1 en Estados Unidos?', go: 'Ver en d\u00f3lares' },
+    en: { path: '/en/custom-software-us-small-business/', ask: 'Is your business in the United States?', go: 'See USD prices' },
+    pt: { path: '/pt/software-sob-medida-estados-unidos/', ask: 'Seu neg\u00f3cio fica nos Estados Unidos?', go: 'Ver em d\u00f3lares' }
+  }[current];
+  if (location.pathname !== US.path && window.fetch) {
+    fetch('/cdn-cgi/trace').then(function (r) { return r.ok ? r.text() : ''; }).then(function (t) {
+      if (!/^loc=US$/m.test(t)) return;
+      var note = document.getElementById('precio-us');
+      var plans = document.querySelector('#precios .section-head');
+      if (note && plans) { note.classList.add('is-region'); plans.after(note); }
+      var seen = null;
+      try { seen = localStorage.getItem('nadrika-region'); } catch (e) { /* sin almacenamiento */ }
+      if (seen || document.querySelector('.lang-bar')) return;
+      var done = function () { try { localStorage.setItem('nadrika-region', 'us'); } catch (e) { /* sin almacenamiento */ } };
+      var bar = document.createElement('div');
+      bar.className = 'lang-bar';
+      bar.setAttribute('role', 'region');
+      bar.setAttribute('aria-label', US.go);
+      var text = document.createElement('span');
+      text.textContent = US.ask;
+      var go = document.createElement('a');
+      go.className = 'btn btn-primary';
+      go.href = US.path;
+      go.textContent = US.go;
+      go.addEventListener('click', done);
+      var x = document.createElement('button');
+      x.type = 'button';
+      x.setAttribute('aria-label', T.dismiss);
+      x.textContent = '\u00d7';
+      x.addEventListener('click', function () { done(); bar.remove(); });
+      bar.append(text, go, x);
+      document.body.appendChild(bar);
+    }).catch(function () { /* sin región, se muestra la página normal */ });
+  }
+
   /* ---------- Menú móvil ---------- */
   var toggle = document.querySelector('.nav-toggle');
   var links = document.getElementById('nav-links');

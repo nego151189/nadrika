@@ -40,6 +40,11 @@ PAGES = [
         "en": "/en/case-studies/",
         "pt": "/pt/casos/",
     },
+    {
+        "es": "/software-a-medida-estados-unidos/",
+        "en": "/en/custom-software-us-small-business/",
+        "pt": "/pt/software-sob-medida-estados-unidos/",
+    },
 ]
 SHARED = [
     r'<svg width="0" height="0".*?</svg>\n\n',

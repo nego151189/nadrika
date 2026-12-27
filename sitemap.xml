@@ -180,4 +180,28 @@
     <xhtml:link rel="alternate" hreflang="pt" href="https://nadrika.com/pt/casos/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nadrika.com/en/case-studies/"/>
   </url>
+  <url>
+    <loc>https://nadrika.com/software-a-medida-estados-unidos/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nadrika.com/software-a-medida-estados-unidos/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nadrika.com/en/custom-software-us-small-business/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://nadrika.com/pt/software-sob-medida-estados-unidos/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nadrika.com/en/custom-software-us-small-business/"/>
+  </url>
+  <url>
+    <loc>https://nadrika.com/en/custom-software-us-small-business/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nadrika.com/software-a-medida-estados-unidos/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nadrika.com/en/custom-software-us-small-business/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://nadrika.com/pt/software-sob-medida-estados-unidos/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nadrika.com/en/custom-software-us-small-business/"/>
+  </url>
+  <url>
+    <loc>https://nadrika.com/pt/software-sob-medida-estados-unidos/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nadrika.com/software-a-medida-estados-unidos/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nadrika.com/en/custom-software-us-small-business/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://nadrika.com/pt/software-sob-medida-estados-unidos/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nadrika.com/en/custom-software-us-small-business/"/>
+  </url>
 </urlset>
