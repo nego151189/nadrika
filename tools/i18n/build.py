@@ -30,6 +30,16 @@ PAGES = [
         "en": "/en/custom-software-cost-guatemala/",
         "pt": "/pt/quanto-custa-um-sistema-sob-medida-na-guatemala/",
     },
+    {
+        "es": "/calculadora-de-ahorro/",
+        "en": "/en/savings-calculator/",
+        "pt": "/pt/calculadora-de-economia/",
+    },
+    {
+        "es": "/casos/",
+        "en": "/en/case-studies/",
+        "pt": "/pt/casos/",
+    },
 ]
 SHARED = [
     r'<svg width="0" height="0".*?</svg>\n\n',

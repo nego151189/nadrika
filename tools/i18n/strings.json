@@ -2179,5 +2179,301 @@
   "Hola, quiero saber cuánto costaría un sistema para mi empresa.": {
     "en": "Hi, I would like to know how much a system for my company would cost.",
     "pt": "Olá, gostaria de saber quanto custaria um sistema para a minha empresa."
+  },
+  "El desarrollo se paga una sola vez, desde Q1,200 con IVA incluido, e incluye 60 días de soporte para corregir errores. La nube, los respaldos y el soporte continuo cuestan Q375 al mes, IVA incluido. En el plan Plataforma, esa parte se define en la propuesta.": {
+    "en": "Development is paid once, from GTQ 1,200 with VAT included, and comes with 60 days of support to fix errors. Cloud, backups and ongoing support cost GTQ 375 per month, VAT included. On the Platform plan, that part is defined in the proposal.",
+    "pt": "O desenvolvimento é pago uma única vez, a partir de GTQ 1.200 com IVA incluído, e inclui 60 dias de suporte para corrigir erros. A nuvem, os backups e o suporte contínuo custam GTQ 375 por mês, com IVA incluído. No plano Plataforma, essa parte é definida na proposta."
+  },
+  "Desde Q1,200 en un pago único, con IVA incluido. La nube, los respaldos y el soporte continuo cuestan Q375 al mes, IVA incluido.": {
+    "en": "From GTQ 1,200 (Guatemalan quetzales) as a one-time payment, VAT included. Cloud, backups and ongoing support cost GTQ 375 per month, VAT included.",
+    "pt": "A partir de GTQ 1.200 (quetzais guatemaltecos) em pagamento único, com IVA incluído. A nuvem, os backups e o suporte contínuo custam GTQ 375 por mês, com IVA incluído."
+  },
+  "Precios iniciales en quetzales, con IVA incluido. El precio final se define por escrito según el alcance, antes de empezar. La nube, los respaldos y el soporte continuo cuestan Q375 al mes, IVA incluido; en Plataforma se definen en la propuesta. La integración con factura electrónica (FEL) se cotiza aparte.": {
+    "en": "Starting prices in Guatemalan quetzales (GTQ), VAT included. The final price is set in writing according to scope, before we start. Cloud, backups and ongoing support cost GTQ 375 per month, VAT included; on Platform they are defined in the proposal. Integration with Guatemala's electronic invoicing (FEL) is quoted separately.",
+    "pt": "Preços iniciais em quetzais guatemaltecos (GTQ), com IVA incluído. O preço final é definido por escrito conforme o escopo, antes de começar. A nuvem, os backups e o suporte contínuo custam GTQ 375 por mês, com IVA incluído; no Plataforma, são definidos na proposta. A integração com a fatura eletrônica da Guatemala (FEL) é orçada à parte."
+  },
+  "Desde Q1,200 en un pago único, con IVA incluido y licencia de uso permanente. El precio final depende de los módulos y usuarios que necesites. La nube, los respaldos y el soporte continuo cuestan Q375 al mes, IVA incluido.": {
+    "en": "From GTQ 1,200 (Guatemalan quetzales) as a one-time payment, VAT included, with a permanent license. The final price depends on the modules and users you need. Cloud, backups and ongoing support cost GTQ 375 per month, VAT included.",
+    "pt": "A partir de GTQ 1.200 (quetzais guatemaltecos) em pagamento único, com IVA incluído e licença de uso permanente. O preço final depende dos módulos e usuários de que você precisa. A nuvem, os backups e o suporte contínuo custam GTQ 375 por mês, com IVA incluído."
+  },
+  "El plan con ventas, inventario, créditos y entregas empieza en Q10,800, en un pago único con IVA incluido. Si solo necesitas un módulo, puedes empezar desde Q1,200. La nube, los respaldos y el soporte continuo cuestan Q375 al mes, IVA incluido.": {
+    "en": "The plan with sales, inventory, credit and deliveries starts at GTQ 10,800 (Guatemalan quetzales), as a one-time payment with VAT included. If you only need one module, you can start from GTQ 1,200. Cloud, backups and ongoing support cost GTQ 375 per month, VAT included.",
+    "pt": "O plano com vendas, estoque, crédito e entregas começa em GTQ 10.800 (quetzais guatemaltecos), em pagamento único com IVA incluído. Se você só precisa de um módulo, pode começar a partir de GTQ 1.200. A nuvem, os backups e o suporte contínuo custam GTQ 375 por mês, com IVA incluído."
+  },
+  "Todos incluyen instalación en celular y computadora, y 60 días de soporte desde la puesta en producción. La nube, los respaldos y el soporte continuo cuestan Q375 al mes, IVA incluido; en Plataforma se definen en la propuesta.": {
+    "en": "All plans include installation on phone and computer, and 60 days of support from go-live. Cloud, backups and ongoing support cost GTQ 375 per month, VAT included; on Platform they are defined in the proposal.",
+    "pt": "Todos incluem instalação em celular e computador, e 60 dias de suporte a partir da entrada em produção. A nuvem, os backups e o suporte contínuo custam GTQ 375 por mês, com IVA incluído; no Plataforma, são definidos na proposta."
+  },
+  "El desarrollo se paga una sola vez. La nube, los respaldos y el soporte continuo cuestan Q375 al mes, IVA incluido. En el plan Plataforma, esa parte se define en la propuesta.": {
+    "en": "Development is paid once. Cloud, backups and ongoing support cost GTQ 375 per month, VAT included. On the Platform plan, that part is defined in the proposal.",
+    "pt": "O desenvolvimento é pago uma única vez. A nuvem, os backups e o suporte contínuo custam GTQ 375 por mês, com IVA incluído. No plano Plataforma, essa parte é definida na proposta."
+  },
+  "Ver los casos de Vitaleza y Elua Salón": {
+    "en": "See the Vitaleza and Elua Salón cases",
+    "pt": "Ver os casos da Vitaleza e do Elua Salón"
+  },
+  "Calcular en cuánto tiempo se paga": {
+    "en": "Calculate how soon it pays for itself",
+    "pt": "Calcular em quanto tempo se paga"
+  },
+  "Calculadora de ahorro": {
+    "en": "Savings calculator",
+    "pt": "Calculadora de economia"
+  },
+  "Casos": {
+    "en": "Case studies",
+    "pt": "Casos"
+  },
+  "Q375 por la nube, los respaldos y el soporte continuo, IVA incluido.": {
+    "en": "GTQ 375 for cloud, backups and ongoing support, VAT included.",
+    "pt": "GTQ 375 pela nuvem, pelos backups e pelo suporte contínuo, com IVA incluído."
+  },
+  "Hacer la cuenta con tus números": {
+    "en": "Do the math with your numbers",
+    "pt": "Fazer a conta com seus números"
+  },
+  "Sí. Los cuatro planes y la mensualidad de Q375 incluyen IVA.": {
+    "en": "Yes. The four plans and the GTQ 375 monthly fee include VAT.",
+    "pt": "Sim. Os quatro planos e a mensalidade de GTQ 375 incluem IVA."
+  },
+  "Calculadora de Ahorro: ¿Te Conviene un Sistema? | Nadrika": {
+    "en": "Savings Calculator: Is Custom Software Worth It? | Nadrika",
+    "pt": "Calculadora de Economia: Vale a Pena um Sistema? | Nadrika"
+  },
+  "Calcula cuánto te cuesta llevar tus procesos a mano y en cuántos meses se pagaría un sistema a medida. Con tus propios números y sin dejar tus datos.": {
+    "en": "Work out what running your processes by hand costs you and how many months custom software would take to pay for itself. No personal data needed.",
+    "pt": "Calcule quanto custa manter seus processos à mão e em quantos meses um sistema sob medida se pagaria. Com seus números e sem deixar seus dados."
+  },
+  "Pon tus números y mira en cuántos meses se pagaría un sistema a medida.": {
+    "en": "Enter your numbers and see how many months custom software would take to pay for itself.",
+    "pt": "Coloque seus números e veja em quantos meses um sistema sob medida se pagaria."
+  },
+  "Calcula cuánto cuesta llevar procesos a mano y en cuántos meses se pagaría un sistema a medida.": {
+    "en": "Work out what running processes by hand costs and how many months custom software would take to pay for itself.",
+    "pt": "Calcule quanto custa manter processos à mão e em quantos meses um sistema sob medida se pagaria."
+  },
+  "/ Calculadora": {
+    "en": "/ Calculator",
+    "pt": "/ Calculadora"
+  },
+  "¿En cuánto tiempo se paga un sistema?": {
+    "en": "How soon does a system pay for itself?",
+    "pt": "Em quanto tempo um sistema se paga?"
+  },
+  "Cambia los números por los de tu empresa. Los que ves son un ejemplo. La cuenta se hace en tu navegador y no guardamos nada.": {
+    "en": "Change the numbers to match your company. The ones you see are an example. The math runs in your browser and we store nothing.",
+    "pt": "Troque os números pelos da sua empresa. Os que você vê são um exemplo. A conta é feita no seu navegador e não guardamos nada."
+  },
+  "Personas que registran o buscan datos": {
+    "en": "People who record or look up data",
+    "pt": "Pessoas que registram ou procuram dados"
+  },
+  "Horas a la semana que dedica cada una": {
+    "en": "Hours per week each one spends",
+    "pt": "Horas por semana que cada uma dedica"
+  },
+  "Lo que te cuesta una hora de trabajo, en quetzales": {
+    "en": "What an hour of work costs you, in quetzales (GTQ)",
+    "pt": "Quanto custa uma hora de trabalho, em quetzais (GTQ)"
+  },
+  "Pérdidas al mes por errores o cobros olvidados, en quetzales": {
+    "en": "Monthly losses from errors or forgotten collections, in quetzales (GTQ)",
+    "pt": "Perdas por mês com erros ou cobranças esquecidas, em quetzais (GTQ)"
+  },
+  "Parte que crees que ahorraría el sistema:": {
+    "en": "Share you think the system would save:",
+    "pt": "Parte que você acha que o sistema economizaria:"
+  },
+  "Inicial, desde Q1,200": {
+    "en": "Starter, from GTQ 1,200",
+    "pt": "Inicial, a partir de GTQ 1.200"
+  },
+  "Proceso, desde Q6,300": {
+    "en": "Process, from GTQ 6,300",
+    "pt": "Processo, a partir de GTQ 6.300"
+  },
+  "Empresa, desde Q10,800": {
+    "en": "Business, from GTQ 10,800",
+    "pt": "Empresa, a partir de GTQ 10.800"
+  },
+  "Se pagaría en unos": {
+    "en": "It would pay for itself in about",
+    "pt": "Ele se pagaria em cerca de"
+  },
+  "meses.": {
+    "en": "months.",
+    "pt": "meses."
+  },
+  "Se pagaría en alrededor de un mes.": {
+    "en": "It would pay for itself in about one month.",
+    "pt": "Ele se pagaria em cerca de um mês."
+  },
+  "Tardaría más de dos años en pagarse.": {
+    "en": "It would take more than two years to pay for itself.",
+    "pt": "Levaria mais de dois anos para se pagar."
+  },
+  "Con estos números no se paga.": {
+    "en": "With these numbers it does not pay for itself.",
+    "pt": "Com esses números, ele não se paga."
+  },
+  "Quizá te convenga empezar con un solo módulo o usar un programa ya hecho.": {
+    "en": "You may be better off starting with a single module or using ready-made software.",
+    "pt": "Talvez seja melhor começar com um só módulo ou usar um programa pronto."
+  },
+  "El ahorro no cubre la mensualidad. Un programa ya hecho puede ser mejor opción.": {
+    "en": "The savings do not cover the monthly fee. Ready-made software may be a better option.",
+    "pt": "A economia não cobre a mensalidade. Um programa pronto pode ser uma opção melhor."
+  },
+  "Te cuesta hoy, al mes": {
+    "en": "What it costs you today, per month",
+    "pt": "Quanto custa hoje, por mês"
+  },
+  "Ahorrarías al mes": {
+    "en": "What you would save per month",
+    "pt": "Quanto você economizaria por mês"
+  },
+  "Nube, respaldos y soporte": {
+    "en": "Cloud, backups and support",
+    "pt": "Nuvem, backups e suporte"
+  },
+  "Te quedaría al mes": {
+    "en": "What you would keep per month",
+    "pt": "Quanto sobraria por mês"
+  },
+  "Balance del primer año, ya pagado el sistema": {
+    "en": "First-year balance, with the system paid for",
+    "pt": "Saldo do primeiro ano, com o sistema já pago"
+  },
+  "Cómo se hace la cuenta.": {
+    "en": "How the math works.",
+    "pt": "Como a conta é feita."
+  },
+  "Lo que te cuesta hoy": {
+    "en": "What it costs you today",
+    "pt": "Quanto custa hoje"
+  },
+  "Personas por horas a la semana, por 4.33 semanas al mes, por el costo de la hora. Después se suman las pérdidas por errores.": {
+    "en": "People times hours per week, times 4.33 weeks per month, times the cost of an hour. Then losses from errors are added.",
+    "pt": "Pessoas vezes horas por semana, vezes 4,33 semanas por mês, vezes o custo da hora. Depois se somam as perdas com erros."
+  },
+  "Lo que ahorrarías": {
+    "en": "What you would save",
+    "pt": "O que você economizaria"
+  },
+  "El porcentaje que elegiste. Es tu estimación, no una promesa: depende de cómo trabaja tu equipo.": {
+    "en": "The percentage you chose. It is your estimate, not a promise: it depends on how your team works.",
+    "pt": "A porcentagem que você escolheu. É a sua estimativa, não uma promessa: depende de como sua equipe trabalha."
+  },
+  "Lo que pagas": {
+    "en": "What you pay",
+    "pt": "O que você paga"
+  },
+  "El precio inicial del plan una sola vez y Q375 al mes por nube, respaldos y soporte. Ambos incluyen IVA.": {
+    "en": "The plan's starting price once, and GTQ 375 per month for cloud, backups and support. Both include VAT.",
+    "pt": "O preço inicial do plano uma única vez e GTQ 375 por mês por nuvem, backups e suporte. Ambos incluem IVA."
+  },
+  "Lo que no incluye": {
+    "en": "What it leaves out",
+    "pt": "O que não inclui"
+  },
+  "La integración con FEL, las funciones nuevas y el tiempo que tu equipo tarda en acostumbrarse.": {
+    "en": "Integration with FEL (Guatemala's electronic invoicing), new features and the time your team needs to get used to it.",
+    "pt": "A integração com a FEL (fatura eletrônica da Guatemala), as funções novas e o tempo que sua equipe leva para se acostumar."
+  },
+  "El precio final se define por escrito según el alcance.": {
+    "en": "The final price is set in writing according to scope.",
+    "pt": "O preço final é definido por escrito conforme o escopo."
+  },
+  "Hola, hice la cuenta en la calculadora de Nadrika y quiero una cotización.": {
+    "en": "Hi, I used the Nadrika calculator and I would like a quote.",
+    "pt": "Olá, fiz a conta na calculadora da Nadrika e quero um orçamento."
+  },
+  "Casos: Sistemas a Medida en Producción | Nadrika": {
+    "en": "Case Studies: Custom Software in Production | Nadrika",
+    "pt": "Casos: Sistemas Sob Medida em Produção | Nadrika"
+  },
+  "Conoce los sistemas que Nadrika construyó para Vitaleza, una purificadora de agua, y Elua Salón, un salón de belleza. Qué controlan y cómo se ven.": {
+    "en": "See the systems Nadrika built for Vitaleza, a water purification plant, and Elua Salón, a beauty salon. What they manage and what they look like.",
+    "pt": "Conheça os sistemas que a Nadrika criou para a Vitaleza, uma purificadora de água, e o Elua Salón, um salão de beleza. O que controlam e como são."
+  },
+  "Los sistemas que construimos para una purificadora de agua y un salón de belleza.": {
+    "en": "The systems we built for a water purification plant and a beauty salon.",
+    "pt": "Os sistemas que criamos para uma purificadora de água e um salão de beleza."
+  },
+  "Casos de Nadrika": {
+    "en": "Nadrika case studies",
+    "pt": "Casos da Nadrika"
+  },
+  "Vitaleza": {
+    "en": "Vitaleza",
+    "pt": "Vitaleza"
+  },
+  "Elua Salón": {
+    "en": "Elua Salón",
+    "pt": "Elua Salón"
+  },
+  "/ Casos": {
+    "en": "/ Case studies",
+    "pt": "/ Casos"
+  },
+  "Dos negocios distintos, cada uno con su propio sistema.": {
+    "en": "Two different businesses, each with its own system.",
+    "pt": "Dois negócios diferentes, cada um com seu próprio sistema."
+  },
+  "Una purificadora de agua y un salón de belleza no trabajan igual. Por eso cada uno tiene pantallas, precios y reportes hechos para su operación.": {
+    "en": "A water purification plant and a beauty salon do not work the same way. That is why each one has screens, prices and reports made for its operation.",
+    "pt": "Uma purificadora de água e um salão de beleza não trabalham igual. Por isso, cada um tem telas, preços e relatórios feitos para a sua operação."
+  },
+  "Purificadora de agua": {
+    "en": "Water purification plant",
+    "pt": "Purificadora de água"
+  },
+  "Usa AquaControl, un sistema que une lo que pasa en la planta con lo que se vende en la calle.": {
+    "en": "It uses AquaControl, a system that connects what happens in the plant with what is sold on the road.",
+    "pt": "Usa o AquaControl, um sistema que une o que acontece na fábrica com o que se vende na rua."
+  },
+  "Ventas de ruta al contado y al crédito": {
+    "en": "Route sales, cash and credit",
+    "pt": "Vendas de rota à vista e a prazo"
+  },
+  "Precio distinto según el tipo de cliente": {
+    "en": "Different price by customer type",
+    "pt": "Preço diferente conforme o tipo de cliente"
+  },
+  "Gastos de ruta separados del resto": {
+    "en": "Route expenses kept separate",
+    "pt": "Despesas de rota separadas do resto"
+  },
+  "Registro de donaciones y su costo": {
+    "en": "Record of donations and their cost",
+    "pt": "Registro de doações e seu custo"
+  },
+  "Salón de belleza": {
+    "en": "Beauty salon",
+    "pt": "Salão de beleza"
+  },
+  "Usa un sistema que sigue cada visita, desde la cita hasta el cobro y la comisión de quien atendió.": {
+    "en": "It uses a system that follows each visit, from the appointment to the payment and the stylist's commission.",
+    "pt": "Usa um sistema que acompanha cada visita, do agendamento ao pagamento e à comissão de quem atendeu."
+  },
+  "Ver más pantallas": {
+    "en": "See more screens",
+    "pt": "Ver mais telas"
+  },
+  "El siguiente puede ser el tuyo.": {
+    "en": "The next one could be yours.",
+    "pt": "O próximo pode ser o seu."
+  },
+  "Cuéntanos qué llevas hoy a mano. También puedes": {
+    "en": "Tell us what you run by hand today. You can also",
+    "pt": "Conte o que você faz à mão hoje. Você também pode"
+  },
+  "calcular si te conviene": {
+    "en": "calculate whether it is worth it",
+    "pt": "calcular se vale a pena"
+  },
+  "Hola, vi los casos de Nadrika y quiero un sistema para mi empresa.": {
+    "en": "Hi, I saw the Nadrika case studies and I want a system for my company.",
+    "pt": "Olá, vi os casos da Nadrika e quero um sistema para a minha empresa."
   }
 }

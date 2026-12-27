@@ -2,7 +2,7 @@
 <html lang="es-GT">
 <head>
 <meta charset="UTF-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self'; font-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self' https://static.cloudflareinsights.com; connect-src 'self' https://cloudflareinsights.com; font-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Desarrollo de Software a Medida en Guatemala | Nadrika</title>
 <meta name="description" content="Nadrika diseña y desarrolla sistemas a medida y plataformas SaaS para empresas en Guatemala y LATAM: ventas, inventario, logística y fintech.">
@@ -127,7 +127,7 @@
       "@type": "FAQPage",
       "mainEntity": [
         { "@type": "Question", "name": "¿Qué es un sistema a medida y cuándo lo necesita mi empresa?", "acceptedAnswer": { "@type": "Answer", "text": "Un sistema a medida es software diseñado para los procesos exactos de tu empresa. Conviene cuando las hojas de Excel, los cuadernos o un software genérico ya no alcanzan para controlar ventas, inventario, créditos o rutas, y el crecimiento exige datos confiables en tiempo real." } },
-        { "@type": "Question", "name": "¿Nadrika cobra mensualidades?", "acceptedAnswer": { "@type": "Answer", "text": "El desarrollo se paga una sola vez, desde Q1,200 con IVA incluido, e incluye 60 días de soporte para corregir errores. La nube, los respaldos y el soporte continuo cuestan Q375 al mes. En el plan Plataforma, esa parte se define en la propuesta." } },
+        { "@type": "Question", "name": "¿Nadrika cobra mensualidades?", "acceptedAnswer": { "@type": "Answer", "text": "El desarrollo se paga una sola vez, desde Q1,200 con IVA incluido, e incluye 60 días de soporte para corregir errores. La nube, los respaldos y el soporte continuo cuestan Q375 al mes, IVA incluido. En el plan Plataforma, esa parte se define en la propuesta." } },
         {"@type": "Question", "name": "¿Pueden integrar factura electrónica (FEL)?", "acceptedAnswer": {"@type": "Answer", "text": "Sí. Nadrika no emite facturas FEL directamente, pero puede integrar tu sistema con un certificador autorizado por la SAT. La integración se cotiza aparte, según el certificador que uses."}},
         { "@type": "Question", "name": "¿Los sistemas funcionan en el celular?", "acceptedAnswer": { "@type": "Answer", "text": "Sí. Todas las plataformas de Nadrika son Progressive Web Apps: se instalan en Android, iPhone y computadora desde el navegador, sin pasar por tiendas de aplicaciones." } },
         { "@type": "Question", "name": "¿Qué tan seguros están los datos de mi empresa?", "acceptedAnswer": { "@type": "Answer", "text": "Cada empresa opera en un espacio aislado. El acceso se controla por roles (administrador, operador, vendedor) con reglas de seguridad a nivel de documento en Firebase, y toda la comunicación viaja cifrada por HTTPS." } },
@@ -139,7 +139,7 @@
 }
 </script>
 
-<link rel="stylesheet" href="/assets/css/site.css?v=20261226a">
+<link rel="stylesheet" href="/assets/css/site.css?v=20261226b">
 </head>
 <body>
 
@@ -279,7 +279,7 @@
       </form>
 
       <dl class="answers">
-        <div><dt>¿Cuánto cuesta?</dt><dd>Desde Q1,200 en un pago único, con IVA incluido. La nube, los respaldos y el soporte continuo cuestan Q375 al mes.</dd></div>
+        <div><dt>¿Cuánto cuesta?</dt><dd>Desde Q1,200 en un pago único, con IVA incluido. La nube, los respaldos y el soporte continuo cuestan Q375 al mes, IVA incluido.</dd></div>
         <div><dt>¿Cómo sé que avanza?</dt><dd>Construimos por fases con entregas que puedes probar, no solo informes.</dd></div>
         <div><dt>¿Quién me responde?</dt><dd>Un solo responsable, desde la primera reunión hasta la puesta en marcha.</dd></div>
         <div><dt>¿Qué pasa con mis datos?</dt><dd>La migración al sistema nuevo está incluida desde el plan Proceso. Cada persona ve solo lo que su rol permite.</dd></div>
@@ -315,6 +315,7 @@
         <span class="eyebrow">Plataformas</span>
         <h2 class="h2" id="plat-title">Plataformas desarrolladas y en producción.</h2>
         <p class="lead">Cuatro soluciones verticales funcionando hoy con empresas reales. Por privacidad de los clientes, hay capturas con datos de ejemplo.</p>
+        <p class="price-note"><a class="link-arrow" href="/casos/">Ver los casos de Vitaleza y Elua Salón <svg width="16" height="16" aria-hidden="true"><use href="#i-right"/></svg></a></p>
       </div>
 
       <div class="platforms">
@@ -521,8 +522,9 @@
         </article>
       </div>
       <p class="price-all"><strong>Todos incluyen</strong> instalación en celular y computadora, y 60 días de soporte desde la puesta en producción. Si lo solicitas, el código queda a nombre de tu empresa.</p>
-      <p class="price-note">Precios iniciales en quetzales, con IVA incluido. El precio final se define por escrito según el alcance, antes de empezar. La nube, los respaldos y el soporte continuo cuestan Q375 al mes; en Plataforma se definen en la propuesta. La integración con factura electrónica (FEL) se cotiza aparte.</p>
+      <p class="price-note">Precios iniciales en quetzales, con IVA incluido. El precio final se define por escrito según el alcance, antes de empezar. La nube, los respaldos y el soporte continuo cuestan Q375 al mes, IVA incluido; en Plataforma se definen en la propuesta. La integración con factura electrónica (FEL) se cotiza aparte.</p>
       <p class="price-note"><a class="link-arrow" href="/cuanto-cuesta-un-sistema-a-medida-en-guatemala/">Qué hace subir o bajar el precio <svg width="16" height="16" aria-hidden="true"><use href="#i-right"/></svg></a></p>
+      <p class="price-note"><a class="link-arrow" href="/calculadora-de-ahorro/">Calcular en cuánto tiempo se paga <svg width="16" height="16" aria-hidden="true"><use href="#i-right"/></svg></a></p>
     </div>
   </section>
 
@@ -601,7 +603,7 @@
         </details>
         <details>
           <summary>¿Nadrika cobra mensualidades?</summary>
-          <p>El desarrollo se paga una sola vez, desde Q1,200 con IVA incluido, e incluye 60 días de soporte para corregir errores. La nube, los respaldos y el soporte continuo cuestan Q375 al mes. En el plan Plataforma, esa parte se define en la propuesta.</p>
+          <p>El desarrollo se paga una sola vez, desde Q1,200 con IVA incluido, e incluye 60 días de soporte para corregir errores. La nube, los respaldos y el soporte continuo cuestan Q375 al mes, IVA incluido. En el plan Plataforma, esa parte se define en la propuesta.</p>
         </details>
         <details>
           <summary>¿Pueden integrar factura electrónica (FEL)?</summary>
@@ -660,6 +662,8 @@
           <li><a href="/sistema-para-purificadoras-de-agua/">Sistema para purificadoras</a></li>
           <li><a href="/sistema-para-distribuidoras/">Sistema para distribuidoras</a></li>
           <li><a href="/cuanto-cuesta-un-sistema-a-medida-en-guatemala/">Cuánto cuesta un sistema</a></li>
+          <li><a href="/calculadora-de-ahorro/">Calculadora de ahorro</a></li>
+          <li><a href="/casos/">Casos</a></li>
           <li><a href="#arquitectura">Arquitectura</a></li>
           <li><a href="#preguntas">Preguntas frecuentes</a></li>
         </ul>
@@ -685,6 +689,6 @@
   </div>
 </footer>
 
-<script src="/assets/js/main.js?v=20261226a" defer></script>
+<script src="/assets/js/main.js?v=20261226b" defer></script>
 </body>
 </html>

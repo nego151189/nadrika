@@ -37,11 +37,12 @@ done
 curl -s --max-time 20 "https://$D/robots.txt" | grep -qiE '^Disallow: */ *$' && mal "robots.txt bloquea el sitio completo a algún bot" || bien "robots.txt no bloquea a ningún bot"
 
 echo "DNS y correo"
-dns() { dig +short +time=5 +tries=2 "$1" "$2" @1.1.1.1; }
+dns() { local r s; for s in 1.1.1.1 8.8.8.8 9.9.9.9; do r=$(dig +short +time=5 +tries=2 "$1" "$2" "@$s" | grep -v '^;'); [ -n "$r" ] && break; done; echo "$r"; }
+TXT=$(dns TXT "$D"); echo "$TXT" | grep -q google-site || { sleep 5; TXT=$(dig +short TXT "$D" @8.8.8.8); }
 echo "  · nameservers: $(dns NS "$D" | tr '\n' ' ')"
 [ -n "$(dns MX "$D")" ] && bien "MX: $(dns MX "$D" | tr '\n' ' ')" || mal "no hay MX: el correo no llegaría"
-[ "$(dns TXT "$D" | grep -c 'v=spf1')" = 1 ] && bien "un solo SPF" || mal "SPF ausente o duplicado"
-dns TXT "$D" | grep -q google-site-verification && bien "verificación de Google presente" || mal "falta la verificación de Google"
+[ "$(echo "$TXT" | grep -c 'v=spf1')" = 1 ] && bien "un solo SPF" || mal "SPF ausente o duplicado"
+echo "$TXT" | grep -q google-site-verification && bien "verificación de Google presente" || mal "falta la verificación de Google"
 dns TXT "_dmarc.$D" | grep -q 'v=DMARC1' && bien "DMARC" || aviso "falta DMARC"
 [ -n "$(dns DS "$D")" ] && bien "DNSSEC" || aviso "falta DNSSEC"
 

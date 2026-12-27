@@ -114,6 +114,37 @@
     update();
   }
 
+  /* ---------- Calculadora de ahorro ---------- */
+  var calc = document.getElementById('calculadora');
+  if (calc) {
+    var MENSUAL = 375, SEMANAS = 4.33;
+    var fmt = new Intl.NumberFormat(current === 'pt' ? 'pt-BR' : 'en-US', { maximumFractionDigits: 0 });
+    var money = function (n) { return (n < 0 ? '\u2212' : '') + (current === 'es' ? 'Q' : 'GTQ ') + fmt.format(Math.abs(Math.round(n))); };
+    var num = function (id) { var v = parseFloat(document.getElementById(id).value); return isFinite(v) && v > 0 ? v : 0; };
+    var put = function (k, v) { calc.querySelector('[data-v="' + k + '"]').textContent = v; };
+    var cta = document.getElementById('c-enviar');
+    var hello = new URL(cta.href).searchParams.get('text');
+    var row = function (k) { var dd = calc.querySelector('[data-v="' + k + '"]'); return dd.previousElementSibling.textContent + ': ' + dd.textContent; };
+    var run = function () {
+      var plan = document.getElementById('c-plan');
+      var hoy = num('c-gente') * num('c-horas') * SEMANAS * num('c-costo') + num('c-errores');
+      var ahorro = hoy * num('c-ahorro') / 100;
+      var neto = ahorro - MENSUAL;
+      var precio = parseFloat(plan.value);
+      var meses = neto > 0 ? precio / neto : Infinity;
+      var caso = neto <= 0 ? 'no' : meses > 24 ? 'lento' : meses < 1.5 ? 'uno' : 'bien';
+      calc.querySelectorAll('[data-caso]').forEach(function (el) { el.hidden = el.getAttribute('data-caso') !== caso; });
+      document.getElementById('c-ahorro-v').textContent = num('c-ahorro') + ' %';
+      put('meses', isFinite(meses) ? Math.round(meses) : '\u2014');
+      put('hoy', money(hoy)); put('ahorro', money(ahorro)); put('mensual', money(-MENSUAL));
+      put('neto', money(neto)); put('anio', money(neto * 12 - precio));
+      cta.href = 'https://wa.me/50241741369?text=' + encodeURIComponent([hello, plan.options[plan.selectedIndex].text, row('hoy'), row('ahorro')].join('\n'));
+    };
+    calc.addEventListener('input', run);
+    calc.addEventListener('submit', function (e) { e.preventDefault(); });
+    run();
+  }
+
   /* ---------- Carruseles (scroll-snap nativo) ---------- */
   document.querySelectorAll('[data-carousel]').forEach(function (carousel) {
     var track = carousel.querySelector('.carousel-track');

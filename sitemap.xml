@@ -132,4 +132,52 @@
     <xhtml:link rel="alternate" hreflang="pt" href="https://nadrika.com/pt/quanto-custa-um-sistema-sob-medida-na-guatemala/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nadrika.com/en/custom-software-cost-guatemala/"/>
   </url>
+  <url>
+    <loc>https://nadrika.com/calculadora-de-ahorro/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nadrika.com/calculadora-de-ahorro/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nadrika.com/en/savings-calculator/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://nadrika.com/pt/calculadora-de-economia/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nadrika.com/en/savings-calculator/"/>
+  </url>
+  <url>
+    <loc>https://nadrika.com/en/savings-calculator/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nadrika.com/calculadora-de-ahorro/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nadrika.com/en/savings-calculator/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://nadrika.com/pt/calculadora-de-economia/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nadrika.com/en/savings-calculator/"/>
+  </url>
+  <url>
+    <loc>https://nadrika.com/pt/calculadora-de-economia/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nadrika.com/calculadora-de-ahorro/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nadrika.com/en/savings-calculator/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://nadrika.com/pt/calculadora-de-economia/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nadrika.com/en/savings-calculator/"/>
+  </url>
+  <url>
+    <loc>https://nadrika.com/casos/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nadrika.com/casos/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nadrika.com/en/case-studies/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://nadrika.com/pt/casos/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nadrika.com/en/case-studies/"/>
+  </url>
+  <url>
+    <loc>https://nadrika.com/en/case-studies/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nadrika.com/casos/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nadrika.com/en/case-studies/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://nadrika.com/pt/casos/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nadrika.com/en/case-studies/"/>
+  </url>
+  <url>
+    <loc>https://nadrika.com/pt/casos/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nadrika.com/casos/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nadrika.com/en/case-studies/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://nadrika.com/pt/casos/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nadrika.com/en/case-studies/"/>
+  </url>
 </urlset>
