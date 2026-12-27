@@ -12,11 +12,11 @@ jobs:
   audit:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
 
       - uses: dtolnay/rust-toolchain@stable
 
-      - uses: actions/cache@v4
+      - uses: actions/cache@v5
         with:
           path: |
             ~/.cargo/registry
@@ -36,9 +36,11 @@ jobs:
       - name: Verificar que las traducciones estén al día
         run: python3 tools/i18n/build.py --check
 
-      - name: Auditar nadrika.com en vivo (informativo)
+      # En un push solo informa, porque GitHub Pages puede tardar en publicar.
+      # En la revisión semanal y en la manual sí falla, y GitHub avisa por correo.
+      - name: Revisar nadrika.com en vivo
         if: github.event_name != 'pull_request'
-        continue-on-error: true
+        continue-on-error: ${{ github.event_name == 'push' }}
         run: |
-          sleep 60
-          ./tools/nadrika-audit/target/release/nadrika-audit check https://nadrika.com/
+          if [ "${{ github.event_name }}" = "push" ]; then sleep 60; fi
+          ./tools/revisar-en-vivo.sh nadrika.com
